@@ -6,8 +6,8 @@
   },
   "index.html": {
     "lastmod": "2026-12-03",
-    "reason": "Add the Nagamaru Capture privacy policy and link to it from the product cards.",
-    "sha256": "1e50a417544bb4e2affcde9adaab0831dd28fa8908a1b00442ae7710054caf43"
+    "reason": "TOKU CONTROL v0.5.0: published downloads, Monitor Deck and Globe guide, privacy details and current demo images.",
+    "sha256": "2c071cbe1c688b3f61da6884d607a45df8fd272f8f7bdfe2e88faa8b2c2c7ba3"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-10-27",
@@ -16,8 +16,8 @@
   },
   "ja/index.html": {
     "lastmod": "2026-12-03",
-    "reason": "Add the Nagamaru Capture privacy policy and link to it from the product cards.",
-    "sha256": "c727e4a00aa47f8fb1b68155e737ac3818c763acb3ef2b844d4cb4b40238312e"
+    "reason": "TOKU CONTROL v0.5.0: published downloads, Monitor Deck and Globe guide, privacy details and current demo images.",
+    "sha256": "7ef72be20ec65cd09284320cd05857eb8b715b51e94dfcfced6cbea72c6d251c"
   },
   "ja/progress-sidecar/index.html": {
     "lastmod": "2026-11-13",
@@ -25,9 +25,9 @@
     "sha256": "e3d0b0c0aad7046bb6241d03372f060e8668c022d1d5d5b00bba6ad784cbdda8"
   },
   "ja/toku-control/index.html": {
-    "lastmod": "2026-11-24",
-    "reason": "TOKU CONTROL v0.4.1 Windows release, About window, downloads and updated screenshots.",
-    "sha256": "b6d83465786b7700080b6dc566e2703983e32228bef5510dbb4a25a4abfa047e"
+    "lastmod": "2026-12-03",
+    "reason": "TOKU CONTROL v0.5.0: published downloads, Monitor Deck and Globe guide, privacy details and current demo images.",
+    "sha256": "5edab91d26246c0b31c78c9064a2a7d499741b79ac4b4bf86f6b4bcab14867ea"
   },
   "ja/transcript-sidecar/index.html": {
     "lastmod": "2026-11-23",
@@ -60,9 +60,9 @@
     "sha256": "d7101482542d51453bd22d3e826090d7fd201befd88ae4f1a417d91198406925"
   },
   "toku-control/index.html": {
-    "lastmod": "2026-11-24",
-    "reason": "TOKU CONTROL v0.4.1 Windows release, About window, downloads and updated screenshots.",
-    "sha256": "53c44b5b35ac89dc957e4954a345749db2d99c71a06c392deb2ba85960b150d5"
+    "lastmod": "2026-12-03",
+    "reason": "TOKU CONTROL v0.5.0: published downloads, Monitor Deck and Globe guide, privacy details and current demo images.",
+    "sha256": "d512b7adad01ddfd2f0aa7405c7d13dfa780c4de2fedbd4bcdfc93a639882a70"
   },
   "transcript-sidecar/index.html": {
     "lastmod": "2026-11-23",
