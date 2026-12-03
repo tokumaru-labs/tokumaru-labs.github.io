@@ -5,9 +5,9 @@
     "sha256": "df8eedb9332c841c1404a304ecca336223bc5a87ff65bcd12670b7b53e2fa5c7"
   },
   "index.html": {
-    "lastmod": "2026-11-24",
-    "reason": "TOKU CONTROL v0.4.1 Windows release, About window, downloads and updated screenshots.",
-    "sha256": "16a103a5797b289ba2df42ef7497cbe8f40f5c2970e5579846399e917cf59902"
+    "lastmod": "2026-12-03",
+    "reason": "Add the Nagamaru Capture privacy policy and link to it from the product cards.",
+    "sha256": "1e50a417544bb4e2affcde9adaab0831dd28fa8908a1b00442ae7710054caf43"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-10-27",
@@ -15,9 +15,9 @@
     "sha256": "882775270092efe3f5c5a713584eaac2b39d76ba6ab1ccb3a2ef214a1a8ce4e3"
   },
   "ja/index.html": {
-    "lastmod": "2026-11-24",
-    "reason": "TOKU CONTROL v0.4.1 Windows release, About window, downloads and updated screenshots.",
-    "sha256": "f00f13de1b263e5d99e48e459b172e38ed2f789807a1a2b1b75e0e6fc5348006"
+    "lastmod": "2026-12-03",
+    "reason": "Add the Nagamaru Capture privacy policy and link to it from the product cards.",
+    "sha256": "c727e4a00aa47f8fb1b68155e737ac3818c763acb3ef2b844d4cb4b40238312e"
   },
   "ja/progress-sidecar/index.html": {
     "lastmod": "2026-11-13",
@@ -43,6 +43,11 @@
     "lastmod": "2026-09-09",
     "reason": "Initial audit: latest page content update in 1f2a5958afb34366af4fea6d469378e9900c37f0",
     "sha256": "28feef85bb1e519e42c3f6a3bcd8f24eabd9ccb8e4316336ca6b5df19532d0ec"
+  },
+  "nagamaru-capture/privacy/index.html": {
+    "lastmod": "2026-12-03",
+    "reason": "Add the Nagamaru Capture privacy policy and link to it from the product cards.",
+    "sha256": "64677935ad28bb8d5ec7a9a85e3df19f4607bd2e5849f82297966031764441e7"
   },
   "progress-sidecar/index.html": {
     "lastmod": "2026-11-13",

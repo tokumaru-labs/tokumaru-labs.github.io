@@ -25,14 +25,14 @@ HIDDEN = {
     "toku-chime/index.html": {"noindex"},
     "404.html": {"noindex"},
 }
-POLICY = "progress-sidecar/privacy/index.html"
+POLICY_PAGES = {"progress-sidecar/privacy/index.html", "nagamaru-capture/privacy/index.html"}
 VERIFICATION = "google9e6b85ab3daa42f4.html"
 EXCEPTIONS = {
     "stats/index.html": "Unlisted aggregate statistics: noindex/nofollow/noarchive and sitemap exclusion required; URL is public, not authenticated.",
     "after-hours/index.html": "Hidden launcher: no search metadata required; noindex/nofollow/noarchive and sitemap exclusion required.",
     "toku-chime/index.html": "Hidden app: no search metadata required; noindex and sitemap exclusion required.",
     "404.html": "Error page: no search metadata required; noindex and sitemap exclusion required.",
-    POLICY: "One bilingual policy document: canonical required; hreflang, OG and JSON-LD optional.",
+    **dict.fromkeys(POLICY_PAGES, "One bilingual policy document: canonical required; hreflang, OG and JSON-LD optional."),
     "midnight-cockpit/index.html": "English-only product: no hreflang required while no Japanese counterpart exists.",
     VERIFICATION: "Search Console verification token, not an HTML page; exact content checked, excluded from sitemap.",
 }
@@ -218,7 +218,7 @@ class Validator:
 
     def metadata(self, page):
         hidden = page.path in HIDDEN
-        policy = page.path == POLICY
+        policy = page.path in POLICY_PAGES
         canonical = page.links("canonical")
         if not hidden or canonical:
             self.check(len(canonical) == 1, "canonical", page.path, "Expected exactly one head canonical")
@@ -246,7 +246,7 @@ class Validator:
         en_path = page.path.removeprefix("ja/")
         ja_path = "ja/" + en_path
         paired = en_path in self.pages and ja_path in self.pages
-        optional = page.path in HIDDEN or page.path in {POLICY, "midnight-cockpit/index.html"}
+        optional = page.path in HIDDEN or page.path in POLICY_PAGES or page.path == "midnight-cockpit/index.html"
         if not paired and optional and not entries:
             return
         self.check(paired, "hreflang", page.path, f"Missing language counterpart: {en_path} / {ja_path}")
