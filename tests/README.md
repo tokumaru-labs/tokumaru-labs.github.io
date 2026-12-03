@@ -62,7 +62,7 @@ HTML以外のSVG/PDF等のフラグメントは、そのファイルの存在の
 | `/after-hours/` | 隠し部屋。canonical / OG / JSON-LD / hreflangの必須化を免除。noindex/nofollow/noarchiveとサイトマップ非掲載は必須 |
 | `/toku-chime/` | 非公開アプリ。検索メタデータの必須化を免除。noindexとサイトマップ非掲載は必須 |
 | `/404.html` | エラーページ。同様に検索メタデータの必須化を免除し、noindexとサイトマップ非掲載を必須化 |
-| `/progress-sidecar/privacy/` | 日英が1つの文書内に併記される。自己canonicalとサイトマップ掲載は必須。別言語ページ・OG・JSON-LDを要求しない |
+| `/progress-sidecar/privacy/`、`/nagamaru-capture/privacy/` | 日英が1つの文書内に併記される。自己canonicalとサイトマップ掲載は必須。別言語ページ・OG・JSON-LDを要求しない |
 | `/midnight-cockpit/` | 現時点で英語のみ。日本語版ができた場合は自動的に日英hreflang検証の対象になる |
 | `/google9e6b85ab3daa42f4.html` | Search Console認証用テキスト。トークンの内容一致を検証し、HTMLメタデータとサイトマップ対象から除外 |
 | `x-default` | 任意。既存のVS Codeテーマページにはない。存在する場合は英語URLと日英での相互整合を検証 |

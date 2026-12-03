@@ -24,7 +24,8 @@ class SiteValidationTests(unittest.TestCase):
         self.write("asset.png", "image fixture")
         self.write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
         self.write("google9e6b85ab3daa42f4.html", "google-site-verification: google9e6b85ab3daa42f4.html\n")
-        self.urls = ["/", "/ja/", "/widget/", "/ja/widget/", "/midnight-cockpit/", "/progress-sidecar/privacy/"]
+        self.urls = ["/", "/ja/", "/widget/", "/ja/widget/", "/midnight-cockpit/",
+                     "/progress-sidecar/privacy/", "/nagamaru-capture/privacy/"]
         for url in self.urls:
             path = url.lstrip("/") + "index.html"
             lang = "ja" if url.startswith("/ja/") or "/privacy/" in url else "en"
@@ -90,8 +91,8 @@ class SiteValidationTests(unittest.TestCase):
 
     def test_valid_site_and_all_documented_exceptions(self):
         result = self.assertPass()
-        self.assertEqual(10, len(result.pages))
-        self.assertEqual(7, len(result.used_exceptions))
+        self.assertEqual(11, len(result.pages))
+        self.assertEqual(8, len(result.used_exceptions))
 
     def test_statistics_page_must_remain_unindexed(self):
         self.write("stats/index.html", '<html lang="ja"><head></head><body>Stats</body></html>')

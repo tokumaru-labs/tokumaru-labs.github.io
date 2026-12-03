@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ながまるキャプチャが端末内で扱う撮影画像、撮影したページのURLとタイトル、設定の使い道・保存期間・削除方法を説明します。">
+  <link rel="canonical" href="https://tokumaru-labs.github.io/nagamaru-capture/privacy/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <title>ながまるキャプチャ プライバシーポリシー / Nagamaru Capture Privacy Policy — Tokumaru Labs</title>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="crumbs" aria-label="パンくず"><a href="/ja/">Tokumaru Labs</a> / ながまるキャプチャ</nav>
+    <header class="site-head">
+      <h1>ながまるキャプチャ<br>プライバシーポリシー</h1>
+      <p class="meta">Tokumaru Labs · v0.3.9 · <time datetime="2026-12-03">2026年12月3日</time> · <a href="#english" lang="en">English</a></p>
+    </header>
+
+    <section aria-label="日本語">
+      <p>ながまるキャプチャは、利用者が選んだウェブページを撮影して、画像として保存・コピーする Chrome 拡張機能です。撮影と画像の結合は利用者の端末内で行います。撮影データが Tokumaru Labs や第三者に送信されることはありません。</p>
+
+      <h2>撮影時に扱う情報</h2>
+      <p>ツールバーやショートカットから撮影を開始すると、そのタブの表示内容を画像として取得します。ページの寸法やスクロール位置を調べ、画面を順に撮影してつなぎ合わせます。ページに個人情報が表示されている場合は、その内容も撮影画像に含まれます。</p>
+      <p>画像とともに、撮影元のURLとタイトル、撮影時刻、画像の寸法、撮影した画面数、所要時間などを保存します。これらはプレビュー表示、ファイル名の作成、同じページでの追加撮影に使います。撮影を指示したタブだけが対象です。</p>
+
+      <h2>保存場所と削除方法</h2>
+      <ul>
+        <li><strong>撮影結果</strong>は、端末内の拡張機能専用データベース（IndexedDB）に一時保存します。プレビューの「削除」で、その画像と撮影元の情報を削除できます。撮影から7日を過ぎた結果は、次に画像処理を開始した際に整理します。</li>
+        <li><strong>設定</strong>は Chrome のローカルストレージに保存します。画像形式、JPEG品質、ファイル名の書式、撮影を除外するドメインなどを設定画面で変更できます。拡張機能をアンインストールすると、Chrome が拡張機能内の設定と撮影結果を削除します。</li>
+        <li><strong>保存・コピーした画像</strong>は利用者が管理します。「画像を保存」で書き出したファイルは、必要に応じて保存先から削除してください。「コピー」を選ぶと画像をクリップボードに書き込みます。拡張機能がクリップボードの内容を読み取ることはありません。</li>
+      </ul>
+
+      <h2>データの用途と提供先</h2>
+      <p>Tokumaru Labs は、Chrome API を通じて得た情報を、この撮影機能の提供に限って利用し、Chrome ウェブストアのユーザーデータポリシーと制限付き使用の要件を遵守します。撮影データを販売・共有したり、広告、行動分析、信用評価、融資判断に使用したりすることはありません。開発者が画像や閲覧先を受け取って閲覧する仕組みもありません。</p>
+      <p><a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use/">Chrome ウェブストアの制限付き使用ポリシー</a></p>
+    </section>
+
+    <section id="english" lang="en" class="en" aria-labelledby="english-title">
+      <h2 id="english-title">Nagamaru Capture Privacy Policy</h2>
+      <p>Tokumaru Labs · v0.3.9 · 3 December 2026</p>
+      <p>Nagamaru Capture takes full-page screenshots when you start a capture. It captures and stitches the image on your device. The extension does not send screenshots, page titles or URLs to Tokumaru Labs or third parties.</p>
+      <h3>What the extension uses</h3>
+      <p>During capture, the extension reads the selected tab’s visible content, page dimensions and scroll position. Anything visible, including personal information, can appear in the screenshot. The extension temporarily stores the image, source URL and title, capture time, dimensions, number of captured views and duration to display the result, name the file and let you extend a capture on the same page.</p>
+      <h3>Storage and deletion</h3>
+      <p>Capture results are stored in the extension’s local IndexedDB. Use the delete button in the preview to remove a capture and its metadata. Results older than seven days are removed the next time image processing starts. Preferences such as image format, JPEG quality, filename template and excluded domains are stored in Chrome’s local extension storage. You can change them in the settings. Uninstalling the extension removes its local data.</p>
+      <p>Images you save as files stay where you saved them until you delete them. Choosing Copy writes the image to the clipboard. The extension does not read the clipboard.</p>
+      <h3>Use and sharing</h3>
+      <p>Tokumaru Labs uses information received through Chrome APIs solely to provide the capture feature and complies with the Chrome Web Store User Data Policy, including its Limited Use requirements. The extension does not sell or share capture data, use it for advertising, behavioral analytics, creditworthiness or lending, or provide the developer with access to your images or browsing activity.</p>
+    </section>
+    <footer><a href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/issues">Tokumaru Labs お問い合わせ / Contact</a></footer>
+  </main>
+</body>
+</html>
