@@ -6,8 +6,8 @@
   },
   "index.html": {
     "lastmod": "2026-12-04",
-    "reason": "Link the Nagamaru Capture product cards to their localized guides and describe PNG and JPEG export.",
-    "sha256": "272cdf168330c6535694787d58ebc4016ffdefe8fd22a5780b0611132846832f"
+    "reason": "Update the Japanese and English catalog and guides for the published Nagamaru Capture v0.3.9 release.",
+    "sha256": "b4e3041fd7619286993e3724820f9c69b34fa7428f6f2898ee6046628d2a0ee1"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -16,13 +16,13 @@
   },
   "ja/index.html": {
     "lastmod": "2026-12-04",
-    "reason": "Link the Nagamaru Capture product cards to their localized guides and describe PNG and JPEG export.",
-    "sha256": "6854dc7281ae1e94bf03a313f95ec573ec78d1beeba01c8d9d60fca67f3c1aa9"
+    "reason": "Update the Japanese and English catalog and guides for the published Nagamaru Capture v0.3.9 release.",
+    "sha256": "78357ed5717d3162f331520fe06c3380ee85d869e7b0683fed0ded62bae7b64b"
   },
   "ja/nagamaru-capture/index.html": {
     "lastmod": "2026-12-04",
-    "reason": "Add localized Nagamaru Capture product guides covering full-page screenshots, saving and store status.",
-    "sha256": "a06cf33b94e7c34ca64408ea91e1dac1bc2e250089be44aca2bd5fb2b763bd4a"
+    "reason": "Update the Japanese and English catalog and guides for the published Nagamaru Capture v0.3.9 release.",
+    "sha256": "ba0fec887d424f8462deec6b7c8537b5796aff0a8f4af33b700708784834fadb"
   },
   "ja/progress-sidecar/index.html": {
     "lastmod": "2026-12-04",
@@ -51,8 +51,8 @@
   },
   "nagamaru-capture/index.html": {
     "lastmod": "2026-12-04",
-    "reason": "Add localized Nagamaru Capture product guides covering full-page screenshots, saving and store status.",
-    "sha256": "2a295407dec76db5efd2198900f7b918fb3ed4610ec129d76cefe63b521ed2d9"
+    "reason": "Update the Japanese and English catalog and guides for the published Nagamaru Capture v0.3.9 release.",
+    "sha256": "645b7ad70eb5b76e39f3fe788b55f6976a2bea4757e2dd607d43edd80070a841"
   },
   "nagamaru-capture/privacy/index.html": {
     "lastmod": "2026-12-03",
