@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ながまるキャプチャ｜Chromeでページ全体のスクリーンショットを撮る | Tokumaru Labs</title>
+  <meta name="description" content="ながまるキャプチャは、長いウェブページを自動スクロールで撮影するChrome拡張機能です。ページ全体をPNG・JPEGで保存する手順、画像のコピー、無限スクロールの追加撮影、ストアの公開状況を紹介します。">
+  <meta name="theme-color" content="#0f1720">
+  <link rel="canonical" href="https://tokumaru-labs.github.io/ja/nagamaru-capture/">
+  <link rel="alternate" hreflang="ja" href="https://tokumaru-labs.github.io/ja/nagamaru-capture/">
+  <link rel="alternate" hreflang="en" href="https://tokumaru-labs.github.io/nagamaru-capture/">
+  <link rel="alternate" hreflang="x-default" href="https://tokumaru-labs.github.io/nagamaru-capture/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tokumaru Labs">
+  <meta property="og:title" content="ながまるキャプチャ｜Chromeでページ全体をスクロール撮影">
+  <meta property="og:description" content="スクロールしないと読めない長いページも、Chromeで撮影してPNG・JPEGに保存。使い方と公開状況を紹介します。">
+  <meta property="og:url" content="https://tokumaru-labs.github.io/ja/nagamaru-capture/">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/nagamaru-capture/hero-1280x800.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="ながまるのカメラと、スクロールして撮った画面が縦につながる様子のイラスト。">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ながまるキャプチャ",
+    "alternateName": "Nagamaru Capture",
+    "description": "Chromeでウェブページ全体をスクロール撮影し、端末内で画像をつなぎ合わせてPNGやJPEGに保存できる拡張機能。",
+    "applicationCategory": "BrowserApplication",
+    "softwareRequirements": "デスクトップ版Google Chrome",
+    "softwareVersion": "0.3.9",
+    "publisher": { "@type": "Organization", "name": "Tokumaru Labs" },
+    "image": "https://tokumaru-labs.github.io/assets/products/nagamaru-capture/hero-1280x800.webp",
+    "url": "https://tokumaru-labs.github.io/ja/nagamaru-capture/"
+  }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へ移動</a>
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="topbar__brand" href="/ja/">
+      <span class="topbar__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      Tokumaru Labs
+    </a>
+    <nav class="topnav" aria-label="メインメニュー">
+      <a href="/ja/#products">ツール一覧</a>
+      <a href="/nagamaru-capture/" lang="en" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article class="wrap">
+    <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">Tokumaru Labs</a> / ながまるキャプチャ</nav>
+    <header class="site-head">
+      <h1 class="guide-title">ながまるキャプチャ</h1>
+      <p class="tagline">Chrome拡張機能 · v0.3.9 · Chrome ウェブストアで公開中</p>
+    </header>
+    <p class="lead">ながまるキャプチャ（<span lang="en">Nagamaru Capture</span>）は、Chromeで開いたページを自動スクロールして、ページ全体のスクリーンショットを撮る拡張機能です。長いレシピなら、材料から作り方まで端末内で縦につなぎ、PNG・JPEGで保存したり、コピーしてノートに貼ったりできます。</p>
+    <div class="page-actions">
+      <a class="btn btn--primary" href="#how-to">ページ全体を撮る手順</a>
+      <a class="btn" href="/nagamaru-capture/privacy/">プライバシーポリシー</a>
+    </div>
+
+    <figure class="product-figure">
+      <img class="shot shot--hero" src="/assets/products/nagamaru-capture/hero-1280x800.webp"
+           width="1280" height="800" decoding="async"
+           alt="ピンクのカメラのマスコットと、スクロールして撮った画面が縦につながる様子のイラスト。">
+    </figure>
+
+    <h2 id="how-to">Chromeでページ全体のスクリーンショットを撮る手順</h2>
+    <ol class="guide-steps">
+      <li><strong>撮りたいページを開く</strong>パソコン版Chromeでページを開き、ツールバーのながまるのアイコンを押します。</li>
+      <li><strong>撮影するタブを開いたまま待つ</strong>ページが自動でスクロールします。同じウィンドウで別のタブに切り替えたり、別のページに移動したりすると撮影が中止されます。</li>
+      <li><strong>プレビューで保存・コピーを選ぶ</strong>ファイルに残すなら「画像を保存」、ノートなどに貼り付けるなら「コピー」を選びます。設定画面で保存形式やJPEGの画質を変更できます。</li>
+    </ol>
+
+    <h2>長いページや無限スクロールの場合</h2>
+    <p>通常のページは縦につないだ画像になります。画像が大きすぎるときは自動で複数枚に分かれます。スクロールするたびに記事が増えるページでは、いったん撮影が止まります。続きも残したいときは、元のタブを開いたままプレビューから追加撮影できます。</p>
+
+    <h2>撮った画像はどこに保存される？</h2>
+    <p>画像の結合もプレビューの一時保存も端末内で行います。プレビューの「削除」で画像と撮影元の情報を消せます。書き出したPNGやJPEGは保存先に残ります。保管期間と削除方法は<a href="/nagamaru-capture/privacy/">プライバシーポリシー</a>にまとめています。</p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-grid" aria-label="関連リンク">
+      <a href="/ja/#chrome-extensions">ほかのChrome拡張機能</a>
+      <a href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/issues">お問い合わせ・不具合報告</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
