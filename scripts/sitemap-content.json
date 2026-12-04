@@ -1,28 +1,28 @@
 {
   "arcade-counter-timer/index.html": {
-    "lastmod": "2026-10-27",
-    "reason": "Initial audit: latest page content update in fd39da9c09299a37104a9d2919464c706d30a218",
-    "sha256": "df8eedb9332c841c1404a304ecca336223bc5a87ff65bcd12670b7b53e2fa5c7"
+    "lastmod": "2026-12-04",
+    "reason": "Show the 0.3.1 release, Space Age changes, and current localized product previews.",
+    "sha256": "9b06dfb90e451c1838b32d3b9ef39d15f9c3b83675fcbb5d53a54cd093be0299"
   },
   "index.html": {
-    "lastmod": "2026-12-03",
-    "reason": "TOKU CONTROL v0.5.0: published downloads, Monitor Deck and Globe guide, privacy details and current demo images.",
-    "sha256": "2c071cbe1c688b3f61da6884d607a45df8fd272f8f7bdfe2e88faa8b2c2c7ba3"
+    "lastmod": "2026-12-04",
+    "reason": "Show verified distribution versions and availability, localized product previews, and the Marketplace install link.",
+    "sha256": "81267f7728d8a586ea6138da09902a662bae73931024a3050a742d0c8edb24ae"
   },
   "ja/arcade-counter-timer/index.html": {
-    "lastmod": "2026-10-27",
-    "reason": "Initial audit: latest page content update in fd39da9c09299a37104a9d2919464c706d30a218",
-    "sha256": "882775270092efe3f5c5a713584eaac2b39d76ba6ab1ccb3a2ef214a1a8ce4e3"
+    "lastmod": "2026-12-04",
+    "reason": "Show the 0.3.1 release, Space Age changes, and current localized product previews.",
+    "sha256": "a74c2ae87be3efceec59afd51835c1d40551c4c82352b2999790423a1ab5fa62"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-03",
-    "reason": "TOKU CONTROL v0.5.0: published downloads, Monitor Deck and Globe guide, privacy details and current demo images.",
-    "sha256": "7ef72be20ec65cd09284320cd05857eb8b715b51e94dfcfced6cbea72c6d251c"
+    "lastmod": "2026-12-04",
+    "reason": "Show verified distribution versions and availability, localized product previews, and the Marketplace install link.",
+    "sha256": "4a4db540ddb7905acd2a3488e262370fed24892221a9762c1af45010f0306204"
   },
   "ja/progress-sidecar/index.html": {
-    "lastmod": "2026-11-13",
-    "reason": "Correct the visible and structured Task Meter version on both product pages to the Chrome Web Store release 0.3.0.",
-    "sha256": "e3d0b0c0aad7046bb6241d03372f060e8668c022d1d5d5b00bba6ad784cbdda8"
+    "lastmod": "2026-12-04",
+    "reason": "Document Focus, compact mode, resume notes and recent-pace estimates in 0.3.0.",
+    "sha256": "86a0ac10da47e7b137d83592478b3b3ce1bdb6cb8f7783450075924d51927ae4"
   },
   "ja/toku-control/index.html": {
     "lastmod": "2026-12-03",
@@ -30,9 +30,9 @@
     "sha256": "5edab91d26246c0b31c78c9064a2a7d499741b79ac4b4bf86f6b4bcab14867ea"
   },
   "ja/transcript-sidecar/index.html": {
-    "lastmod": "2026-11-23",
-    "reason": "Terminology clarification only: add （文字起こし） after 字幕 in the Japanese lead; retain lastmod because product behavior and substantive guidance are unchanged.",
-    "sha256": "a5a10a49429779dbcb2964729d59f8e8004c6329e5d0a8d20aef258d9ff35ddc"
+    "lastmod": "2026-12-04",
+    "reason": "Document the published 0.6.3 panels, caption search, optional CC recovery and local settings.",
+    "sha256": "d7ef39eb05a8dbdb68a8139dba73d3d1eea432fc3938b9ecbc31fcb6f298ef29"
   },
   "ja/vscode-themes/index.html": {
     "lastmod": "2026-10-25",
@@ -40,9 +40,9 @@
     "sha256": "21a46aef1e61a8e32aa28fd13ea0aadb8cfe63bd09c7d056bc4d9f45996dc72b"
   },
   "midnight-cockpit/index.html": {
-    "lastmod": "2026-09-09",
-    "reason": "Initial audit: latest page content update in 1f2a5958afb34366af4fea6d469378e9900c37f0",
-    "sha256": "28feef85bb1e519e42c3f6a3bcd8f24eabd9ccb8e4316336ca6b5df19532d0ec"
+    "lastmod": "2026-12-04",
+    "reason": "Distinguish the Chrome Web Store version 0.1.0 from the GitHub Classic release 0.1.1 and illustrate the tab and toolbar colors.",
+    "sha256": "f5f0a62b96226d8dce9495def32e428852f32af8fac58712bea08f64e6a3d939"
   },
   "nagamaru-capture/privacy/index.html": {
     "lastmod": "2026-12-03",
@@ -50,9 +50,9 @@
     "sha256": "64677935ad28bb8d5ec7a9a85e3df19f4607bd2e5849f82297966031764441e7"
   },
   "progress-sidecar/index.html": {
-    "lastmod": "2026-11-13",
-    "reason": "Correct the visible and structured Task Meter version on both product pages to the Chrome Web Store release 0.3.0.",
-    "sha256": "b8d22366fe934222122c893ef1f484f12e8b7d6e18458ac0f317cd4792fdabc7"
+    "lastmod": "2026-12-04",
+    "reason": "Document Focus, compact mode, resume notes and recent-pace estimates in 0.3.0.",
+    "sha256": "ea1ca4a9698fe73eb36c9040b9cdc9ec754117d99023bcb1ee909c1342e6a81e"
   },
   "progress-sidecar/privacy/index.html": {
     "lastmod": "2026-07-23",
@@ -65,9 +65,9 @@
     "sha256": "d512b7adad01ddfd2f0aa7405c7d13dfa780c4de2fedbd4bcdfc93a639882a70"
   },
   "transcript-sidecar/index.html": {
-    "lastmod": "2026-11-23",
-    "reason": "Updated the guides for 0.5.1 caption selection and clarified when player caption recovery can work.",
-    "sha256": "125c2d37d58e47858866109264dae3aec5fa4f6618408f65ae9b82b5350b09bd"
+    "lastmod": "2026-12-04",
+    "reason": "Document the published 0.6.3 panels, caption search, optional CC recovery and local settings.",
+    "sha256": "105dee7eaa34caa9bd4b6d4c91be29d35485c7fb03832885016379759f81a98b"
   },
   "vscode-themes/index.html": {
     "lastmod": "2026-10-25",
