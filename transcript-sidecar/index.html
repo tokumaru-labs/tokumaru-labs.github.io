@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>YouTube Transcript Chrome Extension — Copy & Save | Transcript Sidecar</title>
-<meta name="description" content="Transcript Sidecar is a Chrome Side Panel extension to view, copy, format, and export YouTube transcripts. No account, tracking, ads, or transcript server.">
+<meta name="description" content="Search, copy, and save YouTube captions in Chrome’s side panel or in a movable panel on the video page. Export the full transcript as TXT or Markdown.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/transcript-sidecar/">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
 <meta property="og:title" content="Transcript Sidecar — Copy and save YouTube transcripts">
-<meta property="og:description" content="View, copy, format, and export YouTube transcripts from Chrome's Side Panel. No account, tracking, or ads.">
+<meta property="og:description" content="Read YouTube captions beside the video or in a movable panel. Search for a phrase, jump to its timestamp, and save the transcript.">
 <meta property="og:url" content="https://tokumaru-labs.github.io/transcript-sidecar/">
 <meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/transcript-sidecar/og-1200x630.png">
 <meta property="og:image:width" content="1200">
@@ -31,7 +31,7 @@
   "name": "Transcript Sidecar",
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "Chrome",
-  "softwareVersion": "0.5.1",
+  "softwareVersion": "0.6.3",
   "publisher": { "@type": "Organization", "name": "Tokumaru Labs" },
   "url": "https://tokumaru-labs.github.io/transcript-sidecar/"
 }
@@ -63,10 +63,10 @@
 
     <header class="site-head">
       <h1 class="brand">Transcript Sidecar</h1>
-      <p class="tagline">Chrome Extension · version 0.5.1 · Tokumaru Labs</p>
+      <p class="tagline">Chrome Extension · version 0.6.3 · Tokumaru Labs</p>
     </header>
 
-    <p class="lead">Free Chrome extension to view, copy, and format available YouTube captions in the Side Panel. Copy with timestamps or save readable transcripts as TXT or Markdown — no account required.</p>
+    <p class="lead">Read available YouTube captions in Chrome’s side panel or in a movable panel on the video page. Copy the transcript with timestamps or save the full transcript as TXT or Markdown.</p>
     <p class="lead-ja" lang="ja"><a href="/ja/transcript-sidecar/" hreflang="ja">YouTube字幕のコピー・保存方法を日本語で読む</a></p>
 
     <div class="page-actions">
@@ -83,12 +83,12 @@
 
     <h2>Key features</h2>
     <ul class="feature-list">
-      <li>Opens in the Chrome Side Panel, next to the video.</li>
+      <li>Read captions beside the video in Chrome’s side panel, or switch to the floating panel and drag it to a convenient spot.</li>
       <li>Reads the available caption tracks from the current YouTube video.</li>
       <li>One-click <strong>Copy full transcript</strong>, with artificial caption line breaks removed.</li>
       <li><strong>Readable copy</strong> that keeps the wording but adds paragraph breaks; export as <code>.txt</code> or <code>.md</code>.</li>
       <li>Copy with timestamps, or as Markdown with the video title, URL, and caption language.</li>
-      <li>Search for a word or phrase to see matching captions with the line before and after. Select a timestamp to play that passage. Copy and export still include the full transcript.</li>
+      <li>Search for a phrase even when YouTube splits it across caption lines. Results show the surrounding lines, and copying or exporting still includes the whole transcript.</li>
       <li>Click a transcript timestamp to seek the video. Switch the interface between <strong>Japanese and English</strong> at any time.</li>
     </ul>
 
@@ -110,7 +110,7 @@
     <h3>Can I keep the video title and link?</h3>
     <p>Yes. Markdown export includes the title, source URL, caption language information, and paragraph-formatted transcript.</p>
     <h3>What if the transcript does not load?</h3>
-    <p>Check that the video has captions, reload the video page, and reopen the extension. Some videos and live streams do not expose usable captions. If the problem continues, use the <a href="https://github.com/tokumaru-labs/transcript-sidecar/issues">support page</a>.</p>
+    <p>Check that the video has captions, reload the video page, and reopen the extension. If the usual lookup fails, optional automatic CC recovery can briefly turn on the player’s captions to retry the selected track. You can set Sidecar to turn CC off again if it switched CC on. Some videos and live streams do not expose usable captions. If the problem continues, use the <a href="https://github.com/tokumaru-labs/transcript-sidecar/issues">support page</a>.</p>
     <h3>Can I use it with members-only videos?</h3>
     <p>Sign in to a YouTube account that can already play the video. You do not need a separate Sidecar account. Turn on CC in your chosen language and play the video. In the side panel, select the same caption track if needed, then press Reload.</p>
     <p>If captions still do not load, Sidecar can retry a recent request the player made for that track. Recovery depends on the browser still having that request. Sidecar does not grant membership access or transcribe audio.</p>
@@ -120,7 +120,7 @@
       <li>No account, no analytics, no ads, and no developer-operated transcript server.</li>
       <li>Captions are retrieved from YouTube. Copying, formatting, and file export are performed locally.</li>
       <li>Transcript text is not sent to Tokumaru Labs or a developer-operated transcript server.</li>
-      <li>The interface-language preference is saved on your device. Website access is limited to YouTube.</li>
+      <li>The interface language, floating-panel position, and CC recovery settings stay on your device. Sidecar keeps no history of caption text or searches. Website access is limited to YouTube.</li>
       <li>Read the <a href="https://github.com/tokumaru-labs/transcript-sidecar/blob/main/PRIVACY.md">privacy policy</a> for details.</li>
     </ul>
 
