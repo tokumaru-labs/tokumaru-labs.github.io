@@ -31,8 +31,8 @@
   },
   "ja/transcript-sidecar/index.html": {
     "lastmod": "2026-11-23",
-    "reason": "Updated the guides for 0.5.1 caption selection and clarified when player caption recovery can work.",
-    "sha256": "c6ab604b439bb6d528f5e5d32e3c3a91b542d3357a2412f6bb4d128df9cc7e11"
+    "reason": "Terminology clarification only: add （文字起こし） after 字幕 in the Japanese lead; retain lastmod because product behavior and substantive guidance are unchanged.",
+    "sha256": "a5a10a49429779dbcb2964729d59f8e8004c6329e5d0a8d20aef258d9ff35ddc"
   },
   "ja/vscode-themes/index.html": {
     "lastmod": "2026-10-25",
