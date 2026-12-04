@@ -6,8 +6,8 @@
   },
   "index.html": {
     "lastmod": "2026-12-04",
-    "reason": "Show verified distribution versions and availability, localized product previews, and the Marketplace install link.",
-    "sha256": "81267f7728d8a586ea6138da09902a662bae73931024a3050a742d0c8edb24ae"
+    "reason": "Link the Nagamaru Capture product cards to their localized guides and describe PNG and JPEG export.",
+    "sha256": "272cdf168330c6535694787d58ebc4016ffdefe8fd22a5780b0611132846832f"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -16,8 +16,13 @@
   },
   "ja/index.html": {
     "lastmod": "2026-12-04",
-    "reason": "Show verified distribution versions and availability, localized product previews, and the Marketplace install link.",
-    "sha256": "4a4db540ddb7905acd2a3488e262370fed24892221a9762c1af45010f0306204"
+    "reason": "Link the Nagamaru Capture product cards to their localized guides and describe PNG and JPEG export.",
+    "sha256": "6854dc7281ae1e94bf03a313f95ec573ec78d1beeba01c8d9d60fca67f3c1aa9"
+  },
+  "ja/nagamaru-capture/index.html": {
+    "lastmod": "2026-12-04",
+    "reason": "Add localized Nagamaru Capture product guides covering full-page screenshots, saving and store status.",
+    "sha256": "a06cf33b94e7c34ca64408ea91e1dac1bc2e250089be44aca2bd5fb2b763bd4a"
   },
   "ja/progress-sidecar/index.html": {
     "lastmod": "2026-12-04",
@@ -44,10 +49,15 @@
     "reason": "Distinguish the Chrome Web Store version 0.1.0 from the GitHub Classic release 0.1.1 and illustrate the tab and toolbar colors.",
     "sha256": "f5f0a62b96226d8dce9495def32e428852f32af8fac58712bea08f64e6a3d939"
   },
+  "nagamaru-capture/index.html": {
+    "lastmod": "2026-12-04",
+    "reason": "Add localized Nagamaru Capture product guides covering full-page screenshots, saving and store status.",
+    "sha256": "2a295407dec76db5efd2198900f7b918fb3ed4610ec129d76cefe63b521ed2d9"
+  },
   "nagamaru-capture/privacy/index.html": {
     "lastmod": "2026-12-03",
-    "reason": "Add the Nagamaru Capture privacy policy and link to it from the product cards.",
-    "sha256": "64677935ad28bb8d5ec7a9a85e3df19f4607bd2e5849f82297966031764441e7"
+    "reason": "Add navigation to the product guides; the policy text and its revision date are unchanged.",
+    "sha256": "7494ce0329784a6edb3d259e03276fc574ed53ce9203cf8448c7e5e207d43829"
   },
   "progress-sidecar/index.html": {
     "lastmod": "2026-12-04",
