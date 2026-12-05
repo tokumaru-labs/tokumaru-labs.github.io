@@ -6,8 +6,8 @@
   },
   "index.html": {
     "lastmod": "2026-12-05",
-    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
-    "sha256": "79d99d71858bc2f5c05eb25816f2e95353b89d70878cf649eebc3b40977e3b29"
+    "reason": "Add the verified Nagamaru Capture Chrome Web Store install link to the Japanese and English catalog and guides.",
+    "sha256": "d5bd75fc6affa0233aace16f08d5e6aeb5fddbf4dff98a027b40543ede5dfab9"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -16,8 +16,8 @@
   },
   "ja/index.html": {
     "lastmod": "2026-12-05",
-    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
-    "sha256": "806a1609b53142022a901a221f73a2c2e95164a32b0802b5765c209f8fc71b89"
+    "reason": "Add the verified Nagamaru Capture Chrome Web Store install link to the Japanese and English catalog and guides.",
+    "sha256": "005168c09d0acf7608b13205b66742fede58d5aa1fe0a4cb484ed370a9caf325"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -25,9 +25,9 @@
     "sha256": "dc6759deada8a71415fcfcd8a0c459dfd27adef7f0e1e9f4f94d528169b1ec31"
   },
   "ja/nagamaru-capture/index.html": {
-    "lastmod": "2026-12-04",
-    "reason": "Update the Japanese and English catalog and guides for the published Nagamaru Capture v0.3.9 release.",
-    "sha256": "ba0fec887d424f8462deec6b7c8537b5796aff0a8f4af33b700708784834fadb"
+    "lastmod": "2026-12-05",
+    "reason": "Add the verified Nagamaru Capture Chrome Web Store install link to the Japanese and English catalog and guides.",
+    "sha256": "ef0692af7ff081c540a5070435e527d025a4bdae59f23e0ec62edf7d22932a20"
   },
   "ja/progress-sidecar/index.html": {
     "lastmod": "2026-12-04",
@@ -55,9 +55,9 @@
     "sha256": "2f45fb091a916ffd7c2a9f4aebdc5aa1127ab6cd55ee321156f29ae7b4d06d32"
   },
   "nagamaru-capture/index.html": {
-    "lastmod": "2026-12-04",
-    "reason": "Update the Japanese and English catalog and guides for the published Nagamaru Capture v0.3.9 release.",
-    "sha256": "645b7ad70eb5b76e39f3fe788b55f6976a2bea4757e2dd607d43edd80070a841"
+    "lastmod": "2026-12-05",
+    "reason": "Add the verified Nagamaru Capture Chrome Web Store install link to the Japanese and English catalog and guides.",
+    "sha256": "bfdbec2d24d86aef9424835682125db541ed996d8025dc51fdb5be5398d503f0"
   },
   "nagamaru-capture/privacy/index.html": {
     "lastmod": "2026-12-03",
