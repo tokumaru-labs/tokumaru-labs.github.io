@@ -33,7 +33,6 @@ EXCEPTIONS = {
     "toku-chime/index.html": "Hidden app: no search metadata required; noindex and sitemap exclusion required.",
     "404.html": "Error page: no search metadata required; noindex and sitemap exclusion required.",
     **dict.fromkeys(POLICY_PAGES, "One bilingual policy document: canonical required; hreflang, OG and JSON-LD optional."),
-    "midnight-cockpit/index.html": "English-only product: no hreflang required while no Japanese counterpart exists.",
     VERIFICATION: "Search Console verification token, not an HTML page; exact content checked, excluded from sitemap.",
 }
 IGNORED_DIRS = {"node_modules", "__pycache__"}
@@ -246,7 +245,7 @@ class Validator:
         en_path = page.path.removeprefix("ja/")
         ja_path = "ja/" + en_path
         paired = en_path in self.pages and ja_path in self.pages
-        optional = page.path in HIDDEN or page.path in POLICY_PAGES or page.path == "midnight-cockpit/index.html"
+        optional = page.path in HIDDEN or page.path in POLICY_PAGES
         if not paired and optional and not entries:
             return
         self.check(paired, "hreflang", page.path, f"Missing language counterpart: {en_path} / {ja_path}")

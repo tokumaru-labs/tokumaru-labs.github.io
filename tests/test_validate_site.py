@@ -24,13 +24,13 @@ class SiteValidationTests(unittest.TestCase):
         self.write("asset.png", "image fixture")
         self.write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
         self.write("google9e6b85ab3daa42f4.html", "google-site-verification: google9e6b85ab3daa42f4.html\n")
-        self.urls = ["/", "/ja/", "/widget/", "/ja/widget/", "/midnight-cockpit/",
+        self.urls = ["/", "/ja/", "/widget/", "/ja/widget/", "/midnight-cockpit/", "/ja/midnight-cockpit/",
                      "/progress-sidecar/privacy/", "/nagamaru-capture/privacy/"]
         for url in self.urls:
             path = url.lstrip("/") + "index.html"
             lang = "ja" if url.startswith("/ja/") or "/privacy/" in url else "en"
             base = url[3:] if url.startswith("/ja/") else url
-            pair = base in {"/", "/widget/"}
+            pair = base in {"/", "/widget/", "/midnight-cockpit/"}
             links = (f'<link rel="alternate" hreflang="en" href="{SITE}{base}">'
                      f'<link rel="alternate" hreflang="ja" href="{SITE}/ja{base}">') if pair else ""
             kind = "Organization" if url in {"/", "/ja/"} else "SoftwareApplication"
@@ -91,8 +91,8 @@ class SiteValidationTests(unittest.TestCase):
 
     def test_valid_site_and_all_documented_exceptions(self):
         result = self.assertPass()
-        self.assertEqual(11, len(result.pages))
-        self.assertEqual(8, len(result.used_exceptions))
+        self.assertEqual(12, len(result.pages))
+        self.assertEqual(7, len(result.used_exceptions))
 
     def test_statistics_page_must_remain_unindexed(self):
         self.write("stats/index.html", '<html lang="ja"><head></head><body>Stats</body></html>')
@@ -188,9 +188,11 @@ class SiteValidationTests(unittest.TestCase):
         self.replace("ja/widget/index.html", '<html lang="ja">', '<html lang="en">')
         self.assertError("hreflang")
 
-    def test_adding_a_counterpart_removes_single_language_exception(self):
-        self.write("ja/midnight-cockpit/index.html", (self.root / "midnight-cockpit/index.html").read_text())
-        result = self.assertError("hreflang")
+    def test_midnight_cockpit_requires_its_japanese_guide(self):
+        (self.root / "ja/midnight-cockpit/index.html").unlink()
+        for lang, route in (("en", "/midnight-cockpit/"), ("ja", "/ja/midnight-cockpit/")):
+            self.replace("midnight-cockpit/index.html", f'<link rel="alternate" hreflang="{lang}" href="{SITE}{route}">', "")
+        result = self.assertError("hreflang", "Missing language counterpart")
         self.assertTrue(any(i.path == "midnight-cockpit/index.html" and i.code == "hreflang" for i in result.issues))
 
     def test_optional_x_default_is_checked_when_present(self):
