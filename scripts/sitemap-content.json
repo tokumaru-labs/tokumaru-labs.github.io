@@ -5,9 +5,9 @@
     "sha256": "9b06dfb90e451c1838b32d3b9ef39d15f9c3b83675fcbb5d53a54cd093be0299"
   },
   "index.html": {
-    "lastmod": "2026-12-04",
-    "reason": "Update the Japanese and English catalog and guides for the published Nagamaru Capture v0.3.9 release.",
-    "sha256": "b4e3041fd7619286993e3724820f9c69b34fa7428f6f2898ee6046628d2a0ee1"
+    "lastmod": "2026-12-05",
+    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
+    "sha256": "79d99d71858bc2f5c05eb25816f2e95353b89d70878cf649eebc3b40977e3b29"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -15,9 +15,14 @@
     "sha256": "a74c2ae87be3efceec59afd51835c1d40551c4c82352b2999790423a1ab5fa62"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-04",
-    "reason": "Update the Japanese and English catalog and guides for the published Nagamaru Capture v0.3.9 release.",
-    "sha256": "78357ed5717d3162f331520fe06c3380ee85d869e7b0683fed0ded62bae7b64b"
+    "lastmod": "2026-12-05",
+    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
+    "sha256": "806a1609b53142022a901a221f73a2c2e95164a32b0802b5765c209f8fc71b89"
+  },
+  "ja/midnight-cockpit/index.html": {
+    "lastmod": "2026-12-05",
+    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
+    "sha256": "dc6759deada8a71415fcfcd8a0c459dfd27adef7f0e1e9f4f94d528169b1ec31"
   },
   "ja/nagamaru-capture/index.html": {
     "lastmod": "2026-12-04",
@@ -40,14 +45,14 @@
     "sha256": "d7ef39eb05a8dbdb68a8139dba73d3d1eea432fc3938b9ecbc31fcb6f298ef29"
   },
   "ja/vscode-themes/index.html": {
-    "lastmod": "2026-10-25",
-    "reason": "Initial audit: latest page content update in c62838f4c148b96d012d7091737c35b34f0e21b4",
-    "sha256": "21a46aef1e61a8e32aa28fd13ea0aadb8cfe63bd09c7d056bc4d9f45996dc72b"
+    "lastmod": "2026-12-05",
+    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
+    "sha256": "0669a8a3e60b021ad12286d604dd741ce30cbcd77684136a166d9a906ea3b38c"
   },
   "midnight-cockpit/index.html": {
-    "lastmod": "2026-12-04",
-    "reason": "Distinguish the Chrome Web Store version 0.1.0 from the GitHub Classic release 0.1.1 and illustrate the tab and toolbar colors.",
-    "sha256": "f5f0a62b96226d8dce9495def32e428852f32af8fac58712bea08f64e6a3d939"
+    "lastmod": "2026-12-05",
+    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
+    "sha256": "2f45fb091a916ffd7c2a9f4aebdc5aa1127ab6cd55ee321156f29ae7b4d06d32"
   },
   "nagamaru-capture/index.html": {
     "lastmod": "2026-12-04",
