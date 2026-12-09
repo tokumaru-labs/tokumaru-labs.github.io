@@ -189,3 +189,6 @@ body[data-theme] :focus-visible{outline-color:var(--accent)}
  body[data-theme] .category-link__text>span{font-size:9px}
 }
 @media(prefers-reduced-motion:reduce){body[data-theme] *,body[data-theme] *::before,body[data-theme] *::after{transition:none!important;animation:none!important}}
+
+/* Keep the hidden After Hours door hidden until its five-tap sequence completes. */
+body[data-theme] .after-hours-door[hidden]{display:none}
