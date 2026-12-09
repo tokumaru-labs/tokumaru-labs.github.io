@@ -28,6 +28,10 @@ jobs:
         id: python
         with:
           python-version: "3.12"
+      - name: Check retro UI and browser test JavaScript syntax
+        run: |
+          node --check assets/retro-theme.js
+          node --check tests/after-hours.cjs
       - name: Test the validator against valid and broken fixtures
         run: |
           if python -m unittest discover -s tests -p 'test_validate_site.py' -v; then

@@ -192,3 +192,108 @@ body[data-theme] :focus-visible{outline-color:var(--accent)}
 
 /* Keep the hidden After Hours door hidden until its five-tap sequence completes. */
 body[data-theme] .after-hours-door[hidden]{display:none}
+
+
+/* Functional application menubar and accessible dropdowns. */
+.retro-app-window{overflow:visible}
+.retro-menubar{
+  position:relative;z-index:2;display:flex;align-items:center;justify-content:flex-start;
+  flex-wrap:wrap;gap:2px;min-height:36px;padding:3px 8px;overflow:visible;
+  font:11px/1.2 "Courier New",monospace
+}
+.retro-menubar::before,.retro-menubar::after{content:none;display:none}
+.retro-menu-group{position:relative;display:inline-flex;align-items:center}
+.retro-menu-trigger{
+  appearance:none;min-height:28px;padding:5px 10px;color:var(--menubar-ink);
+  background:transparent;border:1px solid transparent;border-radius:0;
+  font:700 11px/1.2 "Courier New",monospace;letter-spacing:.025em;cursor:pointer
+}
+.retro-menu-trigger:hover,.retro-menu-trigger[aria-expanded="true"]{
+  color:#07165c;background:#f2f2eb;border-color:#fff #777 #777 #fff
+}
+.retro-menu-trigger:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.retro-menu-popup{
+  position:absolute;top:calc(100% + 2px);left:0;z-index:150;display:flex;flex-direction:column;gap:1px;
+  width:max-content;min-width:218px;max-width:min(330px,calc(100vw - 24px));
+  max-height:min(62vh,520px);overflow:auto;padding:4px;color:var(--ink);background:var(--surface);
+  border:2px solid;border-color:var(--edge-hi) var(--edge-lo) var(--edge-lo) var(--edge-hi);
+  box-shadow:6px 7px 0 rgba(0,0,0,.32)
+}
+.retro-menu-popup[hidden]{display:none!important}
+.retro-menu-group.is-right .retro-menu-popup{left:auto;right:0}
+.retro-menu-item{
+  appearance:none;display:flex;align-items:center;width:100%;min-height:30px;padding:6px 9px;
+  color:var(--ink);background:transparent;border:1px solid transparent;border-radius:0;
+  font:11px/1.35 "Courier New","Yu Gothic UI",sans-serif;text-align:left;text-decoration:none;cursor:pointer
+}
+.retro-menu-item:hover,.retro-menu-item:focus-visible{
+  color:#fff;background:#123d92;border-color:#5e8bd1 #07165c #07165c #5e8bd1;
+  outline:none;text-decoration:none
+}
+.retro-menu-item[disabled],.retro-menu-item[aria-disabled="true"]{color:var(--soft);opacity:.48;cursor:not-allowed}
+.retro-menu-item[disabled]:hover,.retro-menu-item[disabled]:focus-visible{
+  color:var(--soft);background:transparent;border-color:transparent
+}
+.retro-menu-separator{height:1px;min-height:1px;margin:3px 4px;background:var(--line);opacity:.8}
+.retro-menu-heading{padding:5px 9px 3px;color:var(--soft);font:700 9px/1.2 "Courier New",monospace;letter-spacing:.09em;text-transform:uppercase}
+.retro-sr-only{
+  position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;
+  overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important
+}
+.retro-statusbar::after{content:"THEME: " attr(data-theme-label);text-transform:uppercase}
+
+/* Theme-specific menu treatments. */
+body[data-theme="arcade"] .retro-menu-trigger:hover,
+body[data-theme="arcade"] .retro-menu-trigger[aria-expanded="true"]{
+  color:#080d2b;background:#5be6e4;border-color:#c6ffff #1e5e84 #1e5e84 #c6ffff
+}
+body[data-theme="arcade"] .retro-menu-popup{
+  color:#eaf8ff;background:#11183b;border-color:#4be5f5 #1b1a47 #1b1a47 #4be5f5;
+  box-shadow:0 0 18px rgba(75,229,245,.2),5px 6px 0 rgba(0,0,0,.45)
+}
+body[data-theme="arcade"] .retro-menu-item{color:#bafaff}
+body[data-theme="arcade"] .retro-menu-item:hover,body[data-theme="arcade"] .retro-menu-item:focus-visible{
+  color:#120c2e;background:#5be6e4;border-color:#c6ffff #1e5e84 #1e5e84 #c6ffff
+}
+body[data-theme="arcade"] .retro-menu-item[disabled]{color:#7b91af}
+body[data-theme="arcade"] .retro-menu-separator{background:#3b83ae}
+body[data-theme="arcade"] .retro-menu-heading{color:#ff80df}
+body[data-theme="bbs"] .retro-menu-trigger:hover,body[data-theme="bbs"] .retro-menu-trigger[aria-expanded="true"]{
+  color:#020803;background:#62ff75;border-color:#a5ffad
+}
+body[data-theme="bbs"] .retro-menu-popup{
+  color:#62ff75;background:#020803;border-color:#3fb34e #123019 #123019 #3fb34e;
+  box-shadow:0 0 18px rgba(70,255,95,.18),5px 6px 0 rgba(0,0,0,.55)
+}
+body[data-theme="bbs"] .retro-menu-item{color:#62ff75}
+body[data-theme="bbs"] .retro-menu-item:hover,body[data-theme="bbs"] .retro-menu-item:focus-visible{
+  color:#020803;background:#62ff75;border-color:#a5ffad
+}
+body[data-theme="bbs"] .retro-menu-item[disabled]{color:#347c40}
+body[data-theme="bbs"] .retro-menu-separator{background:#237d32}
+body[data-theme="bbs"] .retro-menu-heading{color:#ffd65e}
+@media(max-width:720px){
+  .retro-menubar{gap:1px;padding:4px 6px}
+  .retro-menu-trigger{padding:6px 8px;font-size:10px}
+  .retro-menu-popup{max-width:calc(100vw - 28px);max-height:55vh}
+}
+@media(max-width:390px){
+  .retro-menubar{gap:0;padding:3px 4px}
+  .retro-menu-trigger{min-height:30px;padding:5px 6px;font-size:9px}
+  .retro-menu-popup{min-width:190px}
+}
+
+
+@media print{
+  body[data-theme]{padding:0!important;background:#fff!important;color:#111!important}
+  body[data-theme]::after,.retro-windowbar,.retro-menubar,.retro-statusbar,
+  .retro-theme-controls,body[data-theme] .topnav{display:none!important}
+  .retro-app-window{width:100%;margin:0;border:0;box-shadow:none;overflow:visible}
+  body[data-theme] .topbar,body[data-theme] main,body[data-theme] .pcard,
+  body[data-theme] .pcard__body,body[data-theme] .phil{color:#111!important;background:#fff!important;box-shadow:none!important}
+  body[data-theme] .hero{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  body[data-theme] .pcard,body[data-theme] .phil{break-inside:avoid;page-break-inside:avoid}
+  body[data-theme] .pcard__title,body[data-theme] .pcard__title a,
+  body[data-theme] .pcard__desc,body[data-theme] .pcard__desc-ja,
+  body[data-theme] .section>h2,body[data-theme] .product-group__heading h3{color:#111!important}
+}

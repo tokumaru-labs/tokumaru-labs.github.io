@@ -21,9 +21,78 @@ const server=http.createServer((req,res)=>{
  try{
   browser=await chromium.launch({executablePath:process.env.AFTER_HOURS_CHROMIUM||undefined,headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
   const page=await browser.newPage({viewport:{width:1280,height:1000}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.addInitScript(()=>{Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async value=>{window.__retroClipboard=value;}}});window.print=()=>{window.__retroPrintCalled=true;};});
   if(process.env.AFTER_HOURS_FONT_CSS){const p=process.env.AFTER_HOURS_FONT_CSS;const css=fs.readFileSync(p,'utf8').replace(/url\(([^)]+)\)/g,(_,v)=>'url(data:font/woff2;base64,'+fs.readFileSync(path.resolve(path.dirname(p),v)).toString('base64')+')');await page.addInitScript(content=>document.addEventListener('DOMContentLoaded',()=>{const style=document.createElement('style');style.textContent=content+'h1,h2,.intro-copy,.tool-body p,.open{font-family:"Noto Sans JP",sans-serif!important}';document.head.append(style)}),css)}
   for(const route of ['/','/ja/']){
    await page.goto(base+route);
+   const menuButtons=page.locator('.retro-menubar [data-retro-menu-trigger]');
+   ok(await menuButtons.count()===5,route+' five interactive application menus render');
+   ok(await page.locator('.retro-theme-button').filter({hasText:'CLASSIC'}).count()===1,route+' visible theme label is CLASSIC');
+   ok(await page.locator('[data-retro-menu-trigger="file"]').getAttribute('aria-haspopup')==='menu',route+' menubar trigger exposes menu semantics');
+
+   await page.locator('[data-retro-menu-trigger="view"]').click();
+   ok(await page.locator('[data-retro-menu="view"]').isVisible(),route+' View menu opens');
+   await page.locator('[data-retro-menu="view"] [data-theme-choice="bbs"]').click();
+   ok(await page.locator('body').getAttribute('data-theme')==='bbs',route+' View menu changes to BBS');
+   ok(await page.locator('.retro-theme-button[data-theme-choice="bbs"]').getAttribute('aria-pressed')==='true',route+' header theme selector stays synchronized');
+   ok(await page.evaluate(()=>localStorage.getItem('tokumaru-labs-theme'))==='bbs',route+' theme preference persists');
+   await page.locator('.retro-theme-button[data-theme-choice="win95"]').click();
+   ok(await page.locator('body').getAttribute('data-theme')==='win95',route+' CLASSIC selector restores classic theme');
+
+   await page.locator('[data-retro-menu-trigger="view"]').click();
+   await page.locator('[data-retro-menu="view"] [data-retro-crt-toggle]').click();
+   ok(await page.locator('body').evaluate(el=>el.classList.contains('retro-crt-off')),route+' View menu toggles CRT scanlines');
+   ok(await page.locator('.retro-crt-toggle').getAttribute('aria-pressed')==='false',route+' CRT header control stays synchronized');
+   await page.locator('.retro-crt-toggle').click();
+
+   const fileTrigger=page.locator('[data-retro-menu-trigger="file"]');
+   await fileTrigger.click();
+   ok(await page.locator('[data-retro-menu="file"]').isVisible(),route+' File menu opens');
+   await page.keyboard.press('Escape');
+   ok(await page.locator('[data-retro-menu="file"]').isHidden()&&await fileTrigger.evaluate(el=>el===document.activeElement),route+' Escape closes menu and restores focus');
+
+   await page.locator('[data-retro-menu-trigger="file"]').click();
+   await page.locator('[data-retro-action="print"]').click();
+   ok(await page.evaluate(()=>window.__retroPrintCalled===true),route+' Print / Save as PDF action runs');
+
+   await page.locator('[data-retro-menu-trigger="edit"]').click();
+   await page.locator('[data-retro-action="copy-url"]').click();
+   await page.waitForFunction(()=>window.__retroClipboard===location.href);
+   ok(await page.evaluate(()=>window.__retroClipboard===location.href),route+' Edit menu copies current page URL');
+
+   await page.evaluate(()=>{
+     const target=document.querySelector('.hero h1'),range=document.createRange(),selection=window.getSelection();
+     range.selectNodeContents(target);selection.removeAllRanges();selection.addRange(range);
+   });
+   const selectedCopy=page.locator('[data-retro-menu="edit"] [data-retro-action="copy-selection"]');
+   await page.waitForFunction(()=>!document.querySelector('[data-retro-action="copy-selection"]').disabled);
+   await page.locator('[data-retro-menu-trigger="edit"]').click();
+   await selectedCopy.click();
+   await page.waitForFunction(()=>window.__retroClipboard&&window.__retroClipboard.includes('Small tools')||window.__retroClipboard&&window.__retroClipboard.includes('小さな道具'));
+   ok(await page.evaluate(()=>Boolean(window.__retroClipboard)),route+' Edit menu copies selected text');
+   await page.evaluate(()=>window.getSelection().removeAllRanges());
+   await page.waitForFunction(()=>document.querySelector('[data-retro-action="copy-selection"]').disabled);
+   await page.locator('[data-retro-menu-trigger="edit"]').click();
+   ok(await selectedCopy.isDisabled(),route+' selected-text copy is disabled when selection is empty');
+   await page.keyboard.press('Escape');
+
+   await page.locator('[data-retro-menu-trigger="products"]').click();
+   ok(await page.locator('[data-retro-menu="products"] a[role="menuitem"]').count()===10,route+' Products menu contains three categories and seven product links');
+   for(const href of ['#windows-apps','#chrome-extensions','#themes']) ok(await page.locator('[data-retro-menu="products"] a[href="'+href+'"]').count()===1,route+' Products menu includes '+href);
+   await page.locator('[data-retro-menu-trigger="help"]').click();
+   ok(await page.locator('[data-retro-menu="help"] a[role="menuitem"]').count()===3,route+' Help menu links About, GitHub and Support');
+
+   const languageHref=route==='/'?'/ja/':'/';
+   ok(await page.locator('[data-retro-menu="file"] a[href="'+languageHref+'"]').count()===1,route+' File menu offers localized language switch');
+   await page.locator('.hero h1').click();
+   ok(await page.locator('[data-retro-menu="help"]').isHidden(),route+' clicking outside dismisses open menu');
+
+   for(const width of [320,390,768,1280]){
+     await page.setViewportSize({width,height:1000});
+     ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),route+' homepage has no horizontal overflow at '+width+'px');
+   }
+   await page.setViewportSize({width:1280,height:1000});
+
    const trigger=page.locator('[data-after-hours-trigger]'),door=page.locator('#after-hours-door');
    ok(await door.isHidden(),route+' entry starts hidden');
    ok(await page.locator('.pcard').count()===7,route+' seven public product cards retained');
