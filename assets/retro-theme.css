@@ -155,12 +155,19 @@ body[data-theme] .foot-grid{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bott
 body[data-theme] .foot-grid a{color:var(--cyan);text-decoration:none}
 body[data-theme] .foot-grid a:hover{text-decoration:underline}
 body[data-theme] .foot-note{margin:0;color:var(--footer-soft)}
-body[data-theme] .after-hours-trigger{min-height:44px;padding:0 3px;color:var(--highlight);background:transparent;border:0;font:900 10px/1.2 "Courier New",monospace;text-decoration:underline dotted;cursor:pointer;touch-action:manipulation}
-body[data-theme] .after-hours-door{display:inline-flex;width:44px;height:44px;margin-inline:3px;align-items:center;justify-content:center;color:var(--highlight);vertical-align:middle}
-body[data-theme] .after-hours-door svg{width:20px;height:20px}
-body[data-theme] .after-hours-door:hover{color:var(--cyan)}
-body[data-theme="arcade"] .after-hours-trigger,body[data-theme="arcade"] .after-hours-door{color:#ff80df}
-body[data-theme="bbs"] .after-hours-trigger,body[data-theme="bbs"] .after-hours-door{color:#ffd65e}
+/* After Hours: original pixel moon badge, with a 44px touch target. */
+body[data-theme] .after-hours-trigger{min-height:44px;padding:0 3px;color:inherit;background:transparent;border:0;font:900 10px/1.2 "Courier New",monospace;cursor:pointer;touch-action:manipulation}
+body[data-theme] .after-hours-trigger:hover{color:var(--cyan);text-decoration:underline}
+body[data-theme] .after-hours-door{--door-ink:#ffd66a;--door-bg:#25294c;--door-edge:#c6a552;--door-glow:rgba(255,214,106,.18);--door-hover:#ffd66a;--door-hover-ink:#101c4c;display:inline-flex;width:44px;height:44px;margin-inline:3px;align-items:center;justify-content:center;color:var(--door-ink);vertical-align:middle;text-decoration:none;touch-action:manipulation}
+body[data-theme] .after-hours-door svg{box-sizing:border-box;width:26px;height:26px;padding:4px;background:var(--door-bg);border:1px solid var(--door-edge);box-shadow:0 0 8px var(--door-glow);shape-rendering:crispEdges}
+body[data-theme] .after-hours-door:hover{color:var(--door-hover-ink);text-decoration:none}
+body[data-theme] .after-hours-door:hover svg{background:var(--door-hover);border-color:var(--door-hover)}
+body[data-theme] .after-hours-trigger:focus-visible,body[data-theme] .after-hours-door:focus-visible{outline:2px dashed var(--highlight);outline-offset:2px}
+body[data-theme="arcade"] .after-hours-door{--door-ink:#fff;--door-bg:#241449;--door-edge:#ff5bd8;--door-glow:rgba(255,91,216,.45);--door-hover:#5be6e4;--door-hover-ink:#080d2b}
+body[data-theme="bbs"] .after-hours-door{--door-ink:#62ff75;--door-bg:#031008;--door-edge:#36bd49;--door-glow:rgba(70,255,95,.35);--door-hover:#62ff75;--door-hover-ink:#020803}
+body[data-theme] .after-hours-door[hidden]{display:none}
+@media(prefers-reduced-motion:no-preference){body[data-theme] .after-hours-door:not([hidden]) svg{animation:retro-door-arrive .35s steps(3,end) both}}
+@keyframes retro-door-arrive{from{opacity:0;transform:translateY(4px) scale(.7)}to{opacity:1;transform:translateY(0) scale(1)}}
 .retro-statusbar{min-height:27px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:4px 9px;color:#222;background:#d7d7d3;border-top:1px solid #fff;font:10px/1.2 "Courier New",monospace}
 .retro-statusbar::before{content:"● READY   /   7 PRODUCTS   /   LOCAL-FIRST"}
 .retro-statusbar::after{content:"THEME: " attr(data-theme);text-transform:uppercase}
