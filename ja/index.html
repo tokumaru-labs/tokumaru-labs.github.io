@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tokumaru Labs｜Windowsツール・Chrome拡張機能・VS Codeテーマ</title>
-<meta name="description" content="Tokumaru Labsは、学習・仕事・遊びに役立つWindowsツール、Chrome拡張機能、VS Codeテーマをつくる個人開発スタジオです。TOKU CONTROLのダウンロードや、字幕保存・タイマー・進捗管理ツールの使い方を紹介します。">
+<meta name="description" content="Chromeでページ全体をスクリーンショットにする「ながまるキャプチャ」と、YouTube字幕をコピーしてMarkdownに保存する「Transcript Sidecar」。Tokumaru Labsの公式ガイド、Windowsツール、テーマを紹介します。">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/ja/">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
 <meta property="og:title" content="Tokumaru Labs｜Windowsツール・Chrome拡張機能・VS Codeテーマ">
-<meta property="og:description" content="Windowsの音量・時計・システム情報、YouTube字幕の保存、タイマー、進捗管理。毎日の「ちょっと不便」に、小さな道具を。">
+<meta property="og:description" content="Chromeでページ全体をスクリーンショットにする「ながまるキャプチャ」と、YouTube字幕をコピーしてMarkdownに保存する「Transcript Sidecar」。Tokumaru Labsの公式ガイド、Windowsツール、テーマを紹介します。">
 <meta property="og:url" content="https://tokumaru-labs.github.io/ja/">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image" content="https://tokumaru-labs.github.io/assets/og-image.png">
@@ -65,7 +65,10 @@
     </div>
     <h1>毎日の「ちょっと不便」に、<br>小さな道具を。</h1>
     <p class="hero__lead">Tokumaru Labsは、学習・仕事・遊びに役立つWindowsツール、Chrome拡張機能、VS Codeテーマをつくっています。</p>
-    <p class="hero__lead">字幕をノートに残す。解いた問題を数える。あとどれだけかを確かめる。一つの目的に、使いやすい道具を。</p>
+    <nav class="featured-guides" aria-label="おすすめのChrome拡張機能">
+      <a class="btn btn--primary" href="/ja/nagamaru-capture/"><strong>ながまるキャプチャ</strong><span>ページ全体をスクリーンショットに</span></a>
+      <a class="btn" href="/ja/transcript-sidecar/"><strong>Transcript Sidecar</strong><span>YouTube字幕をノートに保存</span></a>
+    </nav>
   </div>
 </section>
 
@@ -130,6 +133,25 @@
         <div class="products">
           <article class="pcard">
             <div class="pcard__media">
+              <img src="/assets/products/nagamaru-capture/hero-1280x800.webp"
+                   width="1280" height="800" loading="lazy" decoding="async"
+                   alt="長いページの画像をつなぎ合わせる、カメラのマスコットのイラスト。">
+              <span class="pcard__status"><strong>公開済み</strong></span>
+            </div>
+            <div class="pcard__body">
+              <p class="pcard__kind">Chrome拡張機能 · v0.3.9</p>
+              <h4 class="pcard__title"><a href="/ja/nagamaru-capture/">ながまるキャプチャ</a></h4>
+              <p class="pcard__desc">Chromeでページ全体をスクロール撮影。長いレシピや手順を端末内でつなぎ、PNG・JPEGで保存したり、画像をコピーしたりできます。</p>
+              <div class="pcard__actions">
+                <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/efheoejnmeimenmomabaccefeejkfpnc" aria-label="Chrome に追加（ながまるキャプチャ、Chrome ウェブストア）">Chrome に追加</a>
+                <a class="btn" href="/ja/nagamaru-capture/">ページ全体を撮る方法</a>
+                <a class="btn" href="/nagamaru-capture/privacy/">プライバシーポリシー</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pcard">
+            <div class="pcard__media">
               <img src="/assets/products/transcript-sidecar/hero-1280x800.webp"
                    width="1280" height="800" loading="lazy" decoding="async"
                    alt="動画の横に字幕を表示するTranscript Sidecarの紹介イメージ。">
@@ -175,25 +197,6 @@
               <div class="pcard__actions">
                 <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/task-meter-%E2%80%93-progress-sid/imeibpkpldljpgidebhpaphooihlajhf" aria-label="Chrome に追加（Task Meter – Progress Sidecar、Chrome ウェブストア）">Chrome に追加</a>
                 <a class="btn" href="/ja/progress-sidecar/" aria-label="詳しく見る（Task Meter – Progress Sidecar）">詳しく見る</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="pcard">
-            <div class="pcard__media">
-              <img src="/assets/products/nagamaru-capture/hero-1280x800.webp"
-                   width="1280" height="800" loading="lazy" decoding="async"
-                   alt="長いページの画像をつなぎ合わせる、カメラのマスコットのイラスト。">
-              <span class="pcard__status"><strong>公開済み</strong></span>
-            </div>
-            <div class="pcard__body">
-              <p class="pcard__kind">Chrome拡張機能 · v0.3.9</p>
-              <h4 class="pcard__title"><a href="/ja/nagamaru-capture/">ながまるキャプチャ</a></h4>
-              <p class="pcard__desc">Chromeでページ全体をスクロール撮影。長いレシピや手順を端末内でつなぎ、PNG・JPEGで保存したり、画像をコピーしたりできます。</p>
-              <div class="pcard__actions">
-                <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/efheoejnmeimenmomabaccefeejkfpnc" aria-label="Chrome に追加（ながまるキャプチャ、Chrome ウェブストア）">Chrome に追加</a>
-                <a class="btn" href="/ja/nagamaru-capture/">ページ全体を撮る方法</a>
-                <a class="btn" href="/nagamaru-capture/privacy/">プライバシーポリシー</a>
               </div>
             </div>
           </article>

@@ -5,9 +5,9 @@
     "sha256": "9b06dfb90e451c1838b32d3b9ef39d15f9c3b83675fcbb5d53a54cd093be0299"
   },
   "index.html": {
-    "lastmod": "2026-12-05",
-    "reason": "Retain the 2026-12-05 substantive content date (verified Nagamaru Capture install links). 2026-12-10 review: English After Hours accessible label and decorative moon changed only; no substantive indexed content or destinations changed.",
-    "sha256": "e37cd525e56c73a47c13b954fa05a2882420a1a5b58b76fde0c67609c016905d"
+    "lastmod": "2026-12-11",
+    "reason": "Feature Nagamaru Capture and Transcript Sidecar and add localized capture, search and export examples.",
+    "sha256": "b35b16514a582bc1c8831d1a287afbb13834a87c91ca243e86ec83be6753f239"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -15,9 +15,9 @@
     "sha256": "a74c2ae87be3efceec59afd51835c1d40551c4c82352b2999790423a1ab5fa62"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-05",
-    "reason": "Add the verified Nagamaru Capture Chrome Web Store install link to the Japanese and English catalog and guides.",
-    "sha256": "005168c09d0acf7608b13205b66742fede58d5aa1fe0a4cb484ed370a9caf325"
+    "lastmod": "2026-12-11",
+    "reason": "Feature Nagamaru Capture and Transcript Sidecar and add localized capture, search and export examples.",
+    "sha256": "1d3c055b92274b83a2bd2d80c2fff6cacd497055e6f73fa406c6824408632c25"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -25,9 +25,9 @@
     "sha256": "dc6759deada8a71415fcfcd8a0c459dfd27adef7f0e1e9f4f94d528169b1ec31"
   },
   "ja/nagamaru-capture/index.html": {
-    "lastmod": "2026-12-05",
-    "reason": "Add the verified Nagamaru Capture Chrome Web Store install link to the Japanese and English catalog and guides.",
-    "sha256": "ef0692af7ff081c540a5070435e527d025a4bdae59f23e0ec62edf7d22932a20"
+    "lastmod": "2026-12-11",
+    "reason": "Feature Nagamaru Capture and Transcript Sidecar and add localized capture, search and export examples.",
+    "sha256": "34a69dbc263f677beb3701262ecf172a80b19236e1ea98a47df7473c4caf226b"
   },
   "ja/progress-sidecar/index.html": {
     "lastmod": "2026-12-04",
@@ -40,9 +40,9 @@
     "sha256": "5edab91d26246c0b31c78c9064a2a7d499741b79ac4b4bf86f6b4bcab14867ea"
   },
   "ja/transcript-sidecar/index.html": {
-    "lastmod": "2026-12-04",
-    "reason": "Document the published 0.6.3 panels, caption search, optional CC recovery and local settings.",
-    "sha256": "d7ef39eb05a8dbdb68a8139dba73d3d1eea432fc3938b9ecbc31fcb6f298ef29"
+    "lastmod": "2026-12-11",
+    "reason": "Feature Nagamaru Capture and Transcript Sidecar and add localized capture, search and export examples.",
+    "sha256": "fc83424915db8af7e31e4a1d7e6bd6f1f3ada039597df23bc1238f098ec8cadd"
   },
   "ja/vscode-themes/index.html": {
     "lastmod": "2026-12-05",
@@ -55,9 +55,9 @@
     "sha256": "2f45fb091a916ffd7c2a9f4aebdc5aa1127ab6cd55ee321156f29ae7b4d06d32"
   },
   "nagamaru-capture/index.html": {
-    "lastmod": "2026-12-05",
-    "reason": "Add the verified Nagamaru Capture Chrome Web Store install link to the Japanese and English catalog and guides.",
-    "sha256": "bfdbec2d24d86aef9424835682125db541ed996d8025dc51fdb5be5398d503f0"
+    "lastmod": "2026-12-11",
+    "reason": "Feature Nagamaru Capture and Transcript Sidecar and add localized capture, search and export examples.",
+    "sha256": "c9e6354cd49219df969bccd2d85ef60552c1b68beefe27b141b8e90aa7058494"
   },
   "nagamaru-capture/privacy/index.html": {
     "lastmod": "2026-12-03",
@@ -80,9 +80,9 @@
     "sha256": "d512b7adad01ddfd2f0aa7405c7d13dfa780c4de2fedbd4bcdfc93a639882a70"
   },
   "transcript-sidecar/index.html": {
-    "lastmod": "2026-12-04",
-    "reason": "Document the published 0.6.3 panels, caption search, optional CC recovery and local settings.",
-    "sha256": "105dee7eaa34caa9bd4b6d4c91be29d35485c7fb03832885016379759f81a98b"
+    "lastmod": "2026-12-11",
+    "reason": "Feature Nagamaru Capture and Transcript Sidecar and add localized capture, search and export examples.",
+    "sha256": "108d0014539ffa962a0261f92dc53208b5b8f30439add3b81b9b309ae8fff47d"
   },
   "vscode-themes/index.html": {
     "lastmod": "2026-10-25",

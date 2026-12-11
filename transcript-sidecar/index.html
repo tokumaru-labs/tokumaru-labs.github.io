@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>YouTube Transcript Chrome Extension — Copy & Save | Transcript Sidecar</title>
-<meta name="description" content="Search, copy, and save YouTube captions in Chrome’s side panel or in a movable panel on the video page. Export the full transcript as TXT or Markdown.">
+<meta name="description" content="Find a phrase in YouTube captions, jump to its timestamp, and save the full transcript as Markdown. See the Transcript Sidecar search panel and a sample export with the video title and URL.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/transcript-sidecar/">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
 <meta property="og:title" content="Transcript Sidecar — Copy and save YouTube transcripts">
-<meta property="og:description" content="Read YouTube captions beside the video or in a movable panel. Search for a phrase, jump to its timestamp, and save the transcript.">
+<meta property="og:description" content="Find a phrase in YouTube captions, jump to its timestamp, and save the full transcript as Markdown. See the Transcript Sidecar search panel and a sample export with the video title and URL.">
 <meta property="og:url" content="https://tokumaru-labs.github.io/transcript-sidecar/">
 <meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/transcript-sidecar/og-1200x630.png">
 <meta property="og:image:width" content="1200">
@@ -72,6 +72,7 @@
     <div class="page-actions">
       <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/transcript-sidecar/flkfcafidkoihgaikkihnaggophndgng">Get it on the Chrome Web Store</a>
       <a class="btn" href="#how-to">How to use it</a>
+      <a class="btn" href="#study-note">See a transcript example</a>
     </div>
 
     <figure class="product-figure">
@@ -99,8 +100,23 @@
       <li><strong>Copy or save.</strong> Copy the full transcript, readable paragraphs, or timestamped text. Use Markdown to keep the video title and source URL, or save a TXT or Markdown file.</li>
     </ol>
 
-    <h2>From a video to your notes</h2>
-    <p>Keep a lecture's captions beside the video while you review. Click a timestamp to return to a passage, or save Markdown with the source URL to organize your study notes. Paragraph formatting keeps the caption wording; it does not summarize or translate it.</p>
+    <h2 id="study-note">Find a passage in YouTube captions and save it as a Markdown note</h2>
+    <p>Search for “heading” to see the matching caption with the lines around it. Select 00:12 to play that passage again.</p>
+    <figure class="product-figure">
+      <img class="shot caption-example" src="/assets/products/transcript-sidecar/caption-search-en.png" width="724" height="444" loading="lazy" decoding="async" alt="One match for “heading”. The highlighted line at 00:12 appears between the preceding and following captions.">
+      <figcaption>Transcript Sidecar’s search panel with example captions.</figcaption>
+    </figure>
+
+    <h3>Example Markdown export</h3>
+    <p>Copy as Markdown or save an .md file to keep the full transcript, even while a search is active. The export includes the video title, source URL and caption language. VIDEO_ID is a placeholder in this example.</p>
+    <pre class="transcript-example"><code># Reviewing with captions
+
+Source: https://www.youtube.com/watch?v=VIDEO_ID
+Captions: English (en)
+
+## Transcript
+
+Let’s make a short study note. Use a heading you can search for later. Finish by adding the source.</code></pre>
 
     <h2>Frequently asked questions</h2>
     <h3>Can it transcribe a video without captions?</h3>
