@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nagamaru Capture — Full-page screenshots in Chrome | Tokumaru Labs</title>
-  <meta name="description" content="Take full-page screenshots in Chrome with Nagamaru Capture. Learn how to save a PNG or JPEG, copy the image, and capture more of a scrolling page.">
+  <meta name="description" content="Take a full-page screenshot in Chrome with Nagamaru Capture. Compare a recipe in one browser window with the full PNG, then learn how to save a JPEG or copy the image.">
   <meta name="theme-color" content="#0f1720">
   <link rel="canonical" href="https://tokumaru-labs.github.io/nagamaru-capture/">
   <link rel="alternate" hreflang="en" href="https://tokumaru-labs.github.io/nagamaru-capture/">
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tokumaru Labs">
   <meta property="og:title" content="Nagamaru Capture — Full-page screenshots in Chrome">
-  <meta property="og:description" content="Turn a scrolling web page into a screenshot on your device. See how to save or copy the result and check the Chrome Web Store release status.">
+  <meta property="og:description" content="Take a full-page screenshot in Chrome with Nagamaru Capture. Compare a recipe in one browser window with the full PNG, then learn how to save a JPEG or copy the image.">
   <meta property="og:url" content="https://tokumaru-labs.github.io/nagamaru-capture/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ja_JP">
@@ -34,6 +34,7 @@
     "description": "A Chrome extension that scrolls through a web page and stitches the views together on your device to save a full-page screenshot as PNG or JPEG.",
     "applicationCategory": "BrowserApplication",
     "softwareRequirements": "Desktop Google Chrome",
+    "installUrl": "https://chromewebstore.google.com/detail/efheoejnmeimenmomabaccefeejkfpnc",
     "softwareVersion": "0.3.9",
     "publisher": { "@type": "Organization", "name": "Tokumaru Labs" },
     "image": "https://tokumaru-labs.github.io/assets/products/nagamaru-capture/hero-1280x800.webp",
@@ -67,6 +68,7 @@
     <div class="page-actions">
       <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/efheoejnmeimenmomabaccefeejkfpnc" aria-label="Add to Chrome — Nagamaru Capture (Chrome Web Store)">Add to Chrome</a>
       <a class="btn" href="#how-to">How to capture a page</a>
+      <a class="btn" href="#capture-example">See a capture example</a>
       <a class="btn" href="/nagamaru-capture/privacy/#english">Privacy policy</a>
     </div>
 
@@ -82,6 +84,19 @@
       <li><strong>Keep the tab in view.</strong> The extension scrolls down the page automatically. Switching tabs in the same window or navigating to a different page stops the capture.</li>
       <li><strong>Choose how to keep the image.</strong> The preview controls are in Japanese. Choose <span lang="ja">「画像を保存」</span> (Save image) for a file, or <span lang="ja">「コピー」</span> (Copy) to paste it elsewhere. You can choose the file format and JPEG quality in settings.</li>
     </ol>
+
+    <h2 id="capture-example">A full-page screenshot of a recipe</h2>
+    <p>The first screen of this sample lemon toast recipe shows the ingredients. Nagamaru stitches the views together so the saved PNG also includes all four steps below them.</p>
+    <div class="capture-comparison">
+      <figure>
+        <figcaption>One browser window</figcaption>
+        <img class="shot" src="/assets/products/nagamaru-capture/recipe-window-en.png" width="420" height="290" loading="lazy" decoding="async" alt="The first screen of a lemon toast recipe shows the ingredients. The method is below the fold.">
+      </figure>
+      <figure>
+        <figcaption>The full-page PNG</figcaption>
+        <img class="shot" src="/assets/products/nagamaru-capture/recipe-full-en.png" width="420" height="613" loading="lazy" decoding="async" alt="The full recipe includes the ingredients, all four steps and the final serving note.">
+      </figure>
+    </div>
 
     <h2>What happens on very long or infinite-scroll pages?</h2>
     <p>Most pages fit in one tall image. If the result is too large, Nagamaru splits it into several images. On a feed that keeps loading new items as you scroll, capture stops after a limited distance. Keep the original tab open and use the preview to extend the capture if you need more of the feed.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Transcript Sidecar｜YouTube字幕をコピー・保存するChrome拡張機能</title>
-<meta name="description" content="YouTubeの字幕をChromeのサイドパネルや動画ページ上のフローティングパネルで読む方法を紹介します。字幕をまたぐ語句の検索、全文コピー、TXT・Markdown保存に対応。">
+<meta name="description" content="YouTubeの字幕（文字起こし）を検索し、タイムスタンプから聞き直す方法を紹介。Transcript Sidecarの画面例と、全文を動画タイトル・URL付きのMarkdownで保存した出力例を確認できます。">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/ja/transcript-sidecar/">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
 <meta property="og:title" content="Transcript Sidecar｜YouTube字幕をコピー・保存">
-<meta property="og:description" content="字幕をサイドパネルや動画ページ上の好きな位置で読み、検索した場面に戻れます。全文コピーとTXT・Markdown保存の使い方も紹介します。">
+<meta property="og:description" content="YouTubeの字幕（文字起こし）を検索し、タイムスタンプから聞き直す方法を紹介。Transcript Sidecarの画面例と、全文を動画タイトル・URL付きのMarkdownで保存した出力例を確認できます。">
 <meta property="og:url" content="https://tokumaru-labs.github.io/ja/transcript-sidecar/">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/transcript-sidecar/og-1200x630.png">
@@ -82,6 +82,7 @@
     <nav class="page-links" aria-label="このページの目次">
       <a href="#features">できること</a>
       <a href="#how-to">使い方</a>
+      <a href="#study-note">検索・保存の実例</a>
       <a href="#faq">よくある質問</a>
       <a href="#privacy">データの扱い</a>
     </nav>
@@ -103,8 +104,24 @@
       <li><strong>コピー形式・保存形式を選ぶ</strong>全文・読みやすい段落・タイムスタンプ付きなど、目的に合う形式でコピーします。動画の出典も残したいときはMarkdown、文章をファイルで残したいときはTXTまたはMarkdownの保存を使います。</li>
     </ol>
 
-    <h2>動画から、学習ノートへ</h2>
-    <p>講義動画を見ながら字幕を横に置き、気になった箇所は時間を押して聞き直す。あとで振り返りたい内容は、出典付きのMarkdownでノートに残す。そんな使い方を想定しています。</p>
+    <h2 id="study-note">YouTube字幕を検索して、Markdownの学習ノートに残す</h2>
+    <p>たとえば「見出し」で字幕を検索すると、一致した行とその前後が表示されます。中央の「00:12」を押すと、動画のその場面から聞き直せます。</p>
+    <figure class="product-figure">
+      <img class="shot caption-example" src="/assets/products/transcript-sidecar/caption-search-ja.png" width="724" height="452" loading="lazy" decoding="async" alt="検索語「見出し」に1件一致。00:12の字幕と、その前後の行が表示されている。">
+      <figcaption>サンプル字幕を使ったTranscript Sidecarの字幕内検索画面。</figcaption>
+    </figure>
+
+    <h3>Markdownの出力例</h3>
+    <p>「Markdownコピー」または「MD保存」を選ぶと、検索中でも字幕全文に動画タイトル・元のURL・字幕言語が付きます。下の例では、動画IDを VIDEO_ID と表記しています。</p>
+    <pre class="transcript-example"><code># 字幕で復習する
+
+Source: https://www.youtube.com/watch?v=VIDEO_ID
+Captions: 日本語 (ja)
+
+## Transcript
+
+今日はノートの取り方を見てみましょう。 見出しには、あとで探したい言葉を入れます。 最後に出典を添えましょう。</code></pre>
+
     <p>整形は段落や空白を整える処理です。字幕の内容を要約したり、誤字を自動で直したりする機能ではありません。ノートに使うときは、必要に応じて動画と照らし合わせてください。</p>
 
     <h2 id="faq">よくある質問</h2>
