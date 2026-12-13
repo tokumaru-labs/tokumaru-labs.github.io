@@ -7,7 +7,7 @@
   "index.html": {
     "lastmod": "2026-12-13",
     "reason": "Publish Toku Control v0.6.0 with FILE DECK, Japanese and English controls, and updated downloads.",
-    "sha256": "fa7327e6a65d967281f61f13344258e60adde8b08b8c5cf9e8818aaadcf8a3b0"
+    "sha256": "895bc679d9046d2ff2e4adc03748789afbeea52b5c5bb7e1b39855599385d008"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -17,7 +17,7 @@
   "ja/index.html": {
     "lastmod": "2026-12-13",
     "reason": "Publish Toku Control v0.6.0 with FILE DECK, Japanese and English controls, and updated downloads.",
-    "sha256": "8d0bfdbaabe2b0d36b011df652f80c758fe511c275d0773acf3c24d25aed89cc"
+    "sha256": "181f32b25fdb2d67cf1a717593917694c270aa6c6668cdce7f84b7fc113c3638"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -37,7 +37,7 @@
   "ja/toku-control/index.html": {
     "lastmod": "2026-12-13",
     "reason": "Publish Toku Control v0.6.0 with FILE DECK, Japanese and English controls, and updated downloads.",
-    "sha256": "9af6a760703729b12b4249dacc81c5913df31b128ba4088ca79cced2e02583ea"
+    "sha256": "812a03e0af5f478053a8d17fd754d4809930f07a290ef08e0dfca8ad4c3acf1b"
   },
   "ja/transcript-sidecar/index.html": {
     "lastmod": "2026-12-11",
@@ -77,7 +77,7 @@
   "toku-control/index.html": {
     "lastmod": "2026-12-13",
     "reason": "Publish Toku Control v0.6.0 with FILE DECK, Japanese and English controls, and updated downloads.",
-    "sha256": "66f000bbb5a7a9e70b9dc16d0cf3cb7be78a770aa624f9040984d3a4bcd5ce0b"
+    "sha256": "8db49887ca5d84b770129c93ba859b521152ca58d91289cf5caf587ac1eb88ec"
   },
   "transcript-sidecar/index.html": {
     "lastmod": "2026-12-11",
