@@ -5,9 +5,9 @@
     "sha256": "9b06dfb90e451c1838b32d3b9ef39d15f9c3b83675fcbb5d53a54cd093be0299"
   },
   "index.html": {
-    "lastmod": "2026-12-11",
-    "reason": "Feature Nagamaru Capture and Transcript Sidecar and add localized capture, search and export examples.",
-    "sha256": "b35b16514a582bc1c8831d1a287afbb13834a87c91ca243e86ec83be6753f239"
+    "lastmod": "2026-12-13",
+    "reason": "Publish Toku Control v0.6.0 with FILE DECK, Japanese and English controls, and updated downloads.",
+    "sha256": "fa7327e6a65d967281f61f13344258e60adde8b08b8c5cf9e8818aaadcf8a3b0"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -15,9 +15,9 @@
     "sha256": "a74c2ae87be3efceec59afd51835c1d40551c4c82352b2999790423a1ab5fa62"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-11",
-    "reason": "Feature Nagamaru Capture and Transcript Sidecar and add localized capture, search and export examples.",
-    "sha256": "1d3c055b92274b83a2bd2d80c2fff6cacd497055e6f73fa406c6824408632c25"
+    "lastmod": "2026-12-13",
+    "reason": "Publish Toku Control v0.6.0 with FILE DECK, Japanese and English controls, and updated downloads.",
+    "sha256": "8d0bfdbaabe2b0d36b011df652f80c758fe511c275d0773acf3c24d25aed89cc"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -35,9 +35,9 @@
     "sha256": "86a0ac10da47e7b137d83592478b3b3ce1bdb6cb8f7783450075924d51927ae4"
   },
   "ja/toku-control/index.html": {
-    "lastmod": "2026-12-03",
-    "reason": "TOKU CONTROL v0.5.0: published downloads, Monitor Deck and Globe guide, privacy details and current demo images.",
-    "sha256": "5edab91d26246c0b31c78c9064a2a7d499741b79ac4b4bf86f6b4bcab14867ea"
+    "lastmod": "2026-12-13",
+    "reason": "Publish Toku Control v0.6.0 with FILE DECK, Japanese and English controls, and updated downloads.",
+    "sha256": "9af6a760703729b12b4249dacc81c5913df31b128ba4088ca79cced2e02583ea"
   },
   "ja/transcript-sidecar/index.html": {
     "lastmod": "2026-12-11",
@@ -75,9 +75,9 @@
     "sha256": "d7101482542d51453bd22d3e826090d7fd201befd88ae4f1a417d91198406925"
   },
   "toku-control/index.html": {
-    "lastmod": "2026-12-03",
-    "reason": "TOKU CONTROL v0.5.0: published downloads, Monitor Deck and Globe guide, privacy details and current demo images.",
-    "sha256": "d512b7adad01ddfd2f0aa7405c7d13dfa780c4de2fedbd4bcdfc93a639882a70"
+    "lastmod": "2026-12-13",
+    "reason": "Publish Toku Control v0.6.0 with FILE DECK, Japanese and English controls, and updated downloads.",
+    "sha256": "66f000bbb5a7a9e70b9dc16d0cf3cb7be78a770aa624f9040984d3a4bcd5ce0b"
   },
   "transcript-sidecar/index.html": {
     "lastmod": "2026-12-11",
