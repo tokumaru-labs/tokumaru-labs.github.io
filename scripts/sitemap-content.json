@@ -6,8 +6,8 @@
   },
   "index.html": {
     "lastmod": "2026-12-17",
-    "reason": "Publish Toku Control v0.7.0 with BYTE CITY, default file previews and updated Windows downloads.",
-    "sha256": "e54fc94c3e6f602a4c0d6a10cf556165300be3e50640797be4be0b673b0263cc"
+    "reason": "Show all three VS Code themes with original pixel art on the product card.",
+    "sha256": "94f73909b53cbfebb9de52c286e818a1c9f11d3edcd7130f17f770f06225daf9"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -16,8 +16,8 @@
   },
   "ja/index.html": {
     "lastmod": "2026-12-17",
-    "reason": "Publish Toku Control v0.7.0 with BYTE CITY, default file previews and updated Windows downloads.",
-    "sha256": "f401dd7416250dd365c492019746eabb8ee71b5216912169a8657d4b66b51951"
+    "reason": "Show all three VS Code themes with original pixel art on the product card.",
+    "sha256": "7443b067036fb4490e135a08a9b057bb29f79b2d1be8882f21aea82ea56da72b"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -45,9 +45,9 @@
     "sha256": "fc83424915db8af7e31e4a1d7e6bd6f1f3ada039597df23bc1238f098ec8cadd"
   },
   "ja/vscode-themes/index.html": {
-    "lastmod": "2026-12-05",
-    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
-    "sha256": "0669a8a3e60b021ad12286d604dd741ce30cbcd77684136a166d9a906ea3b38c"
+    "lastmod": "2026-12-17",
+    "reason": "Compare three VS Code palettes side by side with original pixel art and the same TypeScript example.",
+    "sha256": "f28ba60ddfeb0c6d6ffd8aa5cd4df823d32769ec3ab52e6f5bbf008b371b5787"
   },
   "midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -85,8 +85,8 @@
     "sha256": "108d0014539ffa962a0261f92dc53208b5b8f30439add3b81b9b309ae8fff47d"
   },
   "vscode-themes/index.html": {
-    "lastmod": "2026-10-25",
-    "reason": "Initial audit: latest page content update in c62838f4c148b96d012d7091737c35b34f0e21b4",
-    "sha256": "42a2fa9a83699cf659a99e612f9a7f97a73d5a2fe66168db5bf8beffe6785bdf"
+    "lastmod": "2026-12-17",
+    "reason": "Compare three VS Code palettes side by side with original pixel art and the same TypeScript example.",
+    "sha256": "f84a4078bc3e1aefaed77f887a158f8d269bdb9c7da424d0de419f0828ca6227"
   }
 }

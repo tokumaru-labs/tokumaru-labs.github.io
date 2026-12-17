@@ -1,71 +1,110 @@
-/* Daylight product pages only; shared site styles remain unchanged. */
-.daylight-page {
-  --ink: #344a68;
-  --ink-soft: #5c6a81;
-  --ink-faint: #5c6a81;
-  --accent: #2f6296;
-  --line: #bac8d9;
-  --surface: #f5f7fb;
-  --surface-sunken: #e8edf5;
-  color-scheme: light;
-  background: linear-gradient(150deg, #f5f7fb, #e8edf5 65%, #e0ecf1);
+/* Local styles for the VS Code theme collection. */
+.collection-page {
+  --surface: #0b1120;
+  --surface-sunken: #141e33;
+  --line: #334462;
+  --ink: #eff4ff;
+  --ink-soft: #bfcee7;
+  --ink-faint: #a1b3d1;
+  --accent: #8adfff;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  background: linear-gradient(180deg, #121d38, var(--surface) 700px);
+  color-scheme: dark;
 }
-.daylight-page .topbar { background: #f5f7fb; }
-.daylight-page .topbar__logo { display: block; width: 32px; height: 32px; }
-.daylight-page .wrap--wide { max-width: 1200px; }
-.daylight-heading { max-width: 860px; margin: 28px 0 24px; }
-.daylight-heading .eyebrow {
-  color: #2f6296;
-  font-size: .82rem;
-  font-weight: 700;
-  letter-spacing: .1em;
+.collection-page .topbar__logo { display: block; width: 32px; height: 32px; }
+.collection-page .wrap--wide { max-width: 1200px; }
+.collection-heading { margin: 24px 0; }
+.collection-heading .eyebrow {
+  color: var(--accent);
+  font: bold .8rem/1.4 var(--mono);
+  letter-spacing: .12em;
+  margin: 0 0 12px;
+}
+.collection-heading h1 {
+  font-size: clamp(1.8rem, 5vw, 3.4rem);
+  line-height: 1.2;
+  letter-spacing: -.03em;
   margin-bottom: 12px;
+  text-wrap: balance;
 }
-.daylight-heading h1 {
-  color: #2f6296;
-  font-size: clamp(2.25rem, 6vw, 4rem);
-  line-height: 1.15;
-  letter-spacing: -.04em;
-  margin-bottom: 16px;
+.collection-heading .lead { margin: 0 0 8px; }
+.collection-heading .btn { border-radius: 3px; min-height: 42px; }
+.collection-heading .btn--primary { background: var(--accent); color: #071425; }
+.collection-heading .btn--primary:hover { background: #bef2ff; }
+.collection-page .guide-steps strong { display: inline; }
+.collection-page code { overflow-wrap: anywhere; }
+.collection-page .theme-gallery { gap: 18px; margin: 30px 0 18px; }
+.collection-page .gallery-note { font-size: .9rem; color: var(--ink-soft); }
+
+.scene--daylight {
+  --bar: #d1ddea; --title: #344d70; --tab: #3f72a7;
+  --paper: #e8edf5; --text: #344a68;
+  --kw: #2f6296; --str: #7c663a; --num: #8f5873;
+  --fn: #3a6e93; --ty: #736284; --arg: #2e727b; --op: #5c6a7e;
 }
-.daylight-heading .tagline {
-  font-size: clamp(1.15rem, 3vw, 1.5rem);
-  color: #344a68;
+.scene--midnight {
+  --bar: #0e1425; --title: #dfe4f0; --tab: #d796ba;
+  --paper: #141b2e; --text: #c6cdde;
+  --kw: #d796ba; --str: #d6bc8e; --num: #d4998c;
+  --fn: #89bbdd; --ty: #ada7d9; --arg: #84bebf; --op: #929db4;
 }
-.daylight-heading .lead { max-width: 780px; margin: 14px 0 20px; }
-.daylight-page .btn--primary {
-  background: #2f6296;
-  border-color: #2f6296;
-  color: #fff;
+.scene--radar-green {
+  --bar: #050d0a; --title: #cbe7d0; --tab: #a6d992;
+  --paper: #08120e; --text: #adceb6;
+  --kw: #86cca0; --str: #b5c887; --num: #c2b47b;
+  --fn: #a1d7a2; --ty: #8fbda2; --arg: #84bda9; --op: #72917d;
 }
-.daylight-page .btn--primary:hover { background: #244d76; color: #fff; }
-.daylight-feature { margin: 24px 0 36px; }
-.daylight-feature img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 1px solid #bac8d9;
-  border-radius: 16px;
+.scene {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  color: var(--title);
+  background: var(--bar);
+  border: 1px solid #465774;
+  box-shadow: 4px 4px 0 #020711;
 }
-.daylight-feature figcaption {
-  color: #5c6a81;
-  font-size: .88rem;
-  margin-top: 10px;
+.scene-art, .scene img { display: block; width: 100%; }
+.scene img { image-rendering: pixelated; }
+.scene-title, .scene-file, .scene-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
 }
-.daylight-page h2 { font-size: 1.35rem; }
-.daylight-page .theme-gallery { margin-top: 24px; }
-.daylight-page .theme-tile { background: #f5f7fb; }
-.daylight-page .theme-tile img { aspect-ratio: auto; object-fit: contain; }
-.daylight-page .theme-tile figcaption { padding: 16px; }
-.daylight-page .theme-tile figcaption span { font-size: .88rem; }
-.daylight-page .guide-steps strong { display: inline; }
-.daylight-page code { overflow-wrap: anywhere; }
-.daylight-page footer { background: #dde5ef; color: #344a68; border-top-color: #bac8d9; }
-.daylight-page footer a, .daylight-page .foot-note { color: #344a68; }
+.scene-title { flex-wrap: wrap; padding-bottom: 0; }
+.scene h2 { margin: 0; padding: 0; border: 0; font-size: 1.3rem; line-height: 1.4; }
+.scene-title span, .scene-file { font: bold .75rem/1.4 var(--mono); }
+.scene p { margin: 6px 14px 14px; font-size: .9rem; line-height: 1.55; }
+.scene-file { margin-top: auto; padding-block: 6px; border-top: 2px solid var(--tab); }
+.scene-file span {
+  width: 10px;
+  height: 10px;
+  background: var(--arg);
+  box-shadow: -14px 0 var(--num), -28px 0 var(--str), -42px 0 var(--ty), -56px 0 var(--kw);
+}
+.scene pre {
+  margin: 0;
+  background: var(--paper);
+  color: var(--text);
+  padding: 14px;
+  font: clamp(.8rem, 1.55vw, .94rem)/1.6 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.scene code { font: inherit; padding: 0; border: none; background: none; }
+.scene .kw { color: var(--kw); }
+.scene .fn { color: var(--fn); }
+.scene .arg { color: var(--arg); }
+.scene .ty { color: var(--ty); }
+.scene .str { color: var(--str); }
+.scene .op { color: var(--op); }
+.scene .num { color: var(--num); }
+.scene-link { color: inherit; font-size: .85rem; font-weight: 600; min-height: 44px; }
+.scene-link:focus-visible { outline-color: currentColor; outline-offset: -4px; }
 @media (max-width: 760px) {
-  .daylight-page .wrap { padding: 24px 16px 48px; }
-  .daylight-heading { margin-top: 20px; }
-  .daylight-page .page-actions { align-items: stretch; flex-direction: column; }
-  .daylight-page .page-actions .btn { text-align: center; }
-  .daylight-page .theme-gallery { gap: 22px; }
+  .collection-page .theme-gallery { gap: 24px; }
+  .collection-heading .page-actions { align-items: stretch; flex-direction: column; gap: 8px; }
+  .collection-heading .page-actions .btn { justify-content: center; }
+  .scene pre { font-size: .92rem; }
 }
