@@ -1,41 +1,43 @@
-/* Local styles for the VS Code theme collection. */
-.collection-page {
+/* The gallery is local to the two VS Code product pages. */
+.themes-page {
   --surface: #0b1120;
-  --surface-sunken: #141e33;
-  --line: #334462;
-  --ink: #eff4ff;
-  --ink-soft: #bfcee7;
-  --ink-faint: #a1b3d1;
-  --accent: #8adfff;
+  --surface-sunken: #151e34;
+  --line: #34425c;
+  --ink: #f0f3fc;
+  --ink-soft: #c2cde4;
+  --ink-faint: #9faec8;
+  --accent: #8addfd;
   --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-  background: linear-gradient(180deg, #121d38, var(--surface) 700px);
   color-scheme: dark;
+  overflow-wrap: anywhere;
 }
-.collection-page .topbar__logo { display: block; width: 32px; height: 32px; }
-.collection-page .wrap--wide { max-width: 1200px; }
-.collection-heading { margin: 24px 0; }
-.collection-heading .eyebrow {
+.themes-page main {
+  background: linear-gradient(#152140, transparent 520px);
+}
+.themes-page main .wrap { padding-top: 18px; }
+.themes-page .guide-steps strong { display: inline; }
+.themes-page .btn { border-radius: 3px; border-color: #637595; }
+.themes-page .btn:hover { border-color: var(--accent); }
+.themes-page .btn--primary {
+  color: var(--surface);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.themes-page .btn--primary:hover { background: #b7f1ff; }
+.edition {
+  font: bold .78rem/1.5 var(--mono);
+  letter-spacing: .1em;
   color: var(--accent);
-  font: bold .8rem/1.4 var(--mono);
-  letter-spacing: .12em;
-  margin: 0 0 12px;
+  margin: 0 0 4px;
 }
 .collection-heading h1 {
-  font-size: clamp(1.8rem, 5vw, 3.4rem);
-  line-height: 1.2;
-  letter-spacing: -.03em;
-  margin-bottom: 12px;
-  text-wrap: balance;
+  font-size: clamp(1.8rem, 4.6vw, 2.75rem);
+  line-height: 1.3;
+  letter-spacing: -.035em;
 }
-.collection-heading .lead { margin: 0 0 8px; }
-.collection-heading .btn { border-radius: 3px; min-height: 42px; }
-.collection-heading .btn--primary { background: var(--accent); color: #071425; }
-.collection-heading .btn--primary:hover { background: #bef2ff; }
-.collection-page .guide-steps strong { display: inline; }
-.collection-page code { overflow-wrap: anywhere; }
-.collection-page .theme-gallery { gap: 18px; margin: 30px 0 18px; }
-.collection-page .gallery-note { font-size: .9rem; color: var(--ink-soft); }
+.collection-heading .page-actions { margin: 16px 0 0; }
 
+/* Match the extension's title bar, editor and syntax palettes. */
 .scene--daylight {
   --bar: #d1ddea; --title: #344d70; --tab: #3f72a7;
   --paper: #e8edf5; --text: #344a68;
@@ -73,10 +75,20 @@
   padding: 10px 14px;
 }
 .scene-title { flex-wrap: wrap; padding-bottom: 0; }
-.scene h2 { margin: 0; padding: 0; border: 0; font-size: 1.3rem; line-height: 1.4; }
+.scene h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.3rem;
+  line-height: 1.4;
+}
 .scene-title span, .scene-file { font: bold .75rem/1.4 var(--mono); }
 .scene p { margin: 6px 14px 14px; font-size: .9rem; line-height: 1.55; }
-.scene-file { margin-top: auto; padding-block: 6px; border-top: 2px solid var(--tab); }
+.scene-file {
+  margin-top: auto;
+  padding-block: 6px;
+  border-top: 2px solid var(--tab);
+}
 .scene-file span {
   width: 10px;
   height: 10px;
@@ -100,11 +112,10 @@
 .scene .str { color: var(--str); }
 .scene .op { color: var(--op); }
 .scene .num { color: var(--num); }
-.scene-link { color: inherit; font-size: .85rem; font-weight: 600; min-height: 44px; }
+.scene-link { color: inherit; font-size: .85rem; font-weight: 600; }
 .scene-link:focus-visible { outline-color: currentColor; outline-offset: -4px; }
 @media (max-width: 760px) {
-  .collection-page .theme-gallery { gap: 24px; }
-  .collection-heading .page-actions { align-items: stretch; flex-direction: column; gap: 8px; }
-  .collection-heading .page-actions .btn { justify-content: center; }
+  .theme-gallery { gap: 24px; }
   .scene pre { font-size: .92rem; }
+  .collection-heading .page-actions { gap: 8px; }
 }

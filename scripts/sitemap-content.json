@@ -6,8 +6,8 @@
   },
   "index.html": {
     "lastmod": "2026-12-17",
-    "reason": "Show all three VS Code themes with original pixel art on the product card.",
-    "sha256": "94f73909b53cbfebb9de52c286e818a1c9f11d3edcd7130f17f770f06225daf9"
+    "reason": "Illustrate the three VS Code palettes with pixel art and matching syntax examples.",
+    "sha256": "fcdd907921bacc0ee99b09cabc0a192121c350ad5d71da4094032cf73c537b9f"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -16,7 +16,7 @@
   },
   "ja/index.html": {
     "lastmod": "2026-12-17",
-    "reason": "Show all three VS Code themes with original pixel art on the product card.",
+    "reason": "Illustrate the three VS Code palettes with pixel art and matching syntax examples.",
     "sha256": "7443b067036fb4490e135a08a9b057bb29f79b2d1be8882f21aea82ea56da72b"
   },
   "ja/midnight-cockpit/index.html": {
@@ -46,8 +46,8 @@
   },
   "ja/vscode-themes/index.html": {
     "lastmod": "2026-12-17",
-    "reason": "Compare three VS Code palettes side by side with original pixel art and the same TypeScript example.",
-    "sha256": "f28ba60ddfeb0c6d6ffd8aa5cd4df823d32769ec3ab52e6f5bbf008b371b5787"
+    "reason": "Illustrate the three VS Code palettes with pixel art and matching syntax examples.",
+    "sha256": "d7f838ed38b4dd9f0bbdd638df658fe89c194b2d8074cb3e3a871670ab448cb4"
   },
   "midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -86,7 +86,7 @@
   },
   "vscode-themes/index.html": {
     "lastmod": "2026-12-17",
-    "reason": "Compare three VS Code palettes side by side with original pixel art and the same TypeScript example.",
-    "sha256": "f84a4078bc3e1aefaed77f887a158f8d269bdb9c7da424d0de419f0828ca6227"
+    "reason": "Illustrate the three VS Code palettes with pixel art and matching syntax examples.",
+    "sha256": "b43660ffc715729a3a0c6bfe05957d2006478ad153c97e12de7fc7938b842c0f"
   }
 }
