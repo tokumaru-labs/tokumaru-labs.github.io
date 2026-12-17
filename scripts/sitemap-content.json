@@ -5,9 +5,9 @@
     "sha256": "9b06dfb90e451c1838b32d3b9ef39d15f9c3b83675fcbb5d53a54cd093be0299"
   },
   "index.html": {
-    "lastmod": "2026-12-17",
-    "reason": "Illustrate the three VS Code palettes with pixel art and matching syntax examples.",
-    "sha256": "fcdd907921bacc0ee99b09cabc0a192121c350ad5d71da4094032cf73c537b9f"
+    "lastmod": "2026-12-18",
+    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
+    "sha256": "9ce017e10de96ab3c539e110055599b73b94fb691ab001cd63cc3182337b7700"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -15,9 +15,9 @@
     "sha256": "a74c2ae87be3efceec59afd51835c1d40551c4c82352b2999790423a1ab5fa62"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-17",
-    "reason": "Illustrate the three VS Code palettes with pixel art and matching syntax examples.",
-    "sha256": "7443b067036fb4490e135a08a9b057bb29f79b2d1be8882f21aea82ea56da72b"
+    "lastmod": "2026-12-18",
+    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
+    "sha256": "b02a17288c3d647e1d986096f703f7f699a7cbfa14c71993a4dd6d8d5bc803ff"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -45,9 +45,9 @@
     "sha256": "fc83424915db8af7e31e4a1d7e6bd6f1f3ada039597df23bc1238f098ec8cadd"
   },
   "ja/vscode-themes/index.html": {
-    "lastmod": "2026-12-17",
-    "reason": "Illustrate the three VS Code palettes with pixel art and matching syntax examples.",
-    "sha256": "d7f838ed38b4dd9f0bbdd638df658fe89c194b2d8074cb3e3a871670ab448cb4"
+    "lastmod": "2026-12-18",
+    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
+    "sha256": "5bc81b5e5987c3e77fae1a06eab9585a515338ebae6f0e4f077a1743e8da2bab"
   },
   "midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -85,8 +85,8 @@
     "sha256": "108d0014539ffa962a0261f92dc53208b5b8f30439add3b81b9b309ae8fff47d"
   },
   "vscode-themes/index.html": {
-    "lastmod": "2026-12-17",
-    "reason": "Illustrate the three VS Code palettes with pixel art and matching syntax examples.",
-    "sha256": "b43660ffc715729a3a0c6bfe05957d2006478ad153c97e12de7fc7938b842c0f"
+    "lastmod": "2026-12-18",
+    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
+    "sha256": "9fbdda3c0f4efb05d5ddd6123dd88fca36e563f63483e1d33b33479063bf0eee"
   }
 }

@@ -6,7 +6,7 @@
 <title>VS Code Themes · Daylight, Midnight &amp; Radar Green · Tokumaru Labs</title>
 <meta name="description" content="Compare Daylight, Midnight and Radar Green on the same TypeScript sample. Three free VS Code color themes in one open-source extension.">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0B1120">
+<meta name="theme-color" content="#03121F">
 <link rel="canonical" href="https://tokumaru-labs.github.io/vscode-themes/">
 <link rel="alternate" hreflang="en" href="https://tokumaru-labs.github.io/vscode-themes/">
 <link rel="alternate" hreflang="ja" href="https://tokumaru-labs.github.io/ja/vscode-themes/">
@@ -16,7 +16,7 @@
 <meta property="og:title" content="VS Code Themes · Daylight, Midnight &amp; Radar Green · Tokumaru Labs">
 <meta property="og:description" content="Compare Daylight, Midnight and Radar Green on the same TypeScript sample. Three free VS Code color themes in one open-source extension.">
 <meta property="og:url" content="https://tokumaru-labs.github.io/vscode-themes/">
-<meta property="og:image" content="https://tokumaru-labs.github.io/vscode-themes/images/daylight-hero.png">
+<meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/vscode-themes/three-worlds.png">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/vscode-themes/presentation.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tokumaru Labs VS Code Themes","applicationCategory":"DeveloperApplication","operatingSystem":"Windows, macOS, Linux","isAccessibleForFree":true,"installUrl":"https://marketplace.visualstudio.com/items?itemName=tokumarulabs.tokumaru-vscode-themes","url":"https://tokumaru-labs.github.io/vscode-themes/","publisher":{"@type":"Organization","name":"Tokumaru Labs"}}</script>
@@ -26,67 +26,117 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="topbar"><div class="topbar__inner">
   <a class="topbar__brand" href="/"><img class="topbar__logo" src="/vscode-themes/images/icon.png" width="32" height="32" alt="">Tokumaru Labs</a>
-  <nav class="topnav" aria-label="Main navigation"><a href="/#products">Products</a><a href="/ja/vscode-themes/" hreflang="ja">日本語</a><a href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/tree/main/vscode-themes">GitHub</a></nav>
+  <nav class="topnav" aria-label="Main navigation"><a href="/#products">Products</a><a href="/ja/vscode-themes/" hreflang="ja">日本語</a><a href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/tree/main/vscode-themes">GitHub</a><a class="jump" href="#install">Install ↓</a></nav>
 </div></header>
 <main id="main"><div class="wrap wrap--wide">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Tokumaru Labs</a> / VS Code Themes</nav>
 <header class="collection-heading">
-  <p class="edition" lang="en">TOKUMARU LABS &nbsp; / &nbsp; COLOR SERIES &nbsp; 01–03</p>
+  <a class="panorama" href="/assets/products/vscode-themes/three-worlds.png" aria-label="Open the original Three Worlds poster">
+    <img src="/assets/products/vscode-themes/three-worlds.png" alt="A driver in a red convertible looks out over a pier and a brilliant blue sea." width="1672" height="941" fetchpriority="high">
+  </a>
   <h1>VS Code Themes</h1>
-  <p class="tagline">From a summer coast to the midnight skyline and a radar room. Compare one TypeScript sample in three free color themes.</p>
-  <div class="page-actions"><a class="btn btn--primary" href="https://marketplace.visualstudio.com/items?itemName=tokumarulabs.tokumaru-vscode-themes">Install from Marketplace</a><a class="btn" href="/downloads/tokumaru-vscode-themes-0.2.1.vsix" data-release-asset="tokumaru-vscode-themes-0.2.1.vsix" download>Download VSIX (v0.2.1)</a><a class="btn" href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/tree/main/vscode-themes">GitHub source</a></div>
 </header>
-<section class="theme-gallery" id="collection" aria-label="Color theme previews">
+<section class="theme-gallery" id="collection" aria-label="Compare the same code in all three themes">
   <article class="scene scene--daylight" aria-labelledby="daylight">
-    <a class="scene-art" href="/assets/products/vscode-themes/scene-daylight.svg"><img src="/assets/products/vscode-themes/scene-daylight.svg" width="768" height="448" decoding="async" alt="White summer clouds over a lighthouse and a small sailboat."></a>
-    <div class="scene-title">
-      <h2 id="daylight" lang="en">Daylight</h2>
-      <span lang="en">01 / LIGHT</span>
-    </div>
-    <p>A summer afternoon in blue-gray and sea teal.</p>
-    <div class="scene-file" aria-hidden="true">signal.ts<span></span></div>
-    <pre><code><span class="kw">function</span> <span class="fn">scan</span>(<span class="arg">db</span>: <span class="ty">number</span>) {
+    <a class="scene-art" href="/assets/products/vscode-themes/three-worlds.png" aria-label="Daylight · Open the original Three Worlds poster">
+      <span class="scene-view" role="img" aria-label="Tall summer clouds over a pier"></span>
+      <div class="scene-caption">
+        <span class="number" lang="en">01 / LIGHT</span>
+        <h2 id="daylight" lang="en">Daylight</h2>
+        <p>A summer by the sea</p>
+      </div>
+    </a>
+    <div class="editor">
+      <div class="scene-file" aria-hidden="true"><span><b>TS</b> signal.ts</span><i></i></div>
+      <pre><span class="numbers" aria-hidden="true">1
+2
+3
+4
+5</span><code><span class="kw">function</span> <span class="fn">scan</span>(<span class="arg">db</span>: <span class="ty">number</span>) {
   <span class="kw">return</span> <span class="arg">db</span> <span class="op">&gt;</span> <span class="num">42</span>
     <span class="op">?</span> <span class="str">"signal"</span>
     <span class="op">:</span> <span class="str">"silence"</span>;
 }</code></pre>
-    <a class="scene-link" href="/vscode-themes/images/daylight.png" aria-label="View full Tokumaru Daylight syntax preview">Full syntax preview <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="scene-foot">
+      <span class="palette" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <a class="scene-link" href="/vscode-themes/images/daylight.png" aria-label="View full Tokumaru Daylight syntax preview">Full syntax preview <span aria-hidden="true">↗</span></a>
+    </div>
   </article>
   <article class="scene scene--midnight" aria-labelledby="midnight">
-    <a class="scene-art" href="/assets/products/vscode-themes/scene-midnight.svg"><img src="/assets/products/vscode-themes/scene-midnight.svg" width="768" height="448" decoding="async" alt="A neon tower and crescent moon seen from a city cockpit."></a>
-    <div class="scene-title">
-      <h2 id="midnight" lang="en">Midnight</h2>
-      <span lang="en">02 / DARK</span>
-    </div>
-    <p>City pop after midnight in ink blue and neon pink.</p>
-    <div class="scene-file" aria-hidden="true">signal.ts<span></span></div>
-    <pre><code><span class="kw">function</span> <span class="fn">scan</span>(<span class="arg">db</span>: <span class="ty">number</span>) {
+    <a class="scene-art" href="/assets/products/vscode-themes/three-worlds.png" aria-label="Midnight · Open the original Three Worlds poster">
+      <span class="scene-view" role="img" aria-label="A cockpit above the city lights"></span>
+      <div class="scene-caption">
+        <span class="number" lang="en">02 / DARK</span>
+        <h2 id="midnight" lang="en">Midnight</h2>
+        <p>A cockpit after dark</p>
+      </div>
+    </a>
+    <div class="editor">
+      <div class="scene-file" aria-hidden="true"><span><b>TS</b> signal.ts</span><i></i></div>
+      <pre><span class="numbers" aria-hidden="true">1
+2
+3
+4
+5</span><code><span class="kw">function</span> <span class="fn">scan</span>(<span class="arg">db</span>: <span class="ty">number</span>) {
   <span class="kw">return</span> <span class="arg">db</span> <span class="op">&gt;</span> <span class="num">42</span>
     <span class="op">?</span> <span class="str">"signal"</span>
     <span class="op">:</span> <span class="str">"silence"</span>;
 }</code></pre>
-    <a class="scene-link" href="/vscode-themes/images/midnight.png" aria-label="View full Tokumaru Midnight syntax preview">Full syntax preview <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="scene-foot">
+      <span class="palette" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <a class="scene-link" href="/vscode-themes/images/midnight.png" aria-label="View full Tokumaru Midnight syntax preview">Full syntax preview <span aria-hidden="true">↗</span></a>
+    </div>
   </article>
   <article class="scene scene--radar-green" aria-labelledby="radar-green">
-    <a class="scene-art" href="/assets/products/vscode-themes/scene-radar-green.svg"><img src="/assets/products/vscode-themes/scene-radar-green.svg" width="768" height="448" decoding="async" alt="A green CRT sweep picking out targets in a radar room."></a>
-    <div class="scene-title">
-      <h2 id="radar-green" lang="en">Radar Green</h2>
-      <span lang="en">03 / DARK</span>
-    </div>
-    <p>A midnight watch in phosphor green and amber.</p>
-    <div class="scene-file" aria-hidden="true">signal.ts<span></span></div>
-    <pre><code><span class="kw">function</span> <span class="fn">scan</span>(<span class="arg">db</span>: <span class="ty">number</span>) {
+    <a class="scene-art" href="/assets/products/vscode-themes/three-worlds.png" aria-label="Radar Green · Open the original Three Worlds poster">
+      <span class="scene-view" role="img" aria-label="An operator watching a glowing radar screen"></span>
+      <div class="scene-caption">
+        <span class="number" lang="en">03 / DARK</span>
+        <h2 id="radar-green" lang="en">Radar Green</h2>
+        <p>A green radar console</p>
+      </div>
+    </a>
+    <div class="editor">
+      <div class="scene-file" aria-hidden="true"><span><b>TS</b> signal.ts</span><i></i></div>
+      <pre><span class="numbers" aria-hidden="true">1
+2
+3
+4
+5</span><code><span class="kw">function</span> <span class="fn">scan</span>(<span class="arg">db</span>: <span class="ty">number</span>) {
   <span class="kw">return</span> <span class="arg">db</span> <span class="op">&gt;</span> <span class="num">42</span>
     <span class="op">?</span> <span class="str">"signal"</span>
     <span class="op">:</span> <span class="str">"silence"</span>;
 }</code></pre>
-    <a class="scene-link" href="/vscode-themes/images/radar-green.png" aria-label="View full Tokumaru Radar Green syntax preview">Full syntax preview <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="scene-foot">
+      <span class="palette" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <a class="scene-link" href="/vscode-themes/images/radar-green.png" aria-label="View full Tokumaru Radar Green syntax preview">Full syntax preview <span aria-hidden="true">↗</span></a>
+    </div>
   </article>
 </section>
-<p class="lang-note">The pixel art illustrates each theme. Only the colors of the editor interface and code change in VS Code. <a href="/vscode-themes/images/daylight-hero.png">Daylight editor preview</a></p>
-<section aria-labelledby="install"><h2 id="install">Install</h2><ol class="guide-steps"><li>Select <strong>Install</strong> on the <a href="https://marketplace.visualstudio.com/items?itemName=tokumarulabs.tokumaru-vscode-themes">Marketplace page</a>, or search for <strong>Tokumaru Labs VS Code Themes</strong> in VS Code's Extensions view.</li>
+<div class="collection-actions">
+  <div><strong>Three color themes in one extension.</strong>
+    <p>Free to use. VS Code applies the colors only. The illustrations stay on this page.</p>
+  </div>
+  <div class="page-actions"><a class="btn btn--primary" href="https://marketplace.visualstudio.com/items?itemName=tokumarulabs.tokumaru-vscode-themes">Install from Marketplace</a><a class="btn" href="/downloads/tokumaru-vscode-themes-0.2.1.vsix" data-release-asset="tokumaru-vscode-themes-0.2.1.vsix" download>Download VSIX (v0.2.1)</a><a class="btn" href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/tree/main/vscode-themes">GitHub source</a></div>
+</div>
+<nav class="art-links" aria-label="Original artwork and editor preview">
+  <a href="/assets/products/vscode-themes/three-worlds.png">Three Worlds poster ↗</a>
+  <a href="/assets/products/vscode-themes/radar-room.png">Radar Green poster ↗</a>
+  <a href="/vscode-themes/images/daylight-hero.png">Daylight editor preview</a>
+</nav>
+<section class="station" aria-labelledby="install">
+  <a class="station-art" href="/assets/products/vscode-themes/radar-room.png" aria-label="Open the original Radar Green poster">
+    <img src="/assets/products/vscode-themes/radar-room.png" width="1672" height="941" loading="lazy" decoding="async" alt="A green radar console looks out over a red car parked on the pier.">
+  </a>
+  <div class="station-guide">
+    <p class="station-label" lang="en">TOKUMARU LABS &nbsp; / &nbsp; VS CODE</p>
+    <h2 id="install">Install</h2><ol class="guide-steps"><li>Select <strong>Install</strong> on the <a href="https://marketplace.visualstudio.com/items?itemName=tokumarulabs.tokumaru-vscode-themes">Marketplace page</a>, or search for <strong>Tokumaru Labs VS Code Themes</strong> in VS Code's Extensions view.</li>
 <li>Open <strong>Preferences: Color Theme</strong>: <code>Ctrl+K Ctrl+T</code> on Windows/Linux, or <code>Cmd+K Cmd+T</code> on Mac.</li>
-<li>Choose <strong>Tokumaru Daylight</strong>, <strong>Tokumaru Midnight</strong> or <strong>Tokumaru Radar Green</strong>.</li></ol><p>You can also install from the command line: <code>code --install-extension tokumarulabs.tokumaru-vscode-themes</code></p><p class="lang-note">For a manual installation, download the VSIX above and select it from <strong>Extensions → ... → Install from VSIX...</strong> in VS Code. Direct VSIX installs do not receive automatic updates by default.</p></section>
+<li>Choose <strong>Tokumaru Daylight</strong>, <strong>Tokumaru Midnight</strong> or <strong>Tokumaru Radar Green</strong>.</li></ol><p class="command"><code>code --install-extension tokumarulabs.tokumaru-vscode-themes</code></p><p class="lang-note">For a manual installation, download the VSIX above and select it from <strong>Extensions → ... → Install from VSIX...</strong> in VS Code. Direct VSIX installs do not receive automatic updates by default.</p>
+  </div>
+</section>
 <section aria-labelledby="features"><h2 id="features">Included</h2><ul class="feature-list"><li>Editor, tabs, sidebar, status bar, terminal and workbench colors.</li><li>TextMate syntax and semantic highlighting. Results vary with language support and installed extensions.</li><li>Pure color definitions: no runtime scripts, forced fonts, telemetry or network requests.</li></ul></section>
 <section aria-labelledby="support"><h2 id="support">Source and support</h2><p><a href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/tree/main/vscode-themes">Source and MIT license</a> · <a href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/issues">Issues and feedback</a> · <a href="/midnight-cockpit/">Midnight Cockpit for Chrome</a></p></section>
 <p><a href="/#products">← All products</a></p>
