@@ -5,9 +5,9 @@
     "sha256": "9b06dfb90e451c1838b32d3b9ef39d15f9c3b83675fcbb5d53a54cd093be0299"
   },
   "index.html": {
-    "lastmod": "2026-12-17",
-    "reason": "Publish Toku Control v0.7.0 with BYTE CITY, default file previews and updated Windows downloads.",
-    "sha256": "e54fc94c3e6f602a4c0d6a10cf556165300be3e50640797be4be0b673b0263cc"
+    "lastmod": "2026-12-18",
+    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
+    "sha256": "9ce017e10de96ab3c539e110055599b73b94fb691ab001cd63cc3182337b7700"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -15,9 +15,9 @@
     "sha256": "a74c2ae87be3efceec59afd51835c1d40551c4c82352b2999790423a1ab5fa62"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-17",
-    "reason": "Publish Toku Control v0.7.0 with BYTE CITY, default file previews and updated Windows downloads.",
-    "sha256": "f401dd7416250dd365c492019746eabb8ee71b5216912169a8657d4b66b51951"
+    "lastmod": "2026-12-18",
+    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
+    "sha256": "b02a17288c3d647e1d986096f703f7f699a7cbfa14c71993a4dd6d8d5bc803ff"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -45,9 +45,9 @@
     "sha256": "fc83424915db8af7e31e4a1d7e6bd6f1f3ada039597df23bc1238f098ec8cadd"
   },
   "ja/vscode-themes/index.html": {
-    "lastmod": "2026-12-05",
-    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
-    "sha256": "0669a8a3e60b021ad12286d604dd741ce30cbcd77684136a166d9a906ea3b38c"
+    "lastmod": "2026-12-18",
+    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
+    "sha256": "5bc81b5e5987c3e77fae1a06eab9585a515338ebae6f0e4f077a1743e8da2bab"
   },
   "midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -85,8 +85,8 @@
     "sha256": "108d0014539ffa962a0261f92dc53208b5b8f30439add3b81b9b309ae8fff47d"
   },
   "vscode-themes/index.html": {
-    "lastmod": "2026-10-25",
-    "reason": "Initial audit: latest page content update in c62838f4c148b96d012d7091737c35b34f0e21b4",
-    "sha256": "42a2fa9a83699cf659a99e612f9a7f97a73d5a2fe66168db5bf8beffe6785bdf"
+    "lastmod": "2026-12-18",
+    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
+    "sha256": "9fbdda3c0f4efb05d5ddd6123dd88fca36e563f63483e1d33b33479063bf0eee"
   }
 }
