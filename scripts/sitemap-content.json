@@ -5,9 +5,9 @@
     "sha256": "9b06dfb90e451c1838b32d3b9ef39d15f9c3b83675fcbb5d53a54cd093be0299"
   },
   "index.html": {
-    "lastmod": "2026-12-13",
-    "reason": "Publish Toku Control v0.6.0 with FILE DECK, Japanese and English controls, and updated downloads.",
-    "sha256": "895bc679d9046d2ff2e4adc03748789afbeea52b5c5bb7e1b39855599385d008"
+    "lastmod": "2026-12-17",
+    "reason": "Publish Toku Control v0.7.0 with BYTE CITY, default file previews and updated Windows downloads.",
+    "sha256": "e54fc94c3e6f602a4c0d6a10cf556165300be3e50640797be4be0b673b0263cc"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -15,9 +15,9 @@
     "sha256": "a74c2ae87be3efceec59afd51835c1d40551c4c82352b2999790423a1ab5fa62"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-13",
-    "reason": "Publish Toku Control v0.6.0 with FILE DECK, Japanese and English controls, and updated downloads.",
-    "sha256": "181f32b25fdb2d67cf1a717593917694c270aa6c6668cdce7f84b7fc113c3638"
+    "lastmod": "2026-12-17",
+    "reason": "Publish Toku Control v0.7.0 with BYTE CITY, default file previews and updated Windows downloads.",
+    "sha256": "f401dd7416250dd365c492019746eabb8ee71b5216912169a8657d4b66b51951"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -35,9 +35,9 @@
     "sha256": "86a0ac10da47e7b137d83592478b3b3ce1bdb6cb8f7783450075924d51927ae4"
   },
   "ja/toku-control/index.html": {
-    "lastmod": "2026-12-13",
-    "reason": "Publish Toku Control v0.6.0 with FILE DECK, Japanese and English controls, and updated downloads.",
-    "sha256": "812a03e0af5f478053a8d17fd754d4809930f07a290ef08e0dfca8ad4c3acf1b"
+    "lastmod": "2026-12-17",
+    "reason": "Publish Toku Control v0.7.0 with BYTE CITY, default file previews and updated Windows downloads.",
+    "sha256": "44d69d488e6fb85a1ead2783491e90bc8dc786e599bf725c4d97976b7a39f8b5"
   },
   "ja/transcript-sidecar/index.html": {
     "lastmod": "2026-12-11",
@@ -75,9 +75,9 @@
     "sha256": "d7101482542d51453bd22d3e826090d7fd201befd88ae4f1a417d91198406925"
   },
   "toku-control/index.html": {
-    "lastmod": "2026-12-13",
-    "reason": "Publish Toku Control v0.6.0 with FILE DECK, Japanese and English controls, and updated downloads.",
-    "sha256": "8db49887ca5d84b770129c93ba859b521152ca58d91289cf5caf587ac1eb88ec"
+    "lastmod": "2026-12-17",
+    "reason": "Publish Toku Control v0.7.0 with BYTE CITY, default file previews and updated Windows downloads.",
+    "sha256": "5270dc4824fd9c57d206c39ccc106a0765e6f16c22fca49739ed6dae221b10fe"
   },
   "transcript-sidecar/index.html": {
     "lastmod": "2026-12-11",
