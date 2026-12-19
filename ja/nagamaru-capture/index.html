@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ながまるキャプチャ｜Chromeでページ全体のスクリーンショットを撮る | Tokumaru Labs</title>
-  <meta name="description" content="ながまるキャプチャでChromeのページ全体を自動スクロール撮影。長いレシピの材料から作り方までを1枚のPNGにした撮影例と、JPEG保存・画像コピーの手順を紹介します。">
+  <meta name="description" content="ながまるキャプチャでWebページやパソコンに保存したHTMLをスクロール撮影。Chromeでのファイルアクセスの許可、PNG・JPEG保存、画像コピーの手順を撮影例とともに紹介します。">
   <meta name="theme-color" content="#0f1720">
   <link rel="canonical" href="https://tokumaru-labs.github.io/ja/nagamaru-capture/">
   <link rel="alternate" hreflang="ja" href="https://tokumaru-labs.github.io/ja/nagamaru-capture/">
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tokumaru Labs">
   <meta property="og:title" content="ながまるキャプチャ｜Chromeでページ全体をスクロール撮影">
-  <meta property="og:description" content="ながまるキャプチャでChromeのページ全体を自動スクロール撮影。長いレシピの材料から作り方までを1枚のPNGにした撮影例と、JPEG保存・画像コピーの手順を紹介します。">
+  <meta property="og:description" content="ながまるキャプチャでWebページやパソコンに保存したHTMLをスクロール撮影。Chromeでのファイルアクセスの許可、PNG・JPEG保存、画像コピーの手順を撮影例とともに紹介します。">
   <meta property="og:url" content="https://tokumaru-labs.github.io/ja/nagamaru-capture/">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:locale:alternate" content="en_US">
@@ -31,11 +31,10 @@
     "@type": "SoftwareApplication",
     "name": "ながまるキャプチャ",
     "alternateName": "Nagamaru Capture",
-    "description": "Chromeでウェブページ全体をスクロール撮影し、端末内で画像をつなぎ合わせてPNGやJPEGに保存できる拡張機能。",
+    "description": "ChromeでウェブページやローカルHTMLをスクロール撮影し、端末内で画像をつなぎ合わせてPNGやJPEGに保存できる拡張機能。",
     "applicationCategory": "BrowserApplication",
     "softwareRequirements": "デスクトップ版Google Chrome",
     "installUrl": "https://chromewebstore.google.com/detail/efheoejnmeimenmomabaccefeejkfpnc",
-    "softwareVersion": "0.3.9",
     "publisher": { "@type": "Organization", "name": "Tokumaru Labs" },
     "image": "https://tokumaru-labs.github.io/assets/products/nagamaru-capture/hero-1280x800.webp",
     "url": "https://tokumaru-labs.github.io/ja/nagamaru-capture/"
@@ -62,12 +61,13 @@
     <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">Tokumaru Labs</a> / ながまるキャプチャ</nav>
     <header class="site-head">
       <h1 class="guide-title">ながまるキャプチャ</h1>
-      <p class="tagline">Chrome拡張機能 · v0.3.9 · Chrome ウェブストアで公開中</p>
+      <p class="tagline">Chrome拡張機能 · Chrome ウェブストアで公開中</p>
     </header>
     <p class="lead">ながまるキャプチャ（<span lang="en">Nagamaru Capture</span>）は、Chromeで開いたページを自動スクロールして、ページ全体のスクリーンショットを撮る拡張機能です。長いレシピなら、材料から作り方まで端末内で縦につなぎ、PNG・JPEGで保存したり、コピーしてノートに貼ったりできます。</p>
     <div class="page-actions">
       <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/efheoejnmeimenmomabaccefeejkfpnc" aria-label="Chrome に追加（ながまるキャプチャ、Chrome ウェブストア）">Chrome に追加</a>
       <a class="btn" href="#how-to">ページ全体を撮る手順</a>
+      <a class="btn" href="#local-html">パソコンのHTMLを撮る</a>
       <a class="btn" href="#capture-example">撮影例を見る</a>
       <a class="btn" href="/nagamaru-capture/privacy/">プライバシーポリシー</a>
     </div>
@@ -83,6 +83,14 @@
       <li><strong>撮りたいページを開く</strong>パソコン版Chromeでページを開き、ツールバーのながまるのアイコンを押します。</li>
       <li><strong>撮影するタブを開いたまま待つ</strong>ページが自動でスクロールします。同じウィンドウで別のタブに切り替えたり、別のページに移動したりすると撮影が中止されます。</li>
       <li><strong>プレビューで保存・コピーを選ぶ</strong>ファイルに残すなら「画像を保存」、ノートなどに貼り付けるなら「コピー」を選びます。設定画面で保存形式やJPEGの画質を変更できます。</li>
+    </ol>
+
+    <h2 id="local-html">パソコンに保存したHTMLを撮るには</h2>
+    <p>アドレスが <code>file:///</code> で始まるページは、初回だけChromeで許可が必要です。保存した教材や説明書をそのまま開いて撮影できます。</p>
+    <ol class="guide-steps">
+      <li><strong>ながまるの詳細を開く</strong>Chromeの拡張機能メニューで、ながまるキャプチャの「︙」から「拡張機能を管理」を選びます。v0.3.10以降は、撮影時の案内から「拡張機能の詳細を開く」も選べます。</li>
+      <li><strong>ファイルへのアクセスを許可する</strong>「ファイルの URL へのアクセスを許可する」をオンにします。不要になったら、同じ場所でオフに戻せます。</li>
+      <li><strong>HTMLのタブに戻って撮影する</strong>ながまるのアイコンを押し、プレビューで「画像を保存」を選びます。問題を切り替える教材では、今開いている問題のページ全体が写ります。</li>
     </ol>
 
     <h2 id="capture-example">撮影例：レシピの材料と作り方を1枚のPNGに</h2>

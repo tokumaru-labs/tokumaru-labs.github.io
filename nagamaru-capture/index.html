@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nagamaru Capture — Full-page screenshots in Chrome | Tokumaru Labs</title>
-  <meta name="description" content="Take a full-page screenshot in Chrome with Nagamaru Capture. Compare a recipe in one browser window with the full PNG, then learn how to save a JPEG or copy the image.">
+  <meta name="description" content="Capture a web page or a local HTML file in Chrome. Learn how to allow file access, save a full-page PNG or JPEG, and copy a screenshot with Nagamaru Capture.">
   <meta name="theme-color" content="#0f1720">
   <link rel="canonical" href="https://tokumaru-labs.github.io/nagamaru-capture/">
   <link rel="alternate" hreflang="en" href="https://tokumaru-labs.github.io/nagamaru-capture/">
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tokumaru Labs">
   <meta property="og:title" content="Nagamaru Capture — Full-page screenshots in Chrome">
-  <meta property="og:description" content="Take a full-page screenshot in Chrome with Nagamaru Capture. Compare a recipe in one browser window with the full PNG, then learn how to save a JPEG or copy the image.">
+  <meta property="og:description" content="Capture a web page or a local HTML file in Chrome. Learn how to allow file access, save a full-page PNG or JPEG, and copy a screenshot with Nagamaru Capture.">
   <meta property="og:url" content="https://tokumaru-labs.github.io/nagamaru-capture/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ja_JP">
@@ -31,11 +31,10 @@
     "@type": "SoftwareApplication",
     "name": "Nagamaru Capture",
     "alternateName": "ながまるキャプチャ",
-    "description": "A Chrome extension that scrolls through a web page and stitches the views together on your device to save a full-page screenshot as PNG or JPEG.",
+    "description": "A Chrome extension that scrolls through a web page or local HTML file and stitches the views together on your device to save a full-page screenshot as PNG or JPEG.",
     "applicationCategory": "BrowserApplication",
     "softwareRequirements": "Desktop Google Chrome",
     "installUrl": "https://chromewebstore.google.com/detail/efheoejnmeimenmomabaccefeejkfpnc",
-    "softwareVersion": "0.3.9",
     "publisher": { "@type": "Organization", "name": "Tokumaru Labs" },
     "image": "https://tokumaru-labs.github.io/assets/products/nagamaru-capture/hero-1280x800.webp",
     "url": "https://tokumaru-labs.github.io/nagamaru-capture/"
@@ -62,12 +61,13 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Tokumaru Labs</a> / Nagamaru Capture</nav>
     <header class="site-head">
       <h1 class="guide-title">Nagamaru Capture</h1>
-      <p class="tagline">Chrome extension · v0.3.9 · Available on the Chrome Web Store</p>
+      <p class="tagline">Chrome extension · Available on the Chrome Web Store</p>
     </header>
     <p class="lead">Nagamaru Capture (<span lang="ja">ながまるキャプチャ</span>) scrolls through the open Chrome tab and stitches the views together on your device. A recipe’s ingredients and directions can share one screenshot even when they span several screens. Save the image as a PNG or JPEG, or copy it into your notes.</p>
     <div class="page-actions">
       <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/efheoejnmeimenmomabaccefeejkfpnc" aria-label="Add to Chrome — Nagamaru Capture (Chrome Web Store)">Add to Chrome</a>
       <a class="btn" href="#how-to">How to capture a page</a>
+      <a class="btn" href="#local-html">Capture a local HTML file</a>
       <a class="btn" href="#capture-example">See a capture example</a>
       <a class="btn" href="/nagamaru-capture/privacy/#english">Privacy policy</a>
     </div>
@@ -83,6 +83,14 @@
       <li><strong>Open the page you want to capture.</strong> In desktop Chrome, select the Nagamaru camera icon in the toolbar.</li>
       <li><strong>Keep the tab in view.</strong> The extension scrolls down the page automatically. Switching tabs in the same window or navigating to a different page stops the capture.</li>
       <li><strong>Choose how to keep the image.</strong> The preview controls are in Japanese. Choose <span lang="ja">「画像を保存」</span> (Save image) for a file, or <span lang="ja">「コピー」</span> (Copy) to paste it elsewhere. You can choose the file format and JPEG quality in settings.</li>
+    </ol>
+
+    <h2 id="local-html">How to capture an HTML file on your computer</h2>
+    <p>If the address starts with <code>file:///</code>, allow file access in Chrome once. You can then capture a saved lesson or manual directly from your computer.</p>
+    <ol class="guide-steps">
+      <li><strong>Open the extension details.</strong> In Chrome’s Extensions menu, open the three-dot menu next to Nagamaru Capture and choose Manage extension. In v0.3.10 and later, you can also choose <span lang="ja">「拡張機能の詳細を開く」</span> in the capture prompt.</li>
+      <li><strong>Turn on Allow access to file URLs.</strong> You can turn it off again here when you finish.</li>
+      <li><strong>Return to the HTML tab.</strong> Click the camera icon, then choose <span lang="ja">「画像を保存」</span> (Save image) in the preview. If a quiz shows one question at a time, the image includes the entire page for the current question.</li>
     </ol>
 
     <h2 id="capture-example">A full-page screenshot of a recipe</h2>
