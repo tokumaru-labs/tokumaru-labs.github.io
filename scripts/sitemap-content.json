@@ -25,9 +25,9 @@
     "sha256": "dc6759deada8a71415fcfcd8a0c459dfd27adef7f0e1e9f4f94d528169b1ec31"
   },
   "ja/nagamaru-capture/index.html": {
-    "lastmod": "2026-12-11",
-    "reason": "Feature Nagamaru Capture and Transcript Sidecar and add localized capture, search and export examples.",
-    "sha256": "34a69dbc263f677beb3701262ecf172a80b19236e1ea98a47df7473c4caf226b"
+    "lastmod": "2026-12-19",
+    "reason": "Document file URL access, local HTML capture and local path retention in both languages.",
+    "sha256": "55381bea1f4f9825f30f4c414ef8e69eff3623f8f6e7bddb6d9ba72819b225c3"
   },
   "ja/progress-sidecar/index.html": {
     "lastmod": "2026-12-04",
@@ -55,14 +55,14 @@
     "sha256": "2f45fb091a916ffd7c2a9f4aebdc5aa1127ab6cd55ee321156f29ae7b4d06d32"
   },
   "nagamaru-capture/index.html": {
-    "lastmod": "2026-12-11",
-    "reason": "Feature Nagamaru Capture and Transcript Sidecar and add localized capture, search and export examples.",
-    "sha256": "c9e6354cd49219df969bccd2d85ef60552c1b68beefe27b141b8e90aa7058494"
+    "lastmod": "2026-12-19",
+    "reason": "Document file URL access, local HTML capture and local path retention in both languages.",
+    "sha256": "95b24d2c2b6cddfea6fd5b35d0f7ced4f5241c779fd0035d05654d8c8e3f8e7a"
   },
   "nagamaru-capture/privacy/index.html": {
-    "lastmod": "2026-12-03",
-    "reason": "Add navigation to the product guides; the policy text and its revision date are unchanged.",
-    "sha256": "7494ce0329784a6edb3d259e03276fc574ed53ce9203cf8448c7e5e207d43829"
+    "lastmod": "2026-12-19",
+    "reason": "Document file URL access, local HTML capture and local path retention in both languages.",
+    "sha256": "8da5bb8804b004d8749a238b80b7ee6dc3133860f1c5135060a69f444031b0be"
   },
   "progress-sidecar/index.html": {
     "lastmod": "2026-12-04",

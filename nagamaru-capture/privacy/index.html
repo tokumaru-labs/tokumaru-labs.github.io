@@ -14,7 +14,7 @@
     <nav class="crumbs" aria-label="パンくず"><a href="/ja/">Tokumaru Labs</a> / <a href="/ja/nagamaru-capture/">ながまるキャプチャ</a> / プライバシーポリシー</nav>
     <header class="site-head">
       <h1>ながまるキャプチャ<br>プライバシーポリシー</h1>
-      <p class="meta">Tokumaru Labs · v0.3.9 · <time datetime="2026-12-03">2026年12月3日</time> · <a href="#english" lang="en">English</a></p>
+      <p class="meta">Tokumaru Labs · <time datetime="2026-12-19">2026年12月19日</time> · <a href="#english" lang="en">English</a></p>
     </header>
 
     <section aria-label="日本語">
@@ -23,6 +23,8 @@
       <h2>撮影時に扱う情報</h2>
       <p>ツールバーやショートカットから撮影を開始すると、そのタブの表示内容を画像として取得します。ページの寸法やスクロール位置を調べ、画面を順に撮影してつなぎ合わせます。ページに個人情報が表示されている場合は、その内容も撮影画像に含まれます。</p>
       <p>画像とともに、撮影元のURLとタイトル、撮影時刻、画像の寸法、撮影した画面数、所要時間などを保存します。これらはプレビュー表示、ファイル名の作成、同じページでの追加撮影に使います。撮影を指示したタブだけが対象です。</p>
+
+      <p>パソコンに保存したHTMLの撮影には、ChromeでファイルのURLへのアクセスを許可する必要があります。撮影元のURLにはフォルダ名やファイル名が含まれることがあります。v0.3.10以降では、ローカルファイルのURLを撮影結果に残すのは追加撮影が可能な場合だけです。ファイルへのアクセスは拡張機能の詳細でいつでもオフにできます。</p>
 
       <h2>保存場所と削除方法</h2>
       <ul>
@@ -38,10 +40,11 @@
 
     <section id="english" lang="en" class="en" aria-labelledby="english-title">
       <h2 id="english-title">Nagamaru Capture Privacy Policy</h2>
-      <p>Tokumaru Labs · v0.3.9 · 3 December 2026</p>
+      <p>Tokumaru Labs · 19 December 2026</p>
       <p>Nagamaru Capture takes full-page screenshots when you start a capture. It captures and stitches the image on your device. The extension does not send screenshots, page titles or URLs to Tokumaru Labs or third parties.</p>
       <h3>What the extension uses</h3>
       <p>During capture, the extension reads the selected tab’s visible content, page dimensions and scroll position. Anything visible, including personal information, can appear in the screenshot. The extension temporarily stores the image, source URL and title, capture time, dimensions, number of captured views and duration to display the result, name the file and let you extend a capture on the same page.</p>
+      <p>Capturing a local HTML file requires you to allow access to file URLs in Chrome. These URLs can contain folder and file names. Starting with v0.3.10, the extension keeps a local file URL in the result only when you can extend that capture. You can turn off file access at any time in the extension details.</p>
       <h3>Storage and deletion</h3>
       <p>Capture results are stored in the extension’s local IndexedDB. Use the delete button in the preview to remove a capture and its metadata. Results older than seven days are removed the next time image processing starts. Preferences such as image format, JPEG quality, filename template and excluded domains are stored in Chrome’s local extension storage. You can change them in the settings. Uninstalling the extension removes its local data.</p>
       <p>Images you save as files stay where you saved them until you delete them. Choosing Copy writes the image to the clipboard. The extension does not read the clipboard.</p>
