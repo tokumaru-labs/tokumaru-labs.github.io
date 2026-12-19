@@ -5,9 +5,9 @@
     "sha256": "9b06dfb90e451c1838b32d3b9ef39d15f9c3b83675fcbb5d53a54cd093be0299"
   },
   "index.html": {
-    "lastmod": "2026-12-18",
-    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
-    "sha256": "9ce017e10de96ab3c539e110055599b73b94fb691ab001cd63cc3182337b7700"
+    "lastmod": "2026-12-19",
+    "reason": "Updated the GCM-90 (formerly Toku Control) v0.7.1 guides and catalog entries with verified Windows downloads and screenshots.",
+    "sha256": "3cb318d7162dd24c5f532acb68e2208f3d0f6be211ac1818e4b46110910d711f"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-04",
@@ -15,9 +15,9 @@
     "sha256": "a74c2ae87be3efceec59afd51835c1d40551c4c82352b2999790423a1ab5fa62"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-18",
-    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
-    "sha256": "b02a17288c3d647e1d986096f703f7f699a7cbfa14c71993a4dd6d8d5bc803ff"
+    "lastmod": "2026-12-19",
+    "reason": "Updated the GCM-90 (formerly Toku Control) v0.7.1 guides and catalog entries with verified Windows downloads and screenshots.",
+    "sha256": "9164b5460bd828074d26cf66b0d847691240cbd6119020ac79c5f6a12ba0c7cc"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -35,9 +35,9 @@
     "sha256": "86a0ac10da47e7b137d83592478b3b3ce1bdb6cb8f7783450075924d51927ae4"
   },
   "ja/toku-control/index.html": {
-    "lastmod": "2026-12-17",
-    "reason": "Publish Toku Control v0.7.0 with BYTE CITY, default file previews and updated Windows downloads.",
-    "sha256": "44d69d488e6fb85a1ead2783491e90bc8dc786e599bf725c4d97976b7a39f8b5"
+    "lastmod": "2026-12-19",
+    "reason": "Updated the GCM-90 (formerly Toku Control) v0.7.1 guides and catalog entries with verified Windows downloads and screenshots.",
+    "sha256": "6341511229a107b1f3c3811c5f2be4b4160fd3ef59b70aa33f984f8410c9a36b"
   },
   "ja/transcript-sidecar/index.html": {
     "lastmod": "2026-12-11",
@@ -75,9 +75,9 @@
     "sha256": "d7101482542d51453bd22d3e826090d7fd201befd88ae4f1a417d91198406925"
   },
   "toku-control/index.html": {
-    "lastmod": "2026-12-17",
-    "reason": "Publish Toku Control v0.7.0 with BYTE CITY, default file previews and updated Windows downloads.",
-    "sha256": "5270dc4824fd9c57d206c39ccc106a0765e6f16c22fca49739ed6dae221b10fe"
+    "lastmod": "2026-12-19",
+    "reason": "Updated the GCM-90 (formerly Toku Control) v0.7.1 guides and catalog entries with verified Windows downloads and screenshots.",
+    "sha256": "eb140f59191b61d436a0ba5a13288f31bca7769c9c90c70afc35590eacb2c61d"
   },
   "transcript-sidecar/index.html": {
     "lastmod": "2026-12-11",

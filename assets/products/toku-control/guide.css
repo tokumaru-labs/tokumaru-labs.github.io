@@ -1,0 +1,88 @@
+/* GCM-90 guide. Keep the catalog's shared styles and theme switcher independent. */
+body {
+  --surface: #080e1b;
+  --ink: #e9f2ff;
+  --ink-soft: #c1d0e6;
+  --ink-faint: #96abc8;
+  --line: #293e5a;
+  --accent: #60e8ee;
+  --mono: "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+  background: radial-gradient(ellipse 65% 580px at 74% 255px, #122954, transparent), var(--surface);
+}
+.topbar__brand { font-family: var(--mono); }
+.topbar__inner, .wrap--wide { max-width: 1180px; }
+.topnav a:last-child { color: var(--accent); }
+.control-page { overflow-wrap: anywhere; }
+.control-page .seg { width: 110px; height: 4px; margin: 0 0 20px; }
+.control-page .seg span, .control-page .shot { border-radius: 0; }
+.control-page .shot { width: 100%; height: auto; border-color: #385f9d; }
+.product-figure > a { display: block; cursor: zoom-in; }
+.product-figure > a:hover { outline: 1px solid var(--accent); }
+.console-intro {
+  display: grid;
+  grid-template-columns: 4fr 6fr;
+  align-items: center;
+  gap: clamp(24px, 3vw, 44px);
+  padding: 16px 0 28px;
+}
+.console-intro h1 {
+  font: 900 clamp(3.4rem, 6.5vw, 5.1rem)/1 var(--mono);
+  letter-spacing: -.06em;
+  text-shadow: 3px 3px #275cb3;
+  margin: 0 0 8px;
+}
+.console-intro h1 small {
+  display: inline-block;
+  font-size: 1rem;
+  color: var(--accent);
+  letter-spacing: 0;
+  text-shadow: none;
+}
+.console-intro .tagline { font-size: .92rem; }
+.console-intro .brand { font-size: clamp(1.15rem, 1.8vw, 1.45rem); margin: 20px 0 6px; line-height: 1.45; }
+.console-intro .lead { font-size: 1rem; margin: 0; }
+.console-intro .page-actions { margin: 22px 0 12px; }
+.console-intro figure { margin: 0; }
+.console-intro .shot { box-shadow: 5px 5px 0 #11274d, 0 0 36px #166aff18; }
+.console-intro figcaption { margin-top: 14px; }
+.console-intro figcaption a { display: inline-block; margin-inline-start: .25em; }
+.btn { min-height: 44px; border-radius: 3px; border-color: #567193; }
+.btn--primary { color: #061423; background: var(--accent); border-color: var(--accent); }
+.btn--primary:hover { background: #a1faff; }
+.control-page h2 {
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+  line-height: 1.45;
+  padding-top: 26px;
+  margin: 36px 0 18px;
+}
+.control-page h2[id] { scroll-margin-top: 12px; }
+.control-page h2:first-of-type { margin-top: 12px; }
+.control-page :is(li, p) { text-wrap: pretty; }
+.control-page :is(li, p) strong { color: #fff; }
+.control-page code { color: #b5efff; }
+.control-page li { margin-bottom: .8em; }
+.control-page li::marker { color: var(--accent); font-family: var(--mono); }
+.disk-guide {
+  list-style-position: inside;
+  list-style-type: decimal-leading-zero;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.disk-guide li { color: var(--ink-soft); }
+.disk-guide li::marker { font-weight: 700; }
+.disk-guide li p { margin: 6px 0 0; }
+.bin-note { border-left: 3px solid var(--amber); padding: 12px 18px; background: #191e2a; }
+.bin-note strong:first-child { color: var(--amber); }
+@media (max-width: 900px) {
+  .console-intro, .disk-guide { grid-template-columns: 1fr; }
+  .console-intro { padding-top: 6px; padding-bottom: 12px; }
+  .disk-guide { gap: 0; }
+}
+@media (max-width: 480px) {
+  .topbar__inner { gap: 10px; padding: 12px 16px; }
+  .control-page .btn { justify-content: center; flex-grow: 1; }
+  .console-intro .brand { margin-top: 14px; }
+  .console-intro h1 { font-size: 3rem; }
+}
