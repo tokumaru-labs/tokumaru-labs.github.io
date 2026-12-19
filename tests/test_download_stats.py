@@ -58,6 +58,24 @@ class CollectorTests(unittest.TestCase):
         all_ids = [a['id'] for p in values.values() for a in p['assets']]
         self.assertEqual(sorted(all_ids), [1, 2, 3, 4, 5, 6])
         self.assertEqual([p['id'] for p in PRODUCTS if not p.get('reference')], ['toku-control', 'vscode-themes'])
+    def test_gcm90_and_legacy_windows_zips_share_one_series(self):
+        names = [
+            ('TOKU-CONTROL-v0.7.0-win-x64.zip', 5),
+            ('GCM-90-v0.7.1-win-x64.zip', 3),
+            ('GCM-90-v0.7.1-source.zip', 99),
+            ('GCM-90-v0.7.1-win-x64.zip.bak', 99),
+            ('GCM-90-v0.7.1-win-arm64.zip', 99),
+            ('TokuControl-win-Portable.zip', 1),
+            ('TokuControl-0.7.1-full.nupkg', 2),
+        ]
+        assets = [dict(ASSET, id=i, name=name, download_count=count)
+                  for i, (name, count) in enumerate(names, 1)]
+        values = ds.collect(Fake(assets=assets), CONTROL_METRICS, NOW)['products']
+        self.assertEqual(values['toku-control']['total'], 8)
+        self.assertEqual([a['id'] for a in values['toku-control']['assets']], [1, 2])
+        self.assertEqual(values['toku-control-portable']['total'], 1)
+        self.assertEqual(values['toku-control-update']['total'], 2)
+
     def test_reference_channels_skip_unpublished_assets_and_support_later_releases(self):
         for product, name in [(CONTROL_METRICS[1], 'TokuControl-win-Portable.zip'),
                               (CONTROL_METRICS[2], 'TokuControl-0.3.1-full.nupkg')]:
