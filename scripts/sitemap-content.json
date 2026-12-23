@@ -1,23 +1,23 @@
 {
   "arcade-counter-timer/index.html": {
-    "lastmod": "2026-12-04",
-    "reason": "Show the 0.3.1 release, Space Age changes, and current localized product previews.",
-    "sha256": "9b06dfb90e451c1838b32d3b9ef39d15f9c3b83675fcbb5d53a54cd093be0299"
+    "lastmod": "2026-12-23",
+    "reason": "Refresh Arcade Counter Timer for v0.4.0 with six interactive theme previews, optional ticking, medals and local records.",
+    "sha256": "3207fd100a437d19dc6d29154c951cddbd13b03f3947916b0b45f10ac53e8a5b"
   },
   "index.html": {
-    "lastmod": "2026-12-18",
-    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
-    "sha256": "9ce017e10de96ab3c539e110055599b73b94fb691ab001cd63cc3182337b7700"
+    "lastmod": "2026-12-23",
+    "reason": "Refresh Arcade Counter Timer for v0.4.0 with six interactive theme previews, optional ticking, medals and local records.",
+    "sha256": "bdf04a54c6ac8d97ab5816b6563f6d43b3569f63cc0239f6dfd77092ef5dc328"
   },
   "ja/arcade-counter-timer/index.html": {
-    "lastmod": "2026-12-04",
-    "reason": "Show the 0.3.1 release, Space Age changes, and current localized product previews.",
-    "sha256": "a74c2ae87be3efceec59afd51835c1d40551c4c82352b2999790423a1ab5fa62"
+    "lastmod": "2026-12-23",
+    "reason": "Refresh Arcade Counter Timer for v0.4.0 with six interactive theme previews, optional ticking, medals and local records.",
+    "sha256": "7bf378b7b4d38e3091c8b264645717b49c42b5f481b5f91775420dc911fa9308"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-18",
-    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
-    "sha256": "b02a17288c3d647e1d986096f703f7f699a7cbfa14c71993a4dd6d8d5bc803ff"
+    "lastmod": "2026-12-23",
+    "reason": "Refresh Arcade Counter Timer for v0.4.0 with six interactive theme previews, optional ticking, medals and local records.",
+    "sha256": "5b86e159c3fe5c18a46de51a419a085967d39dcc4d7b8945fee378034846ade2"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
