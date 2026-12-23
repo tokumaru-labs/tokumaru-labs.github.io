@@ -6,8 +6,8 @@
   },
   "index.html": {
     "lastmod": "2026-12-23",
-    "reason": "Refresh Arcade Counter Timer for v0.4.0 with six interactive theme previews, optional ticking, medals and local records.",
-    "sha256": "bdf04a54c6ac8d97ab5816b6563f6d43b3569f63cc0239f6dfd77092ef5dc328"
+    "reason": "Show Progress Sidecar 0.4.0 task lists, seven-day charts and optional achievements across both themes in English and Japanese.",
+    "sha256": "3dee6e34d57068edfdce1b0bbfba15e725357516d81c40d795d14589d1874458"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-23",
@@ -16,8 +16,8 @@
   },
   "ja/index.html": {
     "lastmod": "2026-12-23",
-    "reason": "Refresh Arcade Counter Timer for v0.4.0 with six interactive theme previews, optional ticking, medals and local records.",
-    "sha256": "5b86e159c3fe5c18a46de51a419a085967d39dcc4d7b8945fee378034846ade2"
+    "reason": "Show Progress Sidecar 0.4.0 task lists, seven-day charts and optional achievements across both themes in English and Japanese.",
+    "sha256": "d050b4e4753a9fea259c452d585e7a66486db505feface9a2184cb0ce8a7d277"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -30,9 +30,9 @@
     "sha256": "55381bea1f4f9825f30f4c414ef8e69eff3623f8f6e7bddb6d9ba72819b225c3"
   },
   "ja/progress-sidecar/index.html": {
-    "lastmod": "2026-12-04",
-    "reason": "Document Focus, compact mode, resume notes and recent-pace estimates in 0.3.0.",
-    "sha256": "86a0ac10da47e7b137d83592478b3b3ce1bdb6cb8f7783450075924d51927ae4"
+    "lastmod": "2026-12-23",
+    "reason": "Show Progress Sidecar 0.4.0 task lists, seven-day charts and optional achievements across both themes in English and Japanese.",
+    "sha256": "8e0b66b8f312f8a49ff2e165fa583c1049aeabfcbcbee7bdf485b41364f92b67"
   },
   "ja/toku-control/index.html": {
     "lastmod": "2026-12-17",
@@ -65,9 +65,9 @@
     "sha256": "8da5bb8804b004d8749a238b80b7ee6dc3133860f1c5135060a69f444031b0be"
   },
   "progress-sidecar/index.html": {
-    "lastmod": "2026-12-04",
-    "reason": "Document Focus, compact mode, resume notes and recent-pace estimates in 0.3.0.",
-    "sha256": "ea1ca4a9698fe73eb36c9040b9cdc9ec754117d99023bcb1ee909c1342e6a81e"
+    "lastmod": "2026-12-23",
+    "reason": "Show Progress Sidecar 0.4.0 task lists, seven-day charts and optional achievements across both themes in English and Japanese.",
+    "sha256": "b7b50c7cfe34d50df135a111b959a81ca842eda9f0fa84f1f5242ffa9728c634"
   },
   "progress-sidecar/privacy/index.html": {
     "lastmod": "2026-07-23",
