@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Task Meter – Progress Sidecar — Task progress tracker | Tokumaru Labs</title>
-<meta name="description" content="Task Meter – Progress Sidecar tracks completed work, remaining tasks, and estimated time in Chrome's side panel. Local-only, no account or tracking.">
+<meta name="description" content="Track remaining work and estimated time in Chrome’s side panel. Review daily progress, weekly charts and personal bests. Records stay on this device.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/progress-sidecar/">
@@ -15,25 +15,26 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
 <meta property="og:title" content="Task Meter – Progress Sidecar — Task progress tracker">
-<meta property="og:description" content="See total, completed, remaining, and estimated remaining time at a glance, and update progress in the side panel.">
+<meta property="og:description" content="Track remaining work and estimated time in Chrome’s side panel. Review daily progress, weekly charts and personal bests. Records stay on this device.">
 <meta property="og:url" content="https://tokumaru-labs.github.io/progress-sidecar/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ja_JP">
-<meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/progress-sidecar/screenshot-task-list-1280x800.png">
+<meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/progress-sidecar/en-overview.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/products/progress-sidecar/preview.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Task Meter – Progress Sidecar",
   "alternateName": "Progress Sidecar",
-  "description": "Track total, completed, remaining, and estimated remaining time in Chrome's side panel. Japanese and English interface with data stored only on your device.",
+  "description": "Track remaining work and estimated time in Chrome’s side panel. Review daily progress, weekly charts and personal bests. Records stay on this device.",
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "Chrome",
-  "softwareVersion": "0.3.0",
+  "softwareVersion": "0.4.0",
   "installUrl": "https://chromewebstore.google.com/detail/task-meter-%E2%80%93-progress-sid/imeibpkpldljpgidebhpaphooihlajhf",
   "publisher": { "@type": "Organization", "name": "Tokumaru Labs" },
   "url": "https://tokumaru-labs.github.io/progress-sidecar/"
@@ -66,21 +67,104 @@
 
     <header class="site-head">
       <h1 class="brand">Task Meter – Progress Sidecar</h1>
-      <p class="tagline">Chrome Extension · version 0.3.0 · Tokumaru Labs</p>
+      <p class="tagline">Chrome Extension · What’s new in v0.4.0 · Tokumaru Labs</p>
     </header>
 
-    <p class="lead">See total, completed, remaining, and estimated remaining time at a glance — and update progress right in the side panel.</p>
-    <p class="lead-ja" lang="ja">総量・完了・残り・推定残り時間をひと目で。サイドパネルの一覧のまま進捗を更新できます。</p>
+    <p class="lead">Finish a question and tap + in Chrome’s side panel. See how much is left and how long it might take. When you’re done, open the progress chart to see what you accomplished over the last seven days.</p>
+    <div class="page-actions">
+      <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/task-meter-%E2%80%93-progress-sid/imeibpkpldljpgidebhpaphooihlajhf">View in Chrome Web Store</a>
+      <a class="btn" href="#how-to">Get started</a>
+    </div>
+    <p class="lang-note">For desktop Chrome, in English and Japanese. No account required. The previews show v0.4.0. Check the store for the version available to install.</p>
 
-    <img class="shot"
-         src="/assets/products/progress-sidecar/screenshot-task-list-1280x800.png"
-         width="1280" height="800" loading="lazy" decoding="async"
-         alt="Progress Sidecar: a task list showing total, completed, remaining, and estimated remaining time, with an overall progress indicator.">
+    <section class="meter-preview" aria-label="Progress Sidecar previews">
+      <div class="meter-settings">
+        <fieldset>
+          <legend>Choose a theme</legend>
+          <div class="meter-options meter-themes">
+            <input type="radio" name="themes" id="meter-arcade" checked>
+            <label for="meter-arcade">Arcade</label>
+            <input type="radio" name="themes" id="meter-editorial">
+            <label for="meter-editorial">Editorial</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Choose a view</legend>
+          <div class="meter-options meter-views">
+            <input type="radio" name="views" id="meter-list" checked>
+            <label for="meter-list">Task list</label>
+            <input type="radio" name="views" id="meter-chart">
+            <label for="meter-chart">Progress chart</label>
+            <input type="radio" name="views" id="meter-focus">
+            <label for="meter-focus">Focus</label>
+            <input type="radio" name="views" id="meter-compact">
+            <label for="meter-compact">Small instrument</label>
+            <input type="radio" name="views" id="meter-awards">
+            <label for="meter-awards">Achievements</label>
+          </div>
+        </fieldset>
+        <p>Screenshots use sample data. Select an image to open it at full size.</p>
+      </div>
+      <div class="meter-shots" aria-live="polite">
+        <figure class="meter-arcade meter-list">
+          <a href="/assets/products/progress-sidecar/en-arcade-list.png"><img src="/assets/products/progress-sidecar/en-arcade-list.png" width="430" height="888" decoding="async"
+            alt="Arcade · Task list at full size"></a>
+          <figcaption>Biology practice is at 79 of 120 questions. The remaining 41 should take about 1 hour and 22 minutes.</figcaption>
+        </figure>
+        <figure class="meter-arcade meter-chart">
+          <a href="/assets/products/progress-sidecar/en-arcade-chart.png"><img src="/assets/products/progress-sidecar/en-arcade-chart.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Arcade · Progress chart at full size"></a>
+          <figcaption>The last seven days add up to 81 questions. Today’s 18 include 13 practice questions and 5 reviews.</figcaption>
+        </figure>
+        <figure class="meter-arcade meter-focus">
+          <a href="/assets/products/progress-sidecar/en-arcade-focus.png"><img src="/assets/products/progress-sidecar/en-arcade-focus.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Arcade · Focus at full size"></a>
+          <figcaption>The next step is five questions. At two minutes each, that’s about ten minutes.</figcaption>
+        </figure>
+        <figure class="meter-arcade meter-compact">
+          <a href="/assets/products/progress-sidecar/en-arcade-compact.png"><img src="/assets/products/progress-sidecar/en-arcade-compact.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Arcade · Small instrument at full size"></a>
+          <figcaption>Keep one task, its remaining work and a note about where to resume in view.</figcaption>
+        </figure>
+        <figure class="meter-arcade meter-awards">
+          <a href="/assets/products/progress-sidecar/en-arcade-awards.png"><img src="/assets/products/progress-sidecar/en-arcade-awards.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Arcade · Achievements at full size"></a>
+          <figcaption>Open Achievements to see medals and personal best days from up to 90 days of records.</figcaption>
+        </figure>
+        <figure class="meter-editorial meter-list">
+          <a href="/assets/products/progress-sidecar/en-editorial-list.png"><img src="/assets/products/progress-sidecar/en-editorial-list.png" width="430" height="888" loading="lazy" decoding="async"
+            alt="Editorial · Task list at full size"></a>
+          <figcaption>Biology practice is at 79 of 120 questions. The remaining 41 should take about 1 hour and 22 minutes.</figcaption>
+        </figure>
+        <figure class="meter-editorial meter-chart">
+          <a href="/assets/products/progress-sidecar/en-editorial-chart.png"><img src="/assets/products/progress-sidecar/en-editorial-chart.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Editorial · Progress chart at full size"></a>
+          <figcaption>The last seven days add up to 81 questions. Today’s 18 include 13 practice questions and 5 reviews.</figcaption>
+        </figure>
+        <figure class="meter-editorial meter-focus">
+          <a href="/assets/products/progress-sidecar/en-editorial-focus.png"><img src="/assets/products/progress-sidecar/en-editorial-focus.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Editorial · Focus at full size"></a>
+          <figcaption>The next step is five questions. At two minutes each, that’s about ten minutes.</figcaption>
+        </figure>
+        <figure class="meter-editorial meter-compact">
+          <a href="/assets/products/progress-sidecar/en-editorial-compact.png"><img src="/assets/products/progress-sidecar/en-editorial-compact.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Editorial · Small instrument at full size"></a>
+          <figcaption>Keep one task, its remaining work and a note about where to resume in view.</figcaption>
+        </figure>
+        <figure class="meter-editorial meter-awards">
+          <a href="/assets/products/progress-sidecar/en-editorial-awards.png"><img src="/assets/products/progress-sidecar/en-editorial-awards.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Editorial · Achievements at full size"></a>
+          <figcaption>Open Achievements to see medals and personal best days from up to 90 days of records.</figcaption>
+        </figure>
+      </div>
+    </section>
 
     <h2>Key features</h2>
     <ul class="feature-list">
       <li>Total, completed, remaining, and estimated remaining time for each task, at a glance.</li>
       <li>Update progress directly in the list with <code>−</code> / current / total / <code>＋</code>.</li>
+      <li>Pick a day on the seven-day chart to see what you completed. Filter by task and keep questions and pages separate.</li>
+      <li>Switch between colorful Arcade and monochrome Editorial. Medals appear when you open Achievements. Both themes support reduced motion.</li>
       <li>Use Focus to work through the next five units. Compact mode keeps one task’s meter, controls, and resume note together.</li>
       <li>Review the units completed today, including any corrections or undos. Leave a note about the next step before you stop.</li>
       <li>The finish-date estimate uses your recent pace over up to seven completed days, including days with zero progress. It appears after at least three fully observed days.</li>
@@ -88,6 +172,14 @@
       <li>Export a JSON backup, and import one with a validated preview and a safe Merge.</li>
       <li>Japanese and English interface, consistent across multiple side panels.</li>
     </ul>
+
+    <h2 id="how-to">Get started</h2>
+    <ol class="guide-steps">
+      <li><strong>Install the extension</strong>Open the Chrome Web Store on your computer, select Add to Chrome, then open Progress Sidecar.</li>
+      <li><strong>Add your first task</strong>Enter a name, total and unit. Add an estimate in minutes per unit if you want to see the time left.</li>
+      <li><strong>Record each step</strong>Use the list controls to update your count. Open Progress chart to review your week or Achievements to see personal bests.</li>
+    </ol>
+    <p>Corrections and undo update charts and achievements too. Each task retains up to 90 days of history and up to 500 actions.</p>
 
     <h2>Privacy</h2>
     <ul>

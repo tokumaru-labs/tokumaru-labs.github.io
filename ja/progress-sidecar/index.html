@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Task Meter – Progress Sidecar｜タスクの進捗・残り時間を管理 | Tokumaru Labs</title>
-<meta name="description" content="Task Meter – Progress Sidecarは、タスクの総量・完了・残り・推定残り時間をChromeのサイドパネルで確認・更新できる拡張機能。日本語・英語に対応し、データは端末内に保存。アカウント登録は不要です。">
+<meta name="description" content="Task Meter – Progress Sidecarで、問題集の残りと時間の目安をChromeのサイドパネルに表示。日ごとの進捗グラフや自己ベストを確認できます。記録は端末内に保存します。">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/ja/progress-sidecar/">
@@ -15,25 +15,26 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
 <meta property="og:title" content="Task Meter – Progress Sidecar｜タスクの進捗・残り時間を管理">
-<meta property="og:description" content="問題集や作業の総量・完了・残り・推定残り時間をひと目で確認。サイドパネルの一覧から進捗を更新でき、JSONバックアップと削除タスクの復元にも対応します。">
+<meta property="og:description" content="Task Meter – Progress Sidecarで、問題集の残りと時間の目安をChromeのサイドパネルに表示。日ごとの進捗グラフや自己ベストを確認できます。記録は端末内に保存します。">
 <meta property="og:url" content="https://tokumaru-labs.github.io/ja/progress-sidecar/">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/progress-sidecar/screenshot-task-list-1280x800.png">
+<meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/progress-sidecar/ja-overview.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/products/progress-sidecar/preview.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Task Meter – Progress Sidecar",
   "alternateName": "Progress Sidecar",
-  "description": "タスクの総量・完了・残り・推定残り時間をChromeのサイドパネルで確認・更新できる拡張機能。日本語・英語に対応し、データは端末内に保存します。",
+  "description": "Task Meter – Progress Sidecarで、問題集の残りと時間の目安をChromeのサイドパネルに表示。日ごとの進捗グラフや自己ベストを確認できます。記録は端末内に保存します。",
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "Chrome",
-  "softwareVersion": "0.3.0",
+  "softwareVersion": "0.4.0",
   "installUrl": "https://chromewebstore.google.com/detail/task-meter-%E2%80%93-progress-sid/imeibpkpldljpgidebhpaphooihlajhf",
   "publisher": { "@type": "Organization", "name": "Tokumaru Labs" },
   "url": "https://tokumaru-labs.github.io/ja/progress-sidecar/"
@@ -66,25 +67,104 @@
 
     <header class="site-head">
       <h1 class="brand">Task Meter – Progress Sidecar</h1>
-      <p class="tagline">Chrome拡張機能 · バージョン0.3.0 · Tokumaru Labs</p>
+      <p class="tagline">Chrome拡張機能 · v0.4.0の新機能 · Tokumaru Labs</p>
     </header>
 
-    <p class="lead">総量・完了・残り・推定残り時間をひと目で。問題集や作業の進み具合を、Chromeのサイドパネルで確認・更新できます。ページを離れず、一覧のまま進捗を記録できます。</p>
+    <p class="lead">問題集を1問解いたら、Chromeのサイドパネルで「＋」。残りの問題数と時間の目安がすぐに変わります。勉強のあとには、進捗グラフでこの7日間の積み重ねを振り返れます。</p>
     <div class="page-actions">
       <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/task-meter-%E2%80%93-progress-sid/imeibpkpldljpgidebhpaphooihlajhf">Chromeウェブストアで入手</a>
       <a class="btn" href="#how-to">導入・使い方</a>
     </div>
-    <p class="lang-note">パソコン版Chrome向け。操作画面は日本語・英語に対応し、アカウント登録は不要です。</p>
+    <p class="lang-note">パソコン版Chrome向け。日本語・英語に対応し、アカウント登録は不要です。下の画面はv0.4.0のものです。配布中のバージョンはストアでご確認ください。</p>
 
-    <img class="shot"
-         src="/assets/products/progress-sidecar/screenshot-task-list-1280x800.png"
-         width="1280" height="800" loading="lazy" decoding="async"
-         alt="Progress Sidecarのタスク一覧。各タスクの総量・完了・残り・推定残り時間と、全体の進捗を表示。">
+    <section class="meter-preview" aria-label="Progress Sidecarの画面例">
+      <div class="meter-settings">
+        <fieldset>
+          <legend>テーマを選ぶ</legend>
+          <div class="meter-options meter-themes">
+            <input type="radio" name="themes" id="meter-arcade" checked>
+            <label for="meter-arcade">Arcade</label>
+            <input type="radio" name="themes" id="meter-editorial">
+            <label for="meter-editorial">Editorial</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>画面を切り替える</legend>
+          <div class="meter-options meter-views">
+            <input type="radio" name="views" id="meter-list" checked>
+            <label for="meter-list">進捗一覧</label>
+            <input type="radio" name="views" id="meter-chart">
+            <label for="meter-chart">進捗グラフ</label>
+            <input type="radio" name="views" id="meter-focus">
+            <label for="meter-focus">Focus</label>
+            <input type="radio" name="views" id="meter-compact">
+            <label for="meter-compact">小さな計器</label>
+            <input type="radio" name="views" id="meter-awards">
+            <label for="meter-awards">実績</label>
+          </div>
+        </fieldset>
+        <p>サンプルデータを使った画面です。画像を押すと原寸で開きます。</p>
+      </div>
+      <div class="meter-shots" aria-live="polite">
+        <figure class="meter-arcade meter-list">
+          <a href="/assets/products/progress-sidecar/ja-arcade-list.png"><img src="/assets/products/progress-sidecar/ja-arcade-list.png" width="430" height="888" decoding="async"
+            alt="Arcade · 進捗一覧の画面を原寸で見る"></a>
+          <figcaption>生物の過去問は120問中79問が完了。残り41問の目安は1時間22分です。</figcaption>
+        </figure>
+        <figure class="meter-arcade meter-chart">
+          <a href="/assets/products/progress-sidecar/ja-arcade-chart.png"><img src="/assets/products/progress-sidecar/ja-arcade-chart.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Arcade · 進捗グラフの画面を原寸で見る"></a>
+          <figcaption>直近7日間で81問。今日の18問の内訳は、過去問13問と復習5問です。</figcaption>
+        </figure>
+        <figure class="meter-arcade meter-focus">
+          <a href="/assets/products/progress-sidecar/ja-arcade-focus.png"><img src="/assets/products/progress-sidecar/ja-arcade-focus.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Arcade · Focusの画面を原寸で見る"></a>
+          <figcaption>次の目標は5問。1問2分の設定なら、ひと区切りまで約10分です。</figcaption>
+        </figure>
+        <figure class="meter-arcade meter-compact">
+          <a href="/assets/products/progress-sidecar/ja-arcade-compact.png"><img src="/assets/products/progress-sidecar/ja-arcade-compact.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Arcade · 小さな計器の画面を原寸で見る"></a>
+          <figcaption>今取り組んでいる1件に絞って、残りの量と再開用のメモを表示します。</figcaption>
+        </figure>
+        <figure class="meter-arcade meter-awards">
+          <a href="/assets/products/progress-sidecar/ja-arcade-awards.png"><img src="/assets/products/progress-sidecar/ja-arcade-awards.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Arcade · 実績の画面を原寸で見る"></a>
+          <figcaption>「実績」を開くと、直近90日間の記録に基づくメダルと日別の自己ベストを確認できます。</figcaption>
+        </figure>
+        <figure class="meter-editorial meter-list">
+          <a href="/assets/products/progress-sidecar/ja-editorial-list.png"><img src="/assets/products/progress-sidecar/ja-editorial-list.png" width="430" height="888" loading="lazy" decoding="async"
+            alt="Editorial · 進捗一覧の画面を原寸で見る"></a>
+          <figcaption>生物の過去問は120問中79問が完了。残り41問の目安は1時間22分です。</figcaption>
+        </figure>
+        <figure class="meter-editorial meter-chart">
+          <a href="/assets/products/progress-sidecar/ja-editorial-chart.png"><img src="/assets/products/progress-sidecar/ja-editorial-chart.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Editorial · 進捗グラフの画面を原寸で見る"></a>
+          <figcaption>直近7日間で81問。今日の18問の内訳は、過去問13問と復習5問です。</figcaption>
+        </figure>
+        <figure class="meter-editorial meter-focus">
+          <a href="/assets/products/progress-sidecar/ja-editorial-focus.png"><img src="/assets/products/progress-sidecar/ja-editorial-focus.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Editorial · Focusの画面を原寸で見る"></a>
+          <figcaption>次の目標は5問。1問2分の設定なら、ひと区切りまで約10分です。</figcaption>
+        </figure>
+        <figure class="meter-editorial meter-compact">
+          <a href="/assets/products/progress-sidecar/ja-editorial-compact.png"><img src="/assets/products/progress-sidecar/ja-editorial-compact.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Editorial · 小さな計器の画面を原寸で見る"></a>
+          <figcaption>今取り組んでいる1件に絞って、残りの量と再開用のメモを表示します。</figcaption>
+        </figure>
+        <figure class="meter-editorial meter-awards">
+          <a href="/assets/products/progress-sidecar/ja-editorial-awards.png"><img src="/assets/products/progress-sidecar/ja-editorial-awards.png" width="430" height="824" loading="lazy" decoding="async"
+            alt="Editorial · 実績の画面を原寸で見る"></a>
+          <figcaption>「実績」を開くと、直近90日間の記録に基づくメダルと日別の自己ベストを確認できます。</figcaption>
+        </figure>
+      </div>
+    </section>
 
     <h2>主な機能</h2>
     <ul class="feature-list">
       <li><strong>タスクごとの進捗を一覧表示：</strong>総量・完了量・残りの作業量・進捗率・推定残り時間を確認できます。</li>
       <li><strong>一覧から進捗を更新：</strong><code>−</code> / <code>＋</code>ボタンや数値の直接入力で、作業の進み具合を記録できます。</li>
+      <li><strong>7日間の進捗グラフ</strong>　棒を選ぶと、その日に進めた分の内訳を確認できます。科目を絞り込んだり、問題数とページ数を分けて表示したりできます。</li>
+      <li><strong>2つのテーマと実績</strong>　色鮮やかなArcadeと白黒のEditorialを切り替えられます。メダルは「実績」を開いたときに表示されます。動きを減らす設定にも対応しています。</li>
       <li><strong>次の5単位に集中。</strong>フォーカス表示なら、たとえば問題集の次の5問だけに取り組めます。コンパクト表示では、1件の進捗・操作ボタン・再開用メモをまとめて確認できます。</li>
       <li><strong>今日進んだ分を確認。</strong>入力の修正や取り消しも反映します。作業を終える前に、次に始める場所をメモできます。</li>
       <li><strong>完了日の目安。</strong>丸1日分の記録が3日以上そろうと、進捗がゼロの日を含め、直近最大7日分のペースから完了日を見積もります。</li>
@@ -99,6 +179,8 @@
       <li><strong>サイドパネルでタスクを登録</strong>Progress Sidecarを開き、タスク名・合計量・単位・1単位あたりの予想時間などを入力します。</li>
       <li><strong>進んだ分を記録</strong>完了量を更新して、残りの作業量と推定残り時間を確認します。推定残り時間は、入力した1単位あたりの予想時間をもとにした目安です。</li>
     </ol>
+
+    <p>入力の訂正や取り消しはグラフと実績にも反映されます。履歴はタスクごとに直近90日間、最大500件です。</p>
 
     <h2 id="privacy">プライバシーとデータ保存</h2>
     <ul>
