@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arcade Counter Timer｜カウントアップタイマーと数取器 | Tokumaru Labs</title>
-<meta name="description" content="Arcade Counter Timerは、ポップアップ・フローティング表示・Chromeのサイドパネルで使えるカウントアップタイマーと数取器。6テーマと複数回のCOUNT取り消しに対応。統計は端末内に保存。オフラインで動作します。">
+<meta name="description" content="勉強時間と解いた問題数を一緒に記録できるChrome用のタイマーと数取器。6テーマを見比べて、v0.4.0で加わる秒針音、実績メダル、自己ベストをチェック。記録は端末内に保存。">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/ja/arcade-counter-timer/">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
 <meta property="og:title" content="Arcade Counter Timer｜カウントアップタイマーと数取器">
-<meta property="og:description" content="勉強時間や解いた問題数を記録するChrome拡張機能。3つの表示方法、6テーマ、複数回のCOUNT取り消し、端末内の統計。オフラインで動作します。">
+<meta property="og:description" content="勉強時間と解いた問題数を一緒に記録できるChrome用のタイマーと数取器。6テーマを見比べて、v0.4.0で加わる秒針音、実績メダル、自己ベストをチェック。記録は端末内に保存。">
 <meta property="og:url" content="https://tokumaru-labs.github.io/ja/arcade-counter-timer/">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:locale:alternate" content="en_US">
@@ -24,15 +24,16 @@
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/products/arcade-counter-timer/preview.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Arcade Counter Timer",
-  "description": "ポップアップ・フローティング表示・Chromeのサイドパネルで使えるカウントアップタイマーと数取器。6テーマと再起動後も使えるCOUNTの取り消しに対応。統計は端末内に保存し、オフラインで動作します。",
+  "description": "勉強時間と解いた問題数を一緒に記録できるChrome用のタイマーと数取器。6テーマを見比べて、v0.4.0で加わる秒針音、実績メダル、自己ベストをチェック。記録は端末内に保存。",
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "Chrome",
-  "softwareVersion": "0.3.1",
+  "softwareVersion": "0.4.0",
   "installUrl": "https://chromewebstore.google.com/detail/arcade-counter-timer/cfonffmpidgimppooikhhhlceaoipkeb",
   "publisher": { "@type": "Organization", "name": "Tokumaru Labs" },
   "url": "https://tokumaru-labs.github.io/ja/arcade-counter-timer/"
@@ -65,22 +66,72 @@
 
     <header class="site-head">
       <h1 class="brand">Arcade Counter Timer</h1>
-      <p class="tagline">Chrome拡張機能 · バージョン0.3.1 · Tokumaru Labs</p>
+      <p class="tagline">Chrome拡張機能 · v0.4.0の新機能 · Tokumaru Labs</p>
     </header>
 
-    <p class="lead">カウントアップタイマーと数取器を、ポップアップ・フローティング表示・Chromeのサイドパネルで使えます。勉強時間や解いた問題数を記録し、端末内に統計を保存。節目には短いアーケード風の演出が入ります。</p>
+    <p class="lead">勉強を始めたらSTART、1問解いたらCOUNT。勉強時間と解いた問題数をひとつの画面で記録できる、Chrome用のカウントアップタイマーと数取器です。下のテーマ名を押して、6つの画面を見比べてみてください。</p>
     <div class="page-actions">
       <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/arcade-counter-timer/cfonffmpidgimppooikhhhlceaoipkeb">Chromeウェブストアで入手</a>
       <a class="btn" href="#how-to">導入・使い方</a>
     </div>
     <p class="lang-note">パソコン版Chrome向け。拡張機能の操作画面は英語です。</p>
 
-    <img class="shot"
-         src="/assets/products/arcade-counter-timer/space-age-ja.webp"
-         width="1280" height="800" loading="lazy" decoding="async"
-         alt="Space Ageテーマの操作盤。アイボリーの筐体に、オレンジ色のタイマーとカウンター、取り消しボタンが並ぶ。">
+    <fieldset class="timer-preview">
+      <legend>6つのテーマの画面例を切り替える</legend>
+      <input type="radio" name="preview" id="look-space-age" checked>
+      <label for="look-space-age" lang="en">Space Age</label>
+      <figure>
+        <img src="/assets/products/arcade-counter-timer/space-age.webp" width="600" height="520" decoding="async"
+             alt="Space Ageの画面。経過時間は24分18秒、カウントは42。">
+        <figcaption>アイボリーの計器盤。STARTで小さなロケットが発進。</figcaption>
+      </figure>
+      <input type="radio" name="preview" id="look-arcade">
+      <label for="look-arcade" lang="en">Arcade</label>
+      <figure>
+        <img src="/assets/products/arcade-counter-timer/arcade.webp" width="360" height="540" decoding="async"
+             alt="Arcadeの画面。経過時間は24分18秒、カウントは42。">
+        <figcaption>ネオンの街を飛びながら、1カウントずつコインを集めよう。</figcaption>
+      </figure>
+      <input type="radio" name="preview" id="look-editorial">
+      <label for="look-editorial" lang="en">Editorial</label>
+      <figure>
+        <img src="/assets/products/arcade-counter-timer/editorial.webp" width="360" height="540" decoding="async"
+             alt="Editorialの画面。経過時間は24分18秒、カウントは42。">
+        <figcaption>白い紙に黒いインク。COUNTを押すとスタンプがひとつ。</figcaption>
+      </figure>
+      <input type="radio" name="preview" id="look-steampunk">
+      <label for="look-steampunk" lang="en">Steampunk</label>
+      <figure>
+        <img src="/assets/products/arcade-counter-timer/steampunk.webp" width="600" height="520" decoding="async"
+             alt="Steampunkの画面。経過時間は24分18秒、カウントは42。">
+        <figcaption>圧力計と真鍮の歯車。数字がパタパタとめくれる。</figcaption>
+      </figure>
+      <input type="radio" name="preview" id="look-art-deco">
+      <label for="look-art-deco" lang="en">Art Deco</label>
+      <figure>
+        <img src="/assets/products/arcade-counter-timer/art-deco.webp" width="600" height="520" decoding="async"
+             alt="Art Decoの画面。経過時間は24分18秒、カウントは42。">
+        <figcaption>深いエメラルドの盤面に、金色の扇が開く。</figcaption>
+      </figure>
+      <input type="radio" name="preview" id="look-nixie">
+      <label for="look-nixie" lang="en">Nixie</label>
+      <figure>
+        <img src="/assets/products/arcade-counter-timer/nixie.webp" width="600" height="520" decoding="async"
+             alt="Nixieの画面。経過時間は24分18秒、カウントは42。">
+        <figcaption>ガラス管の奥で、あたたかな数字が脈打つ。</figcaption>
+      </figure>
+    </fieldset>
+    <p class="lang-note">画面はサンプル記録を使ったv0.4.0の表示例です。以下の新機能はChromeウェブストアでv0.4.0以降が配信されてから使えます。</p>
 
-    <p class="lang-note">画面例はSpace Age。アイボリーの操作盤に、時間とカウントをオレンジ色の数字で表示します。</p>
+    <h2>秒を刻むTIMEと、10個のランプ</h2>
+    <p>STARTを押すと計器が動き出し、TIMEが1秒ごとにリズムを刻みます。COUNTを押すたびにランプがひとつ点灯。10個そろったら、次の1回からまた新しい列が始まります。動きと効果音はテーマごとに変わります。</p>
+    <p>時計のような小さな音を添えたいときは、歯車から<strong>SOUND</strong>と<strong>TICKING SOUND</strong>をオンに。秒針音は初期設定でオフです。計測中にメイン画面を開いている間だけ鳴ります。</p>
+
+    <h2>最初のメダルは10回、または5分で</h2>
+    <p>画面上部のメダルを開くと、累計回数・計測時間・利用日数で集める9つの実績が並びます。これまでの記録も対象です。獲得したメダルを選んで、タイマーに飾れます。</p>
+    <img class="shot timer-medals" src="/assets/products/arcade-counter-timer/medals-ja.webp" width="600" height="520" loading="lazy" decoding="async"
+         alt="実績画面の例。9つのうち5つを獲得し、炎のメダルを装着。右側には日別の自己ベスト3日分。">
+    <p>1カウントか1分の計測で、その日が利用日になります。連続していなくても大丈夫。自己ベストは回数と時間それぞれの日別TOP 3で、この端末のブラウザープロファイル内だけに表示します。<a href="https://github.com/tokumaru-labs/arcade-counter-timer/blob/main/CHANGELOG.md">更新履歴を見る（英語）</a></p>
 
     <h2>主な機能</h2>
     <ul class="feature-list">
@@ -93,7 +144,6 @@
     </ul>
 
     <h2>テーマとカウントの取り消し</h2>
-    <p>v0.3.1では、どの表示方法でもSpace Ageの赤橙色の外周線と左右の目盛りを取り除きました。<a href="https://github.com/tokumaru-labs/arcade-counter-timer/blob/main/CHANGELOG.md">更新履歴を見る（英語）</a></p>
     <ul class="feature-list">
       <li><strong>6種類のテーマ：</strong><span lang="en">Space Age / Arcade / Editorial / Steampunk / Art Deco / Nixie</span>から選べます。見た目を変えてもタイマー・カウント・統計は共通です。以前のOriginal設定はSpace Ageへ引き継ぎます。画像とフォントは同梱し、オフラインで使えます。</li>
       <li><strong>COUNTを繰り返し取り消し：</strong><span lang="en">UNDO</span>で、保存されたCOUNT操作を新しい順に取り消せます。画面を閉じたりChromeを再起動したりしても履歴が残り、3つの表示方法で共有します。日付をまたいでも元の記録日のカウント統計を戻し、計測時間は巻き戻しません。</li>

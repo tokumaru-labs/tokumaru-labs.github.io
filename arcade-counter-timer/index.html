@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arcade Counter Timer — Count-up timer and tally counter | Tokumaru Labs</title>
-<meta name="description" content="Arcade Counter Timer is a Chrome extension: a count-up timer and tally counter with six themes, repeatable count undo and local statistics. Works offline.">
+<meta name="description" content="Track time and counts together in Chrome. Preview six themes and explore optional ticking, nine medals and local personal bests in v0.4.0.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/arcade-counter-timer/">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
 <meta property="og:title" content="Arcade Counter Timer — Count-up timer and tally counter">
-<meta property="og:description" content="A count-up timer and tally counter that turns into a small arcade machine at every milestone. Six themes, repeatable count undo and local stats. Works offline.">
+<meta property="og:description" content="Track time and counts together in Chrome. Preview six themes and explore optional ticking, nine medals and local personal bests in v0.4.0.">
 <meta property="og:url" content="https://tokumaru-labs.github.io/arcade-counter-timer/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ja_JP">
@@ -24,15 +24,16 @@
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/products/arcade-counter-timer/preview.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Arcade Counter Timer",
-  "description": "A count-up timer and tally counter for Chrome, with popup, floating and side-panel views, six themes, persistent repeatable count undo, local statistics and offline operation.",
+  "description": "Track time and counts together in Chrome. Preview six themes and explore optional ticking, nine medals and local personal bests in v0.4.0.",
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "Chrome",
-  "softwareVersion": "0.3.1",
+  "softwareVersion": "0.4.0",
   "installUrl": "https://chromewebstore.google.com/detail/arcade-counter-timer/cfonffmpidgimppooikhhhlceaoipkeb",
   "publisher": { "@type": "Organization", "name": "Tokumaru Labs" },
   "url": "https://tokumaru-labs.github.io/arcade-counter-timer/"
@@ -65,18 +66,71 @@
 
     <header class="site-head">
       <h1 class="brand">Arcade Counter Timer</h1>
-      <p class="tagline">Chrome Extension · version 0.3.1 · Tokumaru Labs</p>
+      <p class="tagline">Chrome Extension · What’s new in v0.4.0 · Tokumaru Labs</p>
     </header>
 
-    <p class="lead">A count-up timer and tally counter for Chrome. Use it in a toolbar popup, a draggable floating panel, or Chrome's side panel, with brief arcade-style feedback at milestones.</p>
-    <p class="lead-ja" lang="ja">邪魔をしないカウントアップタイマーとタリーカウンター。節目にだけ、ほんの一瞬アーケードになります。</p>
+    <p class="lead">Press START when you sit down to study and COUNT each time you finish a problem. Track time and totals together in a popup, floating window or side panel. Pick a theme below to preview it.</p>
+    <div class="page-actions">
+      <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/arcade-counter-timer/cfonffmpidgimppooikhhhlceaoipkeb">Add to Chrome</a>
+      <a class="btn" href="#privacy">Privacy</a>
+    </div>
 
-    <img class="shot"
-         src="/assets/products/arcade-counter-timer/space-age-en.webp"
-         width="1280" height="800" loading="lazy" decoding="async"
-         alt="Space Age theme with an ivory control panel, orange timer and count displays, and an undo button.">
+    <fieldset class="timer-preview">
+      <legend>Preview the six themes</legend>
+      <input type="radio" name="preview" id="look-space-age" checked>
+      <label for="look-space-age">Space Age</label>
+      <figure>
+        <img src="/assets/products/arcade-counter-timer/space-age.webp" width="600" height="520" decoding="async"
+             alt="Space Age showing 24 minutes, 18 seconds and a count of 42.">
+        <figcaption>A rocket takes off across an ivory instrument panel.</figcaption>
+      </figure>
+      <input type="radio" name="preview" id="look-arcade">
+      <label for="look-arcade">Arcade</label>
+      <figure>
+        <img src="/assets/products/arcade-counter-timer/arcade.webp" width="360" height="540" decoding="async"
+             alt="Arcade showing 24 minutes, 18 seconds and a count of 42.">
+        <figcaption>A neon skyline lights up as you collect coins.</figcaption>
+      </figure>
+      <input type="radio" name="preview" id="look-editorial">
+      <label for="look-editorial">Editorial</label>
+      <figure>
+        <img src="/assets/products/arcade-counter-timer/editorial.webp" width="360" height="540" decoding="async"
+             alt="Editorial showing 24 minutes, 18 seconds and a count of 42.">
+        <figcaption>Black ink and a stamp for every count.</figcaption>
+      </figure>
+      <input type="radio" name="preview" id="look-steampunk">
+      <label for="look-steampunk">Steampunk</label>
+      <figure>
+        <img src="/assets/products/arcade-counter-timer/steampunk.webp" width="600" height="520" decoding="async"
+             alt="Steampunk showing 24 minutes, 18 seconds and a count of 42.">
+        <figcaption>A pressure gauge, brass gears and split-flap digits.</figcaption>
+      </figure>
+      <input type="radio" name="preview" id="look-art-deco">
+      <label for="look-art-deco">Art Deco</label>
+      <figure>
+        <img src="/assets/products/arcade-counter-timer/art-deco.webp" width="600" height="520" decoding="async"
+             alt="Art Deco showing 24 minutes, 18 seconds and a count of 42.">
+        <figcaption>Gold fans open against a deep emerald dial.</figcaption>
+      </figure>
+      <input type="radio" name="preview" id="look-nixie">
+      <label for="look-nixie">Nixie</label>
+      <figure>
+        <img src="/assets/products/arcade-counter-timer/nixie.webp" width="600" height="520" decoding="async"
+             alt="Nixie showing 24 minutes, 18 seconds and a count of 42.">
+        <figcaption>Warm numerals pulse inside glass tubes.</figcaption>
+      </figure>
+    </fieldset>
+    <p class="lang-note">Screenshots show v0.4.0 with sample records. The new features below require v0.4.0 or later once available from the Chrome Web Store.</p>
 
-    <p class="lang-note">The Space Age theme pairs an ivory panel with orange timer and counter displays.</p>
+    <h2>One beat per second, one light per count</h2>
+    <p>Press START and watch TIME move with each passing second. Each COUNT lights another lamp. Fill all ten and the next count starts a new row. Each theme has its own motion and sound.</p>
+    <p>For a quiet tick, open settings and enable both <strong>SOUND</strong> and <strong>TICKING SOUND</strong>. Ticking audio is off by default. It plays only while the timer is running and the main view is visible.</p>
+
+    <h2>Earn your first medal in 10 counts or 5 minutes</h2>
+    <p>Open the medal at the top to see nine achievements for total counts, elapsed time and active days. Your past records count too. Choose any medal you’ve earned to wear it on your timer.</p>
+    <img class="shot timer-medals" src="/assets/products/arcade-counter-timer/medals-en.webp" width="600" height="520" loading="lazy" decoding="async"
+         alt="Five of nine medals earned, Blaze selected, and a personal top three for daily counts.">
+    <p>One count or one minute earns an active day. Days don’t have to be consecutive. Compare your three best days by count or time, visible only in this browser profile on this device. <a href="https://github.com/tokumaru-labs/arcade-counter-timer/blob/main/CHANGELOG.md">View the changelog</a>.</p>
 
     <h2>Key features</h2>
     <ul class="feature-list">
@@ -89,14 +143,13 @@
     </ul>
 
     <h2>Themes and count undo</h2>
-    <p>In v0.3.1, Space Age drops the red-orange border stripe and side marks in all three views. <a href="https://github.com/tokumaru-labs/arcade-counter-timer/blob/main/CHANGELOG.md">View the changelog</a>.</p>
     <ul class="feature-list">
       <li><strong>Six themes:</strong> Space Age, Arcade, Editorial, Steampunk, Art Deco and Nixie. Every theme shares the same timer, counter and records. An existing Original preference becomes Space Age. Images and fonts are bundled for offline use.</li>
       <li><strong>Repeatable COUNT undo:</strong> press UNDO to remove retained COUNT operations in reverse order. History survives closing a view or restarting Chrome and is shared across popup, floating and side-panel views. Each undo corrects the count's original day's statistics, even after midnight, without rewinding the timer.</li>
     </ul>
     <p class="lang-note">Timer, count, session and full-data resets clear undo history. Start/stop and theme changes keep it. A valid older single undo step can carry forward, but past operations cannot be reconstructed from totals.</p>
 
-    <h2>Privacy</h2>
+    <h2 id="privacy">Privacy</h2>
     <ul>
       <li>Works entirely offline with no account and no network communication.</li>
       <li>Timer state, counts, undo history, statistics and settings are kept locally on your device.</li>
