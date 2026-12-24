@@ -40,9 +40,9 @@
     "sha256": "44d69d488e6fb85a1ead2783491e90bc8dc786e599bf725c4d97976b7a39f8b5"
   },
   "ja/transcript-sidecar/index.html": {
-    "lastmod": "2026-12-11",
-    "reason": "Feature Nagamaru Capture and Transcript Sidecar and add localized capture, search and export examples.",
-    "sha256": "fc83424915db8af7e31e4a1d7e6bd6f1f3ada039597df23bc1238f098ec8cadd"
+    "lastmod": "2026-12-24",
+    "reason": "Document Transcript Sidecar 0.7.0 single and bulk exports with Japanese and English panel examples.",
+    "sha256": "bafc40442d8e46ac3b7923de3f0407a10d481add4f1cf9ae084b6891dfb5e905"
   },
   "ja/vscode-themes/index.html": {
     "lastmod": "2026-12-18",
@@ -80,9 +80,9 @@
     "sha256": "5270dc4824fd9c57d206c39ccc106a0765e6f16c22fca49739ed6dae221b10fe"
   },
   "transcript-sidecar/index.html": {
-    "lastmod": "2026-12-11",
-    "reason": "Feature Nagamaru Capture and Transcript Sidecar and add localized capture, search and export examples.",
-    "sha256": "108d0014539ffa962a0261f92dc53208b5b8f30439add3b81b9b309ae8fff47d"
+    "lastmod": "2026-12-24",
+    "reason": "Document Transcript Sidecar 0.7.0 single and bulk exports with Japanese and English panel examples.",
+    "sha256": "a6b48b9d47baee9aa72d3b2e103076b2068b44f73d21bc2eb2a4cb7ebbc1527a"
   },
   "vscode-themes/index.html": {
     "lastmod": "2026-12-18",
