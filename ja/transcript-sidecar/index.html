@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Transcript Sidecar｜YouTube字幕をコピー・保存するChrome拡張機能</title>
-<meta name="description" content="YouTubeの字幕（文字起こし）を検索し、タイムスタンプから聞き直す方法を紹介。Transcript Sidecarの画面例と、全文を動画タイトル・URL付きのMarkdownで保存した出力例を確認できます。">
+<meta name="description" content="Transcript SidecarはYouTubeの字幕（文字起こし）を検索・コピーできるChrome拡張機能です。動画1本ならWordやSRTなど9形式で保存。公開チャンネルや再生リストから選んだ動画の字幕は、PDFを除く8形式から1つ選んでZIPで一括出力できます。">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/ja/transcript-sidecar/">
@@ -14,8 +14,8 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
-<meta property="og:title" content="Transcript Sidecar｜YouTube字幕をコピー・保存">
-<meta property="og:description" content="YouTubeの字幕（文字起こし）を検索し、タイムスタンプから聞き直す方法を紹介。Transcript Sidecarの画面例と、全文を動画タイトル・URL付きのMarkdownで保存した出力例を確認できます。">
+<meta property="og:title" content="Transcript Sidecar｜YouTube字幕を9形式で保存・ZIPで一括出力">
+<meta property="og:description" content="Transcript SidecarはYouTubeの字幕（文字起こし）を検索・コピーできるChrome拡張機能です。動画1本ならWordやSRTなど9形式で保存。公開チャンネルや再生リストから選んだ動画の字幕は、PDFを除く8形式から1つ選んでZIPで一括出力できます。">
 <meta property="og:url" content="https://tokumaru-labs.github.io/ja/transcript-sidecar/">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/transcript-sidecar/og-1200x630.png">
@@ -32,7 +32,7 @@
   "name": "Transcript Sidecar",
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "Chrome",
-  "softwareVersion": "0.6.3",
+  "softwareVersion": "0.7.0",
   "publisher": { "@type": "Organization", "name": "Tokumaru Labs" },
   "url": "https://tokumaru-labs.github.io/ja/transcript-sidecar/"
 }
@@ -62,10 +62,10 @@
     <header class="site-head">
       <p class="brand">Transcript Sidecar</p>
       <h1 class="guide-title">YouTubeの字幕を、<br>コピー・保存。</h1>
-      <p class="tagline">Chrome拡張機能 · バージョン0.6.3 · Tokumaru Labs</p>
+      <p class="tagline">Chrome拡張機能 · バージョン0.7.0 · Tokumaru Labs</p>
     </header>
-    <p class="lead">動画の横で字幕を読み、必要な内容をノートに残す。Transcript Sidecarは、YouTubeで利用できる字幕（文字起こし）を、Chromeのサイドパネルや、動画ページ上で動かせるフローティングパネルに表示する拡張機能です。</p>
-    <p>全文をコピーしたり、読みやすい段落に整えてTXT・Markdownで保存したりできます。アカウント登録・広告・トラッキングはありません。</p>
+    <p class="lead">YouTubeの字幕（文字起こし）を検索し、時刻を押して聞き直せます。1本なら<a href="#formats">9形式から選んで保存</a>。公開チャンネルや再生リストでは、必要な動画を選んで字幕を<a href="#bulk-export">ZIPで一括出力</a>できます。</p>
+    <p>字幕はChromeのサイドパネルか、動画の上で動かせるフローティングパネルに表示します。アカウント登録・広告・トラッキングはありません。</p>
     <div class="page-actions">
       <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/transcript-sidecar/flkfcafidkoihgaikkihnaggophndgng">Chromeウェブストアで見る</a>
       <a class="btn" href="#how-to">3ステップの使い方</a>
@@ -82,6 +82,8 @@
     <nav class="page-links" aria-label="このページの目次">
       <a href="#features">できること</a>
       <a href="#how-to">使い方</a>
+      <a href="#formats">9つの保存形式</a>
+      <a href="#bulk-export">ZIPで一括出力</a>
       <a href="#study-note">検索・保存の実例</a>
       <a href="#faq">よくある質問</a>
       <a href="#privacy">データの扱い</a>
@@ -93,7 +95,7 @@
       <li><strong>読みやすく整形：</strong>字幕の言葉を要約・翻訳せず、段落を付けて読みやすくします。</li>
       <li><strong>字幕内検索：</strong>複数の字幕行にまたがる語句も検索でき、該当箇所の前後を読めます。時刻を押すとその場面に移動します。検索中もコピー・保存の対象は全文です。</li>
       <li><strong>タイムスタンプ付きコピー：</strong>時間を残したまま字幕をコピーできます。パネル上の時間を押すと、動画のその位置へ移動します。</li>
-      <li><strong>TXT・Markdown保存：</strong>字幕をファイルに保存。Markdownには動画タイトル・元のURL・字幕言語の情報も含まれます。</li>
+      <li><strong>出典を残す</strong>　「Markdownコピー」や「MD保存」を使うと、動画タイトル・元のURL・字幕言語を本文と一緒に残せます。</li>
       <li><strong>日本語・英語UI：</strong>操作画面の言語をJP / ENで切り替えられます。字幕は、その動画で利用可能なトラックから選びます。</li>
     </ul>
 
@@ -101,8 +103,44 @@
     <ol class="guide-steps">
       <li><strong>拡張機能を追加し、動画を開く</strong><a href="https://chromewebstore.google.com/detail/transcript-sidecar/flkfcafidkoihgaikkihnaggophndgng">Chromeウェブストアの掲載ページ</a>から追加します。パソコン版Chromeで、字幕のあるYouTube動画を開いてください。</li>
       <li><strong>Transcript Sidecarを開く</strong>拡張機能のアイコンを押すとサイドパネルが開きます。動画ページ上の好きな位置で読みたいときは、フローティング表示に切り替えます。YouTubeで再生中の字幕を特定できれば、その字幕を読み込みます。「字幕を選択」と表示されたら、使いたい字幕を選んでください。同じ動画で「読み込み直す」を押すと、選んだ字幕が引き続き利用できる場合はその選択を保持します。</li>
-      <li><strong>コピー形式・保存形式を選ぶ</strong>全文・読みやすい段落・タイムスタンプ付きなど、目的に合う形式でコピーします。動画の出典も残したいときはMarkdown、文章をファイルで残したいときはTXTまたはMarkdownの保存を使います。</li>
+      <li><strong>コピー形式・保存形式を選ぶ</strong>全文・読みやすい段落・タイムスタンプ付きなど、目的に合う形式でコピーします。すぐに保存するなら「TXT保存」か「MD保存」を押します。「全形式」を開くと、WordやPDFなども選べます。</li>
     </ol>
+
+    <h2 id="formats">動画1本の字幕を保存する（9形式）</h2>
+    <div class="capture-comparison">
+      <div>
+        <p>「全形式」を開くと、スライダーで字幕と時刻を確認できます。どの位置を表示していても、選んだ字幕トラックの全文を保存します。</p>
+        <ul class="feature-list">
+          <li>文章を読むなら<strong>テキスト（TXT）</strong>、編集するなら<strong>Word（.docx）</strong>。<strong>PDF</strong>は印刷画面で「PDF に保存」を選びます。</li>
+          <li><strong>Markdown</strong>には時刻が付きます。<strong>Obsidian</strong>用のノートでは、時刻のリンクから動画の該当箇所に戻れます。</li>
+          <li>動画編集には<strong>SRT</strong>、ウェブで字幕を表示するには<strong>WebVTT（.vtt）</strong>を使えます。</li>
+          <li><strong>CSV</strong>では表計算ソフトで字幕を1行ずつ確認できます。<strong>JSON</strong>には時刻と本文が入ります。</li>
+        </ul>
+        <p class="lang-note">SRTとWebVTTで字幕の終了時刻が不明なときは、次の字幕の開始時刻を使います。最後の字幕なら開始から3秒後とします。</p>
+      </div>
+      <figure>
+        <a href="/assets/products/transcript-sidecar/formats-ja.png"><img class="shot" src="/assets/products/transcript-sidecar/formats-ja.png" width="716" height="1018" loading="lazy" decoding="async" alt="「全形式」の画面を拡大。00:24の字幕の下に、文書・ノート・字幕・データの9形式が並ぶ。"></a>
+        <figcaption>サンプル字幕のプレビュー（Editorial）</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="bulk-export">チャンネルや再生リストの字幕をZIPで一括出力</h2>
+    <p>再生リストの動画を見ているときは、パネルの「再生リストをまとめて保存」からも選択画面を開けます。元の画面へは「動画の字幕に戻る」を押します。</p>
+    <div class="capture-comparison">
+      <div>
+        <ol class="guide-steps">
+          <li><strong>動画を選ぶ</strong>公開チャンネルの「動画」タブか公開再生リストで、拡張機能を開きます。必要なら「もっと読み込む」を押します。最初は全選択なので、数本だけ選ぶときは「すべて解除」が便利です。</li>
+          <li><strong>選択本数を確認する</strong>タイトルを検索しても、表示から外れた動画の選択は残ります。例では「ノート」を検索し、「一致分だけ選択」を押して4本のうち2本を選びます。</li>
+          <li><strong>形式を決めてZIPで保存する</strong>PDFを除く8形式から1つ選びます。例ではMarkdownを選んで「2本をZIPで保存」を押します。処理中はYouTubeのタブとパネルを開いたままにしてください。</li>
+        </ol>
+      </div>
+      <figure>
+        <a href="/assets/products/transcript-sidecar/bulk-ja.png"><img class="shot" src="/assets/products/transcript-sidecar/bulk-ja.png" width="696" height="970" loading="lazy" decoding="async" alt="一括出力の画面を拡大。「ノート」に一致した2本を選択し、MarkdownでZIP保存する直前の状態。"></a>
+        <figcaption>再生リストの選択例（Dark）</figcaption>
+      </figure>
+    </div>
+    <p>一括出力では、ログイン情報を使わずに公開動画の標準字幕を1本ずつ取得します。字幕のない動画やログインが必要な動画はスキップします。</p>
+    <p>ZIPには動画ごとの字幕ファイルと、選んだ動画の一覧（<code>_videos.csv</code>）、処理結果（<code>_export_report.txt</code>）が入ります。途中で中止しても取得済みの分を保存できます。「未取得分を選択」を押すと、残りの動画だけを選んで再試行できます。</p>
 
     <h2 id="study-note">YouTube字幕を検索して、Markdownの学習ノートに残す</h2>
     <p>たとえば「見出し」で字幕を検索すると、一致した行とその前後が表示されます。中央の「00:12」を押すと、動画のその場面から聞き直せます。</p>
@@ -130,19 +168,19 @@ Captions: 日本語 (ja)
     <h3>JP / ENを切り替えると字幕も翻訳されますか？</h3>
     <p>切り替わるのは拡張機能のボタンやメッセージです。字幕の言語は、YouTubeがその動画に提供している字幕トラックによって決まります。</p>
     <h3>動画のタイトルやURLも保存できますか？</h3>
-    <p>Markdown形式でコピー・保存すると、動画タイトル、元のURL、字幕言語の情報と、段落を整えた字幕を一緒に残せます。</p>
+    <p>「Markdownコピー」と「MD保存」では動画タイトル・元のURL・字幕言語と、段落を整えた本文を残せます。「全形式」のMarkdownでは、字幕ごとに時刻が付きます。</p>
     <h3>字幕が読み込まれないときは？</h3>
     <p>動画に字幕があるかを確かめ、動画ページを再読み込みしてから拡張機能を開き直してください。通常の読み込みに失敗する場合は、自動復旧を有効にすると、プレイヤーの字幕（CC）を一時的にオンにして選んだ字幕を再取得できます。SidecarがCCをオンにした場合だけ、試行後にオフへ戻す設定もあります。解決しない場合は<a href="https://github.com/tokumaru-labs/transcript-sidecar/issues">不具合報告ページ</a>をご利用ください。</p>
     <h3>メンバー限定動画でも使えますか？</h3>
-    <p>その動画を視聴できるYouTubeアカウントでログインしてください。Sidecar用のアカウントは不要です。YouTubeで使いたい言語の字幕（CC）をオンにして動画を再生します。必要に応じてサイドパネルでも同じ字幕を選び、「読み込み直す」を押してください。</p>
+    <p>一括出力の対象は公開動画のみです。メンバー限定動画は1本ずつ開き、その動画を視聴できるYouTubeアカウントでログインしてください。Sidecar用のアカウントは不要です。YouTubeで使いたい言語の字幕（CC）をオンにして動画を再生します。必要に応じてサイドパネルでも同じ字幕を選び、「読み込み直す」を押してください。</p>
     <p>通常の方法で読み込めないときは、プレイヤーが最近使った同じ字幕のリクエストがブラウザに残っていれば、再取得を試みます。Sidecarには、メンバー資格を付与する機能や、音声を文字起こしする機能はありません。</p>
 
     <h2 id="privacy">データの扱い</h2>
     <ul>
-      <li>字幕の取得にはYouTubeへの通信を使います。コピー・段落の整形・ファイルへの書き出しはローカルで処理します。</li>
+      <li>動画の一覧や字幕はYouTubeから取得します。検索、段落の整形、コピー、ZIPの作成を含むファイルの書き出しは端末内で行います。</li>
       <li>字幕本文をTokumaru Labsや開発者が運営する字幕サーバーへ送信しません。</li>
       <li>アカウント登録、広告、アクセス解析、トラッキングはありません。</li>
-      <li>表示言語、フローティングパネルの位置、字幕の自動復旧設定は端末内に保存します。字幕本文と検索語の履歴は保存しません。ウェブサイトへのアクセス権限はYouTubeに限定しています。</li>
+      <li>表示言語、配色、フローティングパネルの位置、字幕の自動復旧設定は端末内に保存します。字幕本文と検索語の履歴は保存しません。ウェブサイトへのアクセス権限はYouTubeに限定しています。</li>
     </ul>
     <p><a href="https://github.com/tokumaru-labs/transcript-sidecar/blob/main/PRIVACY.md">プライバシーポリシー</a>と<a href="https://github.com/tokumaru-labs/transcript-sidecar">公開ソースコード</a>で詳細を確認できます。</p>
 

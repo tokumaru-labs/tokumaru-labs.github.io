@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>YouTube Transcript Chrome Extension — Copy & Save | Transcript Sidecar</title>
-<meta name="description" content="Find a phrase in YouTube captions, jump to its timestamp, and save the full transcript as Markdown. See the Transcript Sidecar search panel and a sample export with the video title and URL.">
+<meta name="description" content="Search and copy YouTube captions in Chrome. Save a transcript in 9 formats, or export selected videos’ captions from a public channel or playlist in one ZIP.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/transcript-sidecar/">
@@ -14,8 +14,8 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
-<meta property="og:title" content="Transcript Sidecar — Copy and save YouTube transcripts">
-<meta property="og:description" content="Find a phrase in YouTube captions, jump to its timestamp, and save the full transcript as Markdown. See the Transcript Sidecar search panel and a sample export with the video title and URL.">
+<meta property="og:title" content="Transcript Sidecar — Save YouTube transcripts in 9 formats or as a ZIP">
+<meta property="og:description" content="Search and copy YouTube captions in Chrome. Save a transcript in 9 formats, or export selected videos’ captions from a public channel or playlist in one ZIP.">
 <meta property="og:url" content="https://tokumaru-labs.github.io/transcript-sidecar/">
 <meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/transcript-sidecar/og-1200x630.png">
 <meta property="og:image:width" content="1200">
@@ -31,7 +31,7 @@
   "name": "Transcript Sidecar",
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "Chrome",
-  "softwareVersion": "0.6.3",
+  "softwareVersion": "0.7.0",
   "publisher": { "@type": "Organization", "name": "Tokumaru Labs" },
   "url": "https://tokumaru-labs.github.io/transcript-sidecar/"
 }
@@ -63,10 +63,10 @@
 
     <header class="site-head">
       <h1 class="brand">Transcript Sidecar</h1>
-      <p class="tagline">Chrome Extension · version 0.6.3 · Tokumaru Labs</p>
+      <p class="tagline">Chrome Extension · version 0.7.0 · Tokumaru Labs</p>
     </header>
 
-    <p class="lead">Read available YouTube captions in Chrome’s side panel or in a movable panel on the video page. Copy the transcript with timestamps or save the full transcript as TXT or Markdown.</p>
+    <p class="lead">Search YouTube captions beside the video and click a timestamp to replay a passage. Save one transcript in any of <a href="#formats">9 formats</a>. For a public channel or playlist, choose the videos you want and <a href="#bulk-export">save their captions in one ZIP</a>.</p>
     <p class="lead-ja" lang="ja"><a href="/ja/transcript-sidecar/" hreflang="ja">YouTube字幕のコピー・保存方法を日本語で読む</a></p>
 
     <div class="page-actions">
@@ -87,18 +87,54 @@
       <li>Read captions beside the video in Chrome’s side panel, or switch to the floating panel and drag it to a convenient spot.</li>
       <li>Reads the available caption tracks from the current YouTube video.</li>
       <li>One-click <strong>Copy full transcript</strong>, with artificial caption line breaks removed.</li>
-      <li><strong>Readable copy</strong> that keeps the wording but adds paragraph breaks; export as <code>.txt</code> or <code>.md</code>.</li>
+      <li>Use <strong>Readable copy</strong> to add paragraph breaks while keeping the original wording.</li>
       <li>Copy with timestamps, or as Markdown with the video title, URL, and caption language.</li>
       <li>Search for a phrase even when YouTube splits it across caption lines. Results show the surrounding lines, and copying or exporting still includes the whole transcript.</li>
       <li>Click a transcript timestamp to seek the video. Switch the interface between <strong>Japanese and English</strong> at any time.</li>
     </ul>
 
-    <h2 id="how-to">How to copy a YouTube transcript</h2>
+    <h2 id="how-to">How to copy or save a YouTube transcript</h2>
     <ol class="guide-steps">
       <li><strong>Install and open a video.</strong> Add Transcript Sidecar from the Chrome Web Store, then open a YouTube video with available captions in desktop Chrome.</li>
       <li><strong>Open the side panel.</strong> Click the Transcript Sidecar icon. Sidecar uses the captions playing on YouTube when it can identify them. If prompted, choose a caption track. Pressing Reload keeps your choice for the same video if the track is still available.</li>
-      <li><strong>Copy or save.</strong> Copy the full transcript, readable paragraphs, or timestamped text. Use Markdown to keep the video title and source URL, or save a TXT or Markdown file.</li>
+      <li><strong>Copy or save.</strong> Copy the full transcript, readable paragraphs, or timestamped text. For a quick download, click <b>Save TXT</b> or <b>Save MD</b>. Open <b>All formats</b> for more options, including Word and PDF.</li>
     </ol>
+
+    <h2 id="formats">Save one transcript in any of 9 formats</h2>
+    <div class="capture-comparison">
+      <div>
+        <p>Open <strong>All formats</strong> and drag the slider to preview a caption and its timestamp. The file includes the entire caption track you selected.</p>
+        <ul class="feature-list">
+          <li>Choose <strong>Text (TXT)</strong> for reading or <strong>Word (.docx)</strong> for editing. For a <strong>PDF</strong>, select <strong>Save as PDF</strong> in the print dialog.</li>
+          <li><strong>Markdown</strong> includes timestamps. In an <strong>Obsidian</strong> note, each timestamp links back to that moment in the video.</li>
+          <li>Use <strong>SRT</strong> for video editing or <strong>WebVTT (.vtt)</strong> for captions on the web.</li>
+          <li>Open a <strong>CSV</strong> in a spreadsheet to see one caption per row. Use <strong>JSON</strong> to work with the text and timing in code.</li>
+        </ul>
+        <p class="lang-note">If an end time is missing in SRT or WebVTT, Sidecar uses the next caption’s start time. For the final caption, it uses a duration of three seconds.</p>
+      </div>
+      <figure>
+        <a href="/assets/products/transcript-sidecar/formats-en.png"><img class="shot" src="/assets/products/transcript-sidecar/formats-en.png" width="716" height="1014" loading="lazy" decoding="async" alt="Enlarge the All formats dialog showing a caption at 00:24 and nine options for documents, notes, subtitles and data."></a>
+        <figcaption>Sample captions in the Editorial theme</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="bulk-export">Export transcripts from a channel or playlist as a ZIP</h2>
+    <p>Already watching a video in a playlist? Click <strong>Export this playlist</strong> to choose videos, then <strong>Back to this video</strong> when you want to return to the current transcript.</p>
+    <div class="capture-comparison">
+      <div>
+        <ol class="guide-steps">
+          <li><strong>Choose videos.</strong>Open the extension on a public channel’s Videos tab or a public playlist. Use <b>Load more</b> as needed. All videos start selected. Click <b>Clear</b> to pick just a few.</li>
+          <li><strong>Check the selected count.</strong>Searching titles keeps your selection, even for videos hidden by the filter. In this example, search for “notes” and click <b>Select matches only</b> to select two of the four videos.</li>
+          <li><strong>Save the ZIP.</strong>Pick one of 8 formats. PDF is available only for individual videos. Here, choose Markdown and click <b>Export 2 to ZIP</b>. Keep the YouTube tab and panel open while the export runs.</li>
+        </ol>
+      </div>
+      <figure>
+        <a href="/assets/products/transcript-sidecar/bulk-en.png"><img class="shot" src="/assets/products/transcript-sidecar/bulk-en.png" width="696" height="970" loading="lazy" decoding="async" alt="Enlarge the ZIP export panel with the two videos matching “notes” selected and Markdown as the transcript format."></a>
+        <figcaption>Sample playlist in the Dark theme</figcaption>
+      </figure>
+    </div>
+    <p>Bulk export retrieves the default captions for each public video, one at a time, without using your sign-in credentials. It skips videos that require sign-in or have no captions.</p>
+    <p>The ZIP includes a file for each transcript, a list of selected videos (<code>_videos.csv</code>) and a results report (<code>_export_report.txt</code>). You can stop and save a partial ZIP. Click <strong>Select missing</strong> to retry just the videos you still need.</p>
 
     <h2 id="study-note">Find a passage in YouTube captions and save it as a Markdown note</h2>
     <p>Search for “heading” to see the matching caption with the lines around it. Select 00:12 to play that passage again.</p>
@@ -108,7 +144,7 @@
     </figure>
 
     <h3>Example Markdown export</h3>
-    <p>Copy as Markdown or save an .md file to keep the full transcript, even while a search is active. The export includes the video title, source URL and caption language. VIDEO_ID is a placeholder in this example.</p>
+    <p>Choose <strong>Copy as Markdown</strong> or <strong>Save MD</strong> to keep the full transcript in paragraphs, even while a search is active. The export includes the video title, source URL and caption language. VIDEO_ID is a placeholder in this example.</p>
     <pre class="transcript-example"><code># Reviewing with captions
 
 Source: https://www.youtube.com/watch?v=VIDEO_ID
@@ -124,19 +160,19 @@ Let’s make a short study note. Use a heading you can search for later. Finish 
     <h3>Does switching JP / EN translate the captions?</h3>
     <p>No. It changes the extension's buttons and messages. Caption languages depend on the tracks YouTube makes available for that video.</p>
     <h3>Can I keep the video title and link?</h3>
-    <p>Yes. Markdown export includes the title, source URL, caption language information, and paragraph-formatted transcript.</p>
+    <p>Yes. <strong>Copy as Markdown</strong> and <strong>Save MD</strong> include the title, source URL, caption language and text in paragraphs. Choose Markdown under <strong>All formats</strong> for a timestamp on each caption.</p>
     <h3>What if the transcript does not load?</h3>
     <p>Check that the video has captions, reload the video page, and reopen the extension. If the usual lookup fails, optional automatic CC recovery can briefly turn on the player’s captions to retry the selected track. You can set Sidecar to turn CC off again if it switched CC on. Some videos and live streams do not expose usable captions. If the problem continues, use the <a href="https://github.com/tokumaru-labs/transcript-sidecar/issues">support page</a>.</p>
     <h3>Can I use it with members-only videos?</h3>
-    <p>Sign in to a YouTube account that can already play the video. You do not need a separate Sidecar account. Turn on CC in your chosen language and play the video. In the side panel, select the same caption track if needed, then press Reload.</p>
+    <p>Bulk export is limited to public videos. For a members-only video, open it individually and sign in to a YouTube account that can already play it. You do not need a separate Sidecar account. Turn on CC in your chosen language and play the video. In the side panel, select the same caption track if needed, then press Reload.</p>
     <p>If captions still do not load, Sidecar can retry a recent request the player made for that track. Recovery depends on the browser still having that request. Sidecar does not grant membership access or transcribe audio.</p>
 
     <h2>Privacy</h2>
     <ul>
       <li>No account, no analytics, no ads, and no developer-operated transcript server.</li>
-      <li>Captions are retrieved from YouTube. Copying, formatting, and file export are performed locally.</li>
+      <li>Sidecar retrieves video lists and captions from YouTube. It searches, copies, formats and exports captions on your device, including when it creates a ZIP.</li>
       <li>Transcript text is not sent to Tokumaru Labs or a developer-operated transcript server.</li>
-      <li>The interface language, floating-panel position, and CC recovery settings stay on your device. Sidecar keeps no history of caption text or searches. Website access is limited to YouTube.</li>
+      <li>The interface language, theme, floating-panel position, and CC recovery settings stay on your device. Sidecar keeps no history of caption text or searches. Website access is limited to YouTube.</li>
       <li>Read the <a href="https://github.com/tokumaru-labs/transcript-sidecar/blob/main/PRIVACY.md">privacy policy</a> for details.</li>
     </ul>
 
