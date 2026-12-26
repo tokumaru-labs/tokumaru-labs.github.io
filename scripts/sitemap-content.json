@@ -5,9 +5,9 @@
     "sha256": "3207fd100a437d19dc6d29154c951cddbd13b03f3947916b0b45f10ac53e8a5b"
   },
   "index.html": {
-    "lastmod": "2026-12-23",
-    "reason": "Show Progress Sidecar 0.4.0 task lists, seven-day charts and optional achievements across both themes in English and Japanese.",
-    "sha256": "3dee6e34d57068edfdce1b0bbfba15e725357516d81c40d795d14589d1874458"
+    "lastmod": "2026-12-26",
+    "reason": "Added Thunderbird theme previews, XPI downloads, installation steps and home page links in Japanese and English.",
+    "sha256": "a3cece9e186d09eadf89254f9a02c2f56a86de7ad59986e1d37ec7aaa0d974ad"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-23",
@@ -15,9 +15,9 @@
     "sha256": "7bf378b7b4d38e3091c8b264645717b49c42b5f481b5f91775420dc911fa9308"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-23",
-    "reason": "Show Progress Sidecar 0.4.0 task lists, seven-day charts and optional achievements across both themes in English and Japanese.",
-    "sha256": "d050b4e4753a9fea259c452d585e7a66486db505feface9a2184cb0ce8a7d277"
+    "lastmod": "2026-12-26",
+    "reason": "Added Thunderbird theme previews, XPI downloads, installation steps and home page links in Japanese and English.",
+    "sha256": "14ee317e2f7af35e4aace472c439f3716e39d50cf2315156a279b847d042a80c"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -33,6 +33,11 @@
     "lastmod": "2026-12-23",
     "reason": "Show Progress Sidecar 0.4.0 task lists, seven-day charts and optional achievements across both themes in English and Japanese.",
     "sha256": "8e0b66b8f312f8a49ff2e165fa583c1049aeabfcbcbee7bdf485b41364f92b67"
+  },
+  "ja/thunderbird-themes/index.html": {
+    "lastmod": "2026-12-26",
+    "reason": "Added Thunderbird theme previews, XPI downloads, installation steps and home page links in Japanese and English.",
+    "sha256": "1a7f73d56b24b4a7e41427b53fe94724cd12348897067fdf63502b4ffb114005"
   },
   "ja/toku-control/index.html": {
     "lastmod": "2026-12-17",
@@ -73,6 +78,11 @@
     "lastmod": "2026-07-23",
     "reason": "Initial audit: latest page content update in 9887568b9d31d78585433083b2f31a4eca8697d2",
     "sha256": "d7101482542d51453bd22d3e826090d7fd201befd88ae4f1a417d91198406925"
+  },
+  "thunderbird-themes/index.html": {
+    "lastmod": "2026-12-26",
+    "reason": "Added Thunderbird theme previews, XPI downloads, installation steps and home page links in Japanese and English.",
+    "sha256": "f5c6f05141e5c8880b42801adca03b305b3ecae76616395d32b05cedbf54d95a"
   },
   "toku-control/index.html": {
     "lastmod": "2026-12-17",

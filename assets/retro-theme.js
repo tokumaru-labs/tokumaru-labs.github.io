@@ -199,7 +199,7 @@
       });
     } else if (spec.type === 'toggle') {
       item.addEventListener('click', () => {
-        applyCrt(!body.classList.contains('retro-crt-off'), true);
+        applyCrt(body.classList.contains('retro-crt-off'), true);
         closeMenu(true);
       });
     }

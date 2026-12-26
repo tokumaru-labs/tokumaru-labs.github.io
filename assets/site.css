@@ -305,6 +305,15 @@ img { max-width: 100%; height: auto; }
 .pcard__desc-ja { margin: 0; color: var(--ink-faint); font-size: 0.9rem; }
 .pcard__actions { margin-top: auto; padding-top: 6px; display: flex; gap: 8px; flex-wrap: wrap; }
 
+.product-group--themes .pcard--mail { grid-column: 1 / -1; }
+.product-group--themes .pcard--mail .pcard__media { display: block; aspect-ratio: 2.5 / 1; }
+.product-group--themes .pcard--mail .pcard__media img { object-position: 75% center; }
+@media (min-width: 721px) {
+  body .product-group--themes .pcard.pcard--mail { flex-direction: row; }
+  .product-group--themes .pcard--mail .pcard__media { width: 49%; aspect-ratio: auto; border-bottom: 0; }
+  .product-group--themes .pcard--mail .pcard__media img { position: absolute; inset: 0; }
+}
+
 /* ---------- abstract product visuals (no screenshot) ---------- */
 .visual {
   width: 100%;
