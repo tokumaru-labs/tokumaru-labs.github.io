@@ -43,6 +43,11 @@ const server=http.createServer((req,res)=>{
    await page.locator('[data-retro-menu="view"] [data-retro-crt-toggle]').click();
    ok(await page.locator('body').evaluate(el=>el.classList.contains('retro-crt-off')),route+' View menu toggles CRT scanlines');
    ok(await page.locator('.retro-crt-toggle').getAttribute('aria-pressed')==='false',route+' CRT header control stays synchronized');
+   await page.locator('[data-retro-menu-trigger="view"]').click();
+   await page.locator('[data-retro-menu="view"] [data-retro-crt-toggle]').click();
+   ok(await page.locator('.retro-crt-toggle').getAttribute('aria-pressed')==='true',route+' View menu restores CRT scanlines');
+   await page.locator('.retro-crt-toggle').click();
+   ok(await page.locator('body').evaluate(el=>el.classList.contains('retro-crt-off')),route+' CRT header toggle still works');
    await page.locator('.retro-crt-toggle').click();
 
    const fileTrigger=page.locator('[data-retro-menu-trigger="file"]');
@@ -77,8 +82,8 @@ const server=http.createServer((req,res)=>{
    await page.keyboard.press('Escape');
 
    await page.locator('[data-retro-menu-trigger="products"]').click();
-   ok(await page.locator('[data-retro-menu="products"] a[role="menuitem"]').count()===10,route+' Products menu contains three categories and seven product links');
-   for(const href of ['#windows-apps','#chrome-extensions','#themes']) ok(await page.locator('[data-retro-menu="products"] a[href="'+href+'"]').count()===1,route+' Products menu includes '+href);
+   ok(await page.locator('[data-retro-menu="products"] a[role="menuitem"]').count()===11,route+' Products menu contains three categories and eight product links');
+   for(const href of ['#windows-apps','#chrome-extensions','#themes',route+'thunderbird-themes/']) ok(await page.locator('[data-retro-menu="products"] a[href="'+href+'"]').count()===1,route+' Products menu includes '+href);
    await page.locator('[data-retro-menu-trigger="help"]').click();
    ok(await page.locator('[data-retro-menu="help"] a[role="menuitem"]').count()===3,route+' Help menu links About, GitHub and Support');
 
@@ -95,7 +100,7 @@ const server=http.createServer((req,res)=>{
 
    const trigger=page.locator('[data-after-hours-trigger]'),door=page.locator('#after-hours-door');
    ok(await door.isHidden(),route+' entry starts hidden');
-   ok(await page.locator('.pcard').count()===7,route+' seven public product cards retained');
+   ok(await page.locator('.pcard').count()===8,route+' eight public product cards');
    ok(await page.locator('#products a[href="/toku-chime/"]').count()===0,route+' Chime is absent from public products');
    for(let i=0;i<4;i++)await trigger.click();
    ok(await door.isHidden(),route+' four taps cannot open room');

@@ -1,0 +1,61 @@
+{
+  "manifest_version": 2,
+  "name": "Tokumaru Radar Green",
+  "version": "1.0.0",
+  "author": "Tokumaru Labs",
+  "description": "__MSG_description__",
+  "default_locale": "en",
+  "homepage_url": "https://tokumaru-labs.github.io/thunderbird-themes/#radar-green",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "radar-green@tokumaru-labs.github.io",
+      "strict_min_version": "140.0"
+    }
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": "#050D0A",
+      "frame_inactive": "#06100C",
+      "tab_background_text": "#CBE7D0",
+      "tab_background_separator": "#274631",
+      "tab_selected": "#08120E",
+      "tab_text": "#CBE7D0",
+      "tab_line": "#A6D992",
+      "tab_loading": "#8CCF9C",
+      "toolbar": "#102019",
+      "toolbar_text": "#CBE7D0",
+      "toolbar_top_separator": "#274631",
+      "toolbar_bottom_separator": "#274631",
+      "toolbar_vertical_separator": "#274631",
+      "toolbar_field": "#08120E",
+      "toolbar_field_text": "#CBE7D0",
+      "toolbar_field_border": "#85A78A",
+      "toolbar_field_focus": "#08120E",
+      "toolbar_field_text_focus": "#CBE7D0",
+      "toolbar_field_border_focus": "#8CCF9C",
+      "toolbar_field_highlight": "#8CCF9C",
+      "toolbar_field_highlight_text": "#050D0A",
+      "icons": "#8CCF9C",
+      "icons_attention": "#DAD887",
+      "button_background_hover": "#17351F",
+      "button_background_active": "#1B5132",
+      "popup": "#08120E",
+      "popup_text": "#CBE7D0",
+      "popup_border": "#274631",
+      "popup_highlight": "#1B5132",
+      "popup_highlight_text": "#CBE7D0",
+      "sidebar": "#102019",
+      "sidebar_border": "#274631",
+      "sidebar_text": "#CBE7D0",
+      "sidebar_highlight": "#1B5132",
+      "sidebar_highlight_text": "#CBE7D0",
+      "sidebar_highlight_border": "#8CCF9C"
+    },
+    "properties": {
+      "color_scheme": "dark"
+    }
+  }
+}
