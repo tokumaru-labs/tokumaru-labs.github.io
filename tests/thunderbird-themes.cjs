@@ -26,7 +26,7 @@ for (const engine of [chromium,webkit,firefox]) {
     assert.deepEqual(status,[true,true,true],engine.name()+' '+lang+' layout at '+width+' '+status);
    }
    for (const [n,slug] of slugs.entries()){
-    const filename='tokumaru-'+slug+'-1.0.0.xpi';
+    const filename='tokumaru-'+slug+'-1.1.0.xpi';
     const card=page.locator('#'+slug);
     const chosen=card.locator(n===1?'.enlarge':'.preview');
     await chosen.click();

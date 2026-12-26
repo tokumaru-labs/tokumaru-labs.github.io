@@ -62,26 +62,26 @@ main.wrap { --gutter: clamp(16px, 4vw, 20px); padding: 0 var(--gutter) 40px; }
 }
 .theme:target { outline: 3px solid var(--accent); outline-offset: 3px; }
 .midnight-cockpit {
-  --frame: #0e1425;
-  --text: #dfe4f0;
-  --edge: #355880;
-  --action: #75cbd7;
+  --frame: #090f16;
+  --text: #d9e6ed;
+  --edge: #374f61;
+  --action: #c5e9ff;
   --scene: #001c33;
   --x: 575;
 }
 .radar-green {
-  --frame: #050d0a;
-  --text: #cbe7d0;
-  --edge: #3b7450;
-  --action: #a6d992;
+  --frame: #101b10;
+  --text: #d4ebc6;
+  --edge: #507345;
+  --action: #ffd08a;
   --scene: #032612;
   --x: 1128;
 }
 .daylight {
-  --frame: #e8edf5;
-  --text: #263f60;
-  --edge: #8abbdd;
-  --action: #225b8b;
+  --frame: #fcf8ee;
+  --text: #2d4963;
+  --edge: #83b3b4;
+  --action: #09696d;
   --scene: #bbe1ff;
   --x: 18;
 }

@@ -6,8 +6,8 @@
   },
   "index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Added Thunderbird theme previews, XPI downloads, installation steps and home page links in Japanese and English.",
-    "sha256": "a3cece9e186d09eadf89254f9a02c2f56a86de7ad59986e1d37ec7aaa0d974ad"
+    "reason": "Updated Thunderbird inbox colors, previews and download links to v1.1.0 in both languages.",
+    "sha256": "1ca97d361e3e3627d3d573988684574b52d0ee10697eec284da01ce8f17580dc"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-23",
@@ -16,8 +16,8 @@
   },
   "ja/index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Added Thunderbird theme previews, XPI downloads, installation steps and home page links in Japanese and English.",
-    "sha256": "14ee317e2f7af35e4aace472c439f3716e39d50cf2315156a279b847d042a80c"
+    "reason": "Updated Thunderbird inbox colors, previews and download links to v1.1.0 in both languages.",
+    "sha256": "93b63de71825ab9bf72195ae5c3293be3adc241588d0fedeeb47658378d549ae"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -36,8 +36,8 @@
   },
   "ja/thunderbird-themes/index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Added Thunderbird theme previews, XPI downloads, installation steps and home page links in Japanese and English.",
-    "sha256": "1a7f73d56b24b4a7e41427b53fe94724cd12348897067fdf63502b4ffb114005"
+    "reason": "Show Thunderbird 140–162 compatibility for the three v1.1.0 inbox themes.",
+    "sha256": "5ec89735b64bac4dd087aa0e22a06f9807d03dbb287c5e76cc7cc95e9de38d43"
   },
   "ja/toku-control/index.html": {
     "lastmod": "2026-12-17",
@@ -81,8 +81,8 @@
   },
   "thunderbird-themes/index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Added Thunderbird theme previews, XPI downloads, installation steps and home page links in Japanese and English.",
-    "sha256": "f5c6f05141e5c8880b42801adca03b305b3ecae76616395d32b05cedbf54d95a"
+    "reason": "Show Thunderbird 140–162 compatibility for the three v1.1.0 inbox themes.",
+    "sha256": "ecd4124f1c1450fede96729e20789f77c7e3aff1e6a3e4c2b77ee39a43c77d07"
   },
   "toku-control/index.html": {
     "lastmod": "2026-12-17",

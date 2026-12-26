@@ -8,7 +8,7 @@ import json
 
 ROOT = Path(__file__).resolve().parent
 THEMES = ("midnight-cockpit", "radar-green", "daylight")
-FILES = ("manifest.json", "icon.png", "_locales/en/messages.json", "_locales/ja/messages.json")
+FILES = ("manifest.json", "icon.png", "inbox.css", "_locales/en/messages.json", "_locales/ja/messages.json")
 
 
 def build(slug, output):
@@ -17,8 +17,8 @@ def build(slug, output):
     archive = output / f"tokumaru-{slug}-{manifest['version']}.xpi"
     with ZipFile(archive, "w", compression=ZIP_STORED) as xpi:
         for name in FILES:
-            path = folder / name
-            if name.endswith(".json"):
+            path = (ROOT if name == "inbox.css" else folder) / name
+            if name.endswith((".json", ".css")):
                 data = path.read_text(encoding="utf-8").encode("utf-8")
             else:
                 data = path.read_bytes()
