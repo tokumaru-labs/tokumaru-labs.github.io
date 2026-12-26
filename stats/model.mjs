@@ -73,3 +73,23 @@ export function csv(data,products) {
   for(const p of products) for(const r of series(data,p.id))rows.push([p.name,r.at,jst(r.at),r.total,r.delta,r.from,r.status,r.note,p.id,p.reference?'reference':'distribution',p.description||'公開配布ファイルの取得回数。利用者数・インストール数ではありません。']);
   return '\uFEFF'+rows.map(r=>r.map(cell).join(',')).join('\r\n')+'\r\n';
 }
+
+// Only use the ordinary ZIP series. Older observations did not track GCM-90,
+// so an absent prefix means "not observed", even if the old series has a count.
+export function windowsDownloads(sample) {
+  const product = sample.products['toku-control'];
+  if (product?.status !== 'ok') return null;
+  const releases = [];
+  let current = null, legacy = null;
+  for (const asset of product.assets) {
+    const match = /^(GCM-90|TOKU-CONTROL)-(v[0-9][0-9A-Za-z.+-]*)-win-x64\.zip$/.exec(asset.name);
+    if (!match) return null;
+    const [, name, version] = match;
+    if (name === 'GCM-90') current = (current ?? 0) + asset.count;
+    else legacy = (legacy ?? 0) + asset.count;
+    releases.push({name, version, count: asset.count});
+  }
+  // Asset ID / upload time can change when an older version is repackaged.
+  releases.sort((a,b) => b.version.localeCompare(a.version,'en',{numeric:true}));
+  return {total:product.total, current, legacy, releases};
+}

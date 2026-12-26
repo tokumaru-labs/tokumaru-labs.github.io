@@ -25,8 +25,28 @@
 <header class="stats-head"><div><p class="eyebrow">DOWNLOAD OBSERVATORY</p><h1>作品の届き方を、記録する。</h1><p class="intro">公開ファイルのダウンロード数と、その変化。毎日少しずつ、記録を育てます。</p></div><span class="update-badge">毎日 00:17 ごろ · 日本時間</span></header>
 <p id="load-status" role="status" aria-live="polite">記録を読み込んでいます…</p>
 <noscript><p class="notice">グラフにはJavaScriptが必要です。<a href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/blob/download-stats-data/downloads.json">集計データをGitHubで確認</a>できます。</p></noscript>
+<section class="panel downloads" id="gcm-90" aria-labelledby="gcm-title" hidden>
+  <div class="panel-heading">
+    <div><p class="eyebrow">WINDOWS x64 · ZIP</p><h2 id="gcm-title">GCM-90 のダウンロード</h2></div>
+    <a href="https://github.com/tokumaru-labs/toku-control/releases">GitHub の配布履歴</a>
+  </div>
+  <p id="gcm-status" class="chart-note"></p>
+  <dl class="download-counts" id="gcm-counts">
+    <div><dt>通常版 ZIP の累計</dt><dd id="gcm-total">—</dd></div>
+    <div><dt>うち GCM-90 名義</dt><dd id="gcm-current">—</dd></div>
+    <div><dt>うち旧 TOKU CONTROL 名義</dt><dd id="gcm-legacy">—</dd></div>
+  </dl>
+  <details id="gcm-versions">
+    <summary>バージョン別の内訳</summary>
+    <div class="table-scroll"><table>
+      <thead><tr><th scope="col">バージョン</th><th scope="col">配布名</th><th scope="col">取得回数</th></tr></thead>
+      <tbody id="gcm-rows"></tbody>
+    </table></div>
+  </details>
+  <p class="chart-note">同じ人の再ダウンロードや動作確認も含むため、実際の利用人数は分かりません。Portable ZIP と更新用パッケージは下の参考指標で別々に集計しています。</p>
+</section>
 <section id="overview" class="metric-grid" aria-label="現在の記録" hidden>
-<article class="metric"><p>通常配布の取得累計</p><strong id="total">—</strong><span id="coverage">—</span></article>
+<article class="metric"><p>通常 ZIP と VSIX の取得累計</p><strong id="total">—</strong><span id="coverage">—</span></article>
 <article class="metric"><p>記録開始</p><strong class="metric-date" id="started">—</strong><span>開始前の増減は復元しません</span></article>
 <article class="metric"><p>最新の観測</p><strong class="metric-date" id="updated">—</strong><span id="freshness">—</span></article>
 </section>
@@ -48,7 +68,7 @@
 <div class="table-scroll"><table><thead><tr><th scope="col">作品</th><th scope="col">最新の累計</th><th scope="col">前回から</th><th scope="col">状態</th></tr></thead><tbody id="product-rows"></tbody></table></div>
 </section>
 <section class="panel" id="reference-panel" aria-labelledby="reference-title" hidden>
-<div class="panel-heading"><div><p class="eyebrow">REFERENCE COUNTERS</p><h2 id="reference-title">TOKU CONTROLの参考指標</h2></div></div>
+<div class="panel-heading"><div><p class="eyebrow">REFERENCE COUNTERS</p><h2 id="reference-title">GCM-90 の参考指標</h2></div></div>
 <p class="chart-note">別名Portable ZIPと更新用full.nupkgの取得回数を個別に観測します。同一利用者の複数ファイル取得・再取得・動作確認分も含み得るため、通常配布や参考指標同士を合算しません。利用者数・更新成功数ではありません。</p>
 <div class="table-scroll"><table><thead><tr><th scope="col">指標</th><th scope="col">最新の累計</th><th scope="col">前回から</th><th scope="col">状態</th></tr></thead><tbody id="reference-rows"></tbody></table></div>
 </section>
@@ -62,7 +82,7 @@
 <li>Chromeウェブストア、VS Code Marketplace、サイト内の予備ファイルからの取得は含みません。VSIXの過去の直接配布分も遡って数えません。</li>
 <li>増分は2回の観測の差です。深夜0時ちょうどで区切った日別件数ではありません。取得失敗や記録のない日は0回とみなさず、次の成功時に複数日分の区間として表示します。</li>
 <li>初回記録は比較の基準です。ファイルの削除・入替・カウンターの減少で比較できない区間は「比較不可」と表示します。</li>
-<li>通常ZIPの集計条件と過去の履歴は継続します。参考指標の観測開始前は「未記録」で、0回にはしません。参考指標の初回取得値も比較の基準です。CSVでは指標ID・通常配布／参考の区分・説明を末尾の列に記載します。</li>
+<li>旧名の通常ZIPも含めて集計します。GCM-90名義の過去分を初めて加えた区間は、累計だけを更新し、増分は比較不可とします。参考指標の観測開始前は「未記録」で、0回にはしません。参考指標の初回取得値も比較の基準です。CSVでは指標ID・通常配布／参考の区分・説明を末尾の列に記載します。</li>
 <li>記録は毎日00:17ごろに取得予定です。実行が遅れることもあります。2日以上更新されない場合はページ上に表示します。</li>
 </ul>
 <p>通常メニューや検索には掲載しませんが、認証はありません。このページと集計データはURLを知っていれば閲覧できます。訪問者の個人情報やクリック履歴は収集しません。</p>
