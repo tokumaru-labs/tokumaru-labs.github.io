@@ -159,6 +159,7 @@ img { max-width: 100%; height: auto; }
 .category--apps { --category-color: var(--seg-blue); }
 .category--extensions { --category-color: #087b9b; }
 .category--themes { --category-color: #996000; }
+.category--thunderbird { --category-color: #007b71; }
 .category-label {
   margin: 28px 0 10px;
   color: var(--ink-soft);
@@ -167,7 +168,7 @@ img { max-width: 100%; height: auto; }
 }
 .category-nav {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   margin-bottom: 40px;
 }
@@ -532,3 +533,16 @@ footer {
 .theme-tile figcaption strong {display:block;font-size:.94rem;color:var(--ink);}
 .theme-tile figcaption span {display:block;font-size:.8rem;color:var(--ink-soft);}
 @media (max-width:760px){.theme-gallery{grid-template-columns:1fr;}}
+
+/* Mail extension and product navigation */
+@media (min-width: 1130px) {
+  .category-nav { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.product-group--thunderbird .products { margin-top: 18px; }
+.product-group--thunderbird .pcard--read { grid-column: 1 / -1; }
+.product-group--thunderbird .pcard--read .pcard__media { display: block; aspect-ratio: 4 / 3; background: #0c2546; }
+@media (min-width: 721px) {
+  body .product-group--thunderbird .pcard.pcard--read { flex-direction: row; align-items: center; }
+  .product-group--thunderbird .pcard--read .pcard__media { width: 42%; border: 0; }
+  .product-group--thunderbird .pcard--read .pcard__body { min-width: 0; }
+}

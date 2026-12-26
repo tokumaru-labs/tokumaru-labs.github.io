@@ -6,8 +6,8 @@
   },
   "index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Updated Thunderbird inbox colors, previews and download links to v1.1.0 in both languages.",
-    "sha256": "1ca97d361e3e3627d3d573988684574b52d0ee10697eec284da01ce8f17580dc"
+    "reason": "Added Mark Selected Read 1.0.0 with a sample inbox, privacy details, and installation instructions.",
+    "sha256": "3352941594504fe962510fe456bddddff50f1741bf281452d99cd4acf25f0c96"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-23",
@@ -16,8 +16,13 @@
   },
   "ja/index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Updated Thunderbird inbox colors, previews and download links to v1.1.0 in both languages.",
-    "sha256": "93b63de71825ab9bf72195ae5c3293be3adc241588d0fedeeb47658378d549ae"
+    "reason": "Added Mark Selected Read 1.0.0 with a sample inbox, privacy details, and installation instructions.",
+    "sha256": "60126f11a04c39aa127ec60572f6d9fb591ce3bcf78752f85581fb3173ccb845"
+  },
+  "ja/mark-selected-read/index.html": {
+    "lastmod": "2026-12-26",
+    "reason": "Added Mark Selected Read 1.0.0 with a sample inbox, privacy details, and installation instructions.",
+    "sha256": "ba58c65935dd990a876daef1f0ebc9f698bf8927f58410f931569d5dd2872a5f"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -53,6 +58,11 @@
     "lastmod": "2026-12-18",
     "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
     "sha256": "5bc81b5e5987c3e77fae1a06eab9585a515338ebae6f0e4f077a1743e8da2bab"
+  },
+  "mark-selected-read/index.html": {
+    "lastmod": "2026-12-26",
+    "reason": "Added Mark Selected Read 1.0.0 with a sample inbox, privacy details, and installation instructions.",
+    "sha256": "5c9db7a596de018c7124ec40e5c47bbb95cc2350052c7c70ed46dbe3b9a9594a"
   },
   "midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
