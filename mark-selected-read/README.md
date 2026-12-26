@@ -13,7 +13,7 @@ node --test test.cjs
 python build.py dist
 ```
 
-The XPI in `dist` contains just the files in `extension`. Source files are included verbatim. The build checks the permission list and verifies the archive against the original files. Use a fresh destination or increment the version if the contents have changed.
+The XPI in `dist` contains the files in `extension` and a copy of the MIT license. Source files are included verbatim. The build checks the permission list and verifies the archive against the original files. Use a fresh destination or increment the version if the contents have changed.
 
 ## Check in Thunderbird
 

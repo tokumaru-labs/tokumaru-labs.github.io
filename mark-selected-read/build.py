@@ -1,4 +1,4 @@
-"""Package the five reviewed extension files. No profile or network access."""
+"""Package the five reviewed extension files and their license."""
 import argparse
 from hashlib import sha256
 from io import BytesIO
@@ -39,6 +39,7 @@ def assemble():
     for elem in ET.fromstring(files["icon.svg"]).iter():
         if elem.tag.split("}")[-1] not in ("svg", "rect", "circle", "path"):
             raise ValueError("Unexpected icon content")
+    files["LICENSE.txt"] = (BASE / "LICENSE").read_text(encoding="utf-8").encode("utf-8")
     out = BytesIO()
     with ZipFile(out, "w") as archive:
         for name, content in files.items():
@@ -47,7 +48,7 @@ def assemble():
             info.external_attr = 0o100644 << 16
             archive.writestr(info, content, compress_type=ZIP_DEFLATED, compresslevel=9)
     with ZipFile(out) as check:
-        if tuple(check.namelist()) != FILES or any(check.read(n) != files[n] for n in FILES):
+        if tuple(check.namelist()) != tuple(files) or any(check.read(n) != data for n, data in files.items()):
             raise ValueError("Archive verification failed")
     return f"mark-selected-read-{version}.xpi", out.getvalue()
 
