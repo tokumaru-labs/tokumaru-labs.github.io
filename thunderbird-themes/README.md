@@ -2,7 +2,7 @@
 
 [Compare the themes and download](https://tokumaru-labs.github.io/thunderbird-themes/) · [日本語の比較と導入方法](https://tokumaru-labs.github.io/ja/thunderbird-themes/)
 
-Three standalone static themes for Thunderbird desktop 140 and later. Each adapts a [Tokumaru VS Code theme](../vscode-themes/) for tabs, search, toolbars, folders and the message list. Both table and card layouts distinguish unread mail. The inbox palette uses [Thunderbird theme experiments](https://developer.thunderbird.net/add-ons/web-extension-themes#theme-experiments). Colors can vary by version and display preferences, including high contrast.
+Three standalone static themes for Thunderbird desktop versions 140 through 162. Each adapts a [Tokumaru VS Code theme](../vscode-themes/) for tabs, search, toolbars, folders and the message list. Both table and card layouts distinguish unread mail. The inbox palette uses [Thunderbird theme experiments](https://developer.thunderbird.net/add-ons/web-extension-themes#theme-experiments). Colors can vary by version and display preferences, including high contrast.
 
 | Theme | Palette | Download |
 | --- | --- | --- |
@@ -26,6 +26,8 @@ python -B -m unittest discover -s tests -p 'test_thunderbird_themes.py' -v
 ```
 
 The builder writes deterministic XPI archives to `downloads/`. Use `--output PATH` for a separate build. Each icon has an editable SVG source beside the PNG. The checked-in PNG is packaged directly. Keep the add-on IDs stable across releases.
+
+The message list uses a theme experiment. Thunderbird Add-ons requires an upper compatibility limit for these themes. Test the table and card layouts on each new major version before updating `strict_max_version` and the compatibility range on both pages.
 
 Version 1.1.0 was tested in isolated profiles on Windows with Thunderbird 140.17 ESR, 153.9 ESR and 162.0. The tests cover installation, list and card colors, switching themes and returning to the default.
 

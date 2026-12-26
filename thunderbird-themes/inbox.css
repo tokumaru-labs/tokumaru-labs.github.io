@@ -42,9 +42,13 @@
     --tree-card-background: var(--tl-unread);
     --read-status-fill: var(--tl-dot);
     --read-status-stroke: var(--tl-dot);
+  }
 
-    & .card-container :is(.sender, .subject) {
-      color: var(--tl-unread-text);
-    }
+  /* The Thunderbird Add-ons validator expects a standalone selector here. */
+  #threadPane #threadTree .card-layout[data-properties~="unread"]:not(
+    [data-properties~="tagged"], [data-properties~="junk"], [data-properties~="new"],
+    .selected, .current, :hover, :focus-within
+  ) .card-container :is(.sender, .subject) {
+    color: var(--tl-unread-text);
   }
 }

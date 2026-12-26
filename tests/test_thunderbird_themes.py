@@ -40,6 +40,8 @@ class ThunderbirdThemes(unittest.TestCase):
                     self.assertEqual((Path(directory) / filename).read_bytes(), artifact.read_bytes())
                     for lang, path in (("en", THEMES), ("ja", ROOT / "ja" / "thunderbird-themes")):
                         page = (path / "index.html").read_text(encoding="utf-8")
+                        self.assertIn('"softwareRequirements": "Thunderbird 140–162"', page)
+                        self.assertIn("THUNDERBIRD 140–162", page)
                         article = page.split(f'id="{name}"', 1)[1].split("</article>", 1)[0]
                         self.assertIn(f'href="/downloads/{filename}" download', article)
                         self.assertIn(f'/{name}-{lang}.png"', article)
@@ -71,6 +73,8 @@ class ThunderbirdThemes(unittest.TestCase):
                 self.assertIn("#threadPane #threadTree", css)
                 self.assertIn("background-color: var(--tl-list)", css)
                 self.assertIn("--tree-card-background: var(--tl-unread)", css)
+                self.assertIn(") .card-container :is(.sender, .subject)", css)
+                self.assertNotIn("& .card-container", css)
                 self.assertIn("--unread-color: var(--tl-unread-text)", css)
                 names = {k for k in manifest["theme"]["colors"] if k.startswith("tl_")}
                 self.assertEqual(experiment["colors"], {k: "--" + k.replace("_", "-") for k in names})
@@ -78,6 +82,7 @@ class ThunderbirdThemes(unittest.TestCase):
                     self.assertIn(f"var({variable})", css)
                 self.assertEqual(manifest["browser_specific_settings"], {"gecko": {
                     "id": slug + "@tokumaru-labs.github.io", "strict_min_version": "140.0",
+                    "strict_max_version": "162.*",
                 }})
                 self.assertEqual(manifest["default_locale"], "en")
                 self.assertEqual(manifest["description"], "__MSG_description__")

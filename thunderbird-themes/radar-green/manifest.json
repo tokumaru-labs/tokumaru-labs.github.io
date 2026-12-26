@@ -9,7 +9,8 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "radar-green@tokumaru-labs.github.io",
-      "strict_min_version": "140.0"
+      "strict_min_version": "140.0",
+      "strict_max_version": "162.*"
     }
   },
   "icons": {

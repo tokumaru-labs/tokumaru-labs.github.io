@@ -36,8 +36,8 @@
   },
   "ja/thunderbird-themes/index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Refined the Midnight Cockpit flight deck palette, icon and inbox previews.",
-    "sha256": "be6fd05418592e60a2991aca9b32d0d1c37e9eb3c8fb5030f51312b7b7284cdc"
+    "reason": "Show Thunderbird 140–162 compatibility for the three v1.1.0 inbox themes.",
+    "sha256": "5ec89735b64bac4dd087aa0e22a06f9807d03dbb287c5e76cc7cc95e9de38d43"
   },
   "ja/toku-control/index.html": {
     "lastmod": "2026-12-17",
@@ -81,8 +81,8 @@
   },
   "thunderbird-themes/index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Refined the Midnight Cockpit flight deck palette, icon and inbox previews.",
-    "sha256": "7ba6fef3b89c1ec1a1381431d3a5659a7eebf62bca9264777e9d7259b41fa4aa"
+    "reason": "Show Thunderbird 140–162 compatibility for the three v1.1.0 inbox themes.",
+    "sha256": "ecd4124f1c1450fede96729e20789f77c7e3aff1e6a3e4c2b77ee39a43c77d07"
   },
   "toku-control/index.html": {
     "lastmod": "2026-12-17",
