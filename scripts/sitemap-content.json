@@ -6,8 +6,8 @@
   },
   "index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Added Thunderbird theme previews, XPI downloads, installation steps and home page links in Japanese and English.",
-    "sha256": "a3cece9e186d09eadf89254f9a02c2f56a86de7ad59986e1d37ec7aaa0d974ad"
+    "reason": "Updated Thunderbird inbox colors, previews and download links to v1.1.0 in both languages.",
+    "sha256": "1ca97d361e3e3627d3d573988684574b52d0ee10697eec284da01ce8f17580dc"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-23",
@@ -16,8 +16,8 @@
   },
   "ja/index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Added Thunderbird theme previews, XPI downloads, installation steps and home page links in Japanese and English.",
-    "sha256": "14ee317e2f7af35e4aace472c439f3716e39d50cf2315156a279b847d042a80c"
+    "reason": "Updated Thunderbird inbox colors, previews and download links to v1.1.0 in both languages.",
+    "sha256": "93b63de71825ab9bf72195ae5c3293be3adc241588d0fedeeb47658378d549ae"
   },
   "ja/midnight-cockpit/index.html": {
     "lastmod": "2026-12-05",
@@ -36,8 +36,8 @@
   },
   "ja/thunderbird-themes/index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Added Thunderbird theme previews, XPI downloads, installation steps and home page links in Japanese and English.",
-    "sha256": "1a7f73d56b24b4a7e41427b53fe94724cd12348897067fdf63502b4ffb114005"
+    "reason": "Updated Thunderbird inbox colors, previews and download links to v1.1.0 in both languages.",
+    "sha256": "fb8f8a74f0558a5c73aa055846592e0623be46e6abf0959aff408727378d62d5"
   },
   "ja/toku-control/index.html": {
     "lastmod": "2026-12-17",
@@ -81,8 +81,8 @@
   },
   "thunderbird-themes/index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Added Thunderbird theme previews, XPI downloads, installation steps and home page links in Japanese and English.",
-    "sha256": "f5c6f05141e5c8880b42801adca03b305b3ecae76616395d32b05cedbf54d95a"
+    "reason": "Updated Thunderbird inbox colors, previews and download links to v1.1.0 in both languages.",
+    "sha256": "e6d8ee40c00aa2e51d978c87e67340131d22e048c43cf58504d50a6bd68b8735"
   },
   "toku-control/index.html": {
     "lastmod": "2026-12-17",

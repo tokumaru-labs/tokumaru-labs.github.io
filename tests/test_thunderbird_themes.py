@@ -10,11 +10,12 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 THEMES = ROOT / "thunderbird-themes"
-# Pin the core VS Code palette independently of the Thunderbird source.
+VERSION = "1.1.0"
+# Pin the panel, tab and inbox colors independently of the XPI sources.
 COLORS = {
-    "midnight-cockpit": ("dark", "#0E1425", "#1B2339", "#D796BA"),
-    "radar-green": ("dark", "#050D0A", "#102019", "#A6D992"),
-    "daylight": ("light", "#D1DDEA", "#DDE5EF", "#3F72A7"),
+    "midnight-cockpit": ("dark", "#100D24", "#211D3B", "#FA91BC", "#151328", "#292547", "#9EECF6"),
+    "radar-green": ("dark", "#0B150B", "#182C19", "#FFBF6F", "#101B10", "#3B331B", "#FFD08A"),
+    "daylight": ("light", "#A9D7DD", "#CDE9E4", "#BC455A", "#FCF8EE", "#D9F1EF", "#045860"),
 }
 
 
@@ -34,7 +35,7 @@ class ThunderbirdThemes(unittest.TestCase):
                             "--output", directory], check=True)
             for name in COLORS:
                 with self.subTest(theme=name):
-                    filename = f"tokumaru-{name}-1.0.0.xpi"
+                    filename = f"tokumaru-{name}-{VERSION}.xpi"
                     artifact = ROOT / "downloads" / filename
                     self.assertEqual((Path(directory) / filename).read_bytes(), artifact.read_bytes())
                     for lang, path in (("en", THEMES), ("ja", ROOT / "ja" / "thunderbird-themes")):
@@ -46,20 +47,35 @@ class ThunderbirdThemes(unittest.TestCase):
     def test_static_only(self):
         for slug in COLORS:
             with self.subTest(theme=slug), zipfile.ZipFile(
-                ROOT / "downloads" / f"tokumaru-{slug}-1.0.0.xpi"
+                ROOT / "downloads" / f"tokumaru-{slug}-{VERSION}.xpi"
             ) as xpi:
                 self.assertIsNone(xpi.testzip())
                 self.assertCountEqual(xpi.namelist(), [
-                    "manifest.json", "icon.png", "_locales/en/messages.json",
+                    "manifest.json", "icon.png", "inbox.css", "_locales/en/messages.json",
                     "_locales/ja/messages.json",
                 ])
                 manifest = json.loads(xpi.read("manifest.json"))
                 self.assertEqual(set(manifest), {
                     "manifest_version", "name", "version", "description", "author",
                     "default_locale", "homepage_url", "icons", "browser_specific_settings", "theme",
+                    "theme_experiment",
                 })
                 self.assertEqual(manifest["manifest_version"], 2)
-                self.assertEqual(manifest["version"], "1.0.0")
+                self.assertEqual(manifest["version"], VERSION)
+                experiment = manifest["theme_experiment"]
+                self.assertEqual(set(experiment), {"colors", "stylesheet"})
+                self.assertEqual(experiment["stylesheet"], "inbox.css")
+                css = xpi.read("inbox.css").decode("utf-8")
+                self.assertNotRegex(css.lower(), r"@import|url\s*\(")
+                self.assertIn("(forced-colors: none)", css)
+                self.assertIn("#threadPane #threadTree", css)
+                self.assertIn("background-color: var(--tl-list)", css)
+                self.assertIn("--tree-card-background: var(--tl-unread)", css)
+                self.assertIn("--unread-color: var(--tl-unread-text)", css)
+                names = {k for k in manifest["theme"]["colors"] if k.startswith("tl_")}
+                self.assertEqual(experiment["colors"], {k: "--" + k.replace("_", "-") for k in names})
+                for variable in experiment["colors"].values():
+                    self.assertIn(f"var({variable})", css)
                 self.assertEqual(manifest["browser_specific_settings"], {"gecko": {
                     "id": slug + "@tokumaru-labs.github.io", "strict_min_version": "140.0",
                 }})
@@ -73,13 +89,15 @@ class ThunderbirdThemes(unittest.TestCase):
                 self.assertEqual(set(manifest["theme"]), {"colors", "properties"})
 
     def test_palette_and_contrast(self):
-        for slug, (scheme, frame, sidebar, line) in COLORS.items():
+        for slug, (scheme, frame, sidebar, line, base, unread, emphasis) in COLORS.items():
             data = json.loads((THEMES / slug / "manifest.json").read_text(encoding="utf-8"))
             theme = data["theme"]
             colors = theme["colors"]
             self.assertEqual(theme["properties"], {"color_scheme": scheme})
             self.assertEqual((colors["frame"], colors["sidebar"], colors["tab_line"]),
                              (frame, sidebar, line))
+            self.assertEqual((colors["tl_list"], colors["tl_unread"], colors["tl_unread_text"]),
+                             (base, unread, emphasis))
             for value in colors.values():
                 self.assertRegex(value, r"^#[0-9a-fA-F]{6}$")
             for background, foreground in (
@@ -90,6 +108,9 @@ class ThunderbirdThemes(unittest.TestCase):
                 ("toolbar_field_highlight", "toolbar_field_highlight_text"),
                 ("popup", "popup_text"), ("popup_highlight", "popup_highlight_text"),
                 ("sidebar", "sidebar_text"), ("sidebar_highlight", "sidebar_highlight_text"),
+                ("tl_list", "tl_text"), ("tl_header", "tl_text"),
+                ("tl_card", "tl_text"), ("tl_unread", "tl_unread_text"),
+                ("tl_unread", "tl_text"), ("tl_list", "tl_unread_text"),
             ):
                 with self.subTest(theme=slug, background=background):
                     pair = [luminance(colors[key]) + 0.05 for key in (foreground, background)]

@@ -1,0 +1,50 @@
+/* Static theme colors for the message list only. Keep system contrast modes intact. */
+@media (forced-colors: none) and (prefers-contrast: no-preference) {
+  #threadPane {
+    --tree-view-bg: var(--tl-list);
+    --tree-view-color: var(--tl-text);
+    --tree-pane-background: var(--tl-list);
+    --tree-card-background: var(--tl-card);
+    --tree-card-border: var(--tl-rule);
+    --color-surface-base: var(--tl-list);
+    --color-surface-raised: var(--tl-unread);
+    --unread-color: var(--tl-unread-text);
+    --unread-indicator-fill: var(--tl-dot);
+    --unread-indicator-stroke: var(--tl-dot);
+    --thread-pane-unread-fill: var(--tl-dot);
+    --thread-pane-unread-stroke: var(--tl-dot);
+    --thread-pane-flag-fill: var(--tl-flag);
+    --thread-pane-flag-stroke: var(--tl-flag);
+  }
+
+  /* ESR 153 uses a separate background for the table view. */
+  #threadPane #threadTree {
+    background-color: var(--tl-list);
+  }
+
+  #threadPane #threadPaneHeaderBar,
+  #threadPane #threadTree thead th:not(:hover, :focus-within, :active) {
+    background-color: var(--tl-header);
+    color: var(--tl-text);
+  }
+
+  /* Keep native selection, tags and warning states in both layouts. */
+  #threadPane #threadTree .table-layout[data-properties~="unread"]:not(
+    [data-properties~="tagged"], [data-properties~="junk"], .selected, .current, :hover, :focus-within
+  ) {
+    background-color: var(--tl-unread);
+  }
+
+  #threadPane #threadTree .card-layout[data-properties~="unread"]:not(
+    [data-properties~="tagged"], [data-properties~="junk"], [data-properties~="new"],
+    .selected, .current, :hover, :focus-within
+  ) {
+    --tree-card-background: var(--tl-unread);
+    --read-status-fill: var(--tl-dot);
+    --read-status-stroke: var(--tl-dot);
+
+    & .card-container :is(.sender, .subject) {
+      color: var(--tl-unread-text);
+    }
+  }
+}
