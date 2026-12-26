@@ -36,8 +36,8 @@
   },
   "ja/thunderbird-themes/index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Updated Thunderbird inbox colors, previews and download links to v1.1.0 in both languages.",
-    "sha256": "fb8f8a74f0558a5c73aa055846592e0623be46e6abf0959aff408727378d62d5"
+    "reason": "Refined the Midnight Cockpit flight deck palette, icon and inbox previews.",
+    "sha256": "be6fd05418592e60a2991aca9b32d0d1c37e9eb3c8fb5030f51312b7b7284cdc"
   },
   "ja/toku-control/index.html": {
     "lastmod": "2026-12-17",
@@ -81,8 +81,8 @@
   },
   "thunderbird-themes/index.html": {
     "lastmod": "2026-12-26",
-    "reason": "Updated Thunderbird inbox colors, previews and download links to v1.1.0 in both languages.",
-    "sha256": "e6d8ee40c00aa2e51d978c87e67340131d22e048c43cf58504d50a6bd68b8735"
+    "reason": "Refined the Midnight Cockpit flight deck palette, icon and inbox previews.",
+    "sha256": "7ba6fef3b89c1ec1a1381431d3a5659a7eebf62bca9264777e9d7259b41fa4aa"
   },
   "toku-control/index.html": {
     "lastmod": "2026-12-17",

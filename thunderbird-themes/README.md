@@ -6,7 +6,7 @@ Three standalone static themes for Thunderbird desktop 140 and later. Each adapt
 
 | Theme | Palette | Download |
 | --- | --- | --- |
-| Midnight Cockpit | Indigo, cyan and rose | [XPI](https://tokumaru-labs.github.io/downloads/tokumaru-midnight-cockpit-1.1.0.xpi) |
+| Midnight Cockpit | Midnight navy, ice blue and amber | [XPI](https://tokumaru-labs.github.io/downloads/tokumaru-midnight-cockpit-1.1.0.xpi) |
 | Radar Green | Deep green, amber and pale lime | [XPI](https://tokumaru-labs.github.io/downloads/tokumaru-radar-green-1.1.0.xpi) |
 | Daylight | Aqua, warm ivory and coral | [XPI](https://tokumaru-labs.github.io/downloads/tokumaru-daylight-1.1.0.xpi) |
 

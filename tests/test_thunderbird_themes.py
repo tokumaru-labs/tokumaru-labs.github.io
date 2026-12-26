@@ -13,7 +13,7 @@ THEMES = ROOT / "thunderbird-themes"
 VERSION = "1.1.0"
 # Pin the panel, tab and inbox colors independently of the XPI sources.
 COLORS = {
-    "midnight-cockpit": ("dark", "#100D24", "#211D3B", "#FA91BC", "#151328", "#292547", "#9EECF6"),
+    "midnight-cockpit": ("dark", "#050D16", "#1B2B39", "#6AC6FA", "#090F16", "#122F49", "#C5E9FF"),
     "radar-green": ("dark", "#0B150B", "#182C19", "#FFBF6F", "#101B10", "#3B331B", "#FFD08A"),
     "daylight": ("light", "#A9D7DD", "#CDE9E4", "#BC455A", "#FCF8EE", "#D9F1EF", "#045860"),
 }
@@ -87,6 +87,17 @@ class ThunderbirdThemes(unittest.TestCase):
                 self.assertEqual(manifest["icons"], {"128": "icon.png"})
                 self.assertTrue(xpi.read("icon.png").startswith(b"\x89PNG\r\n\x1a\n"))
                 self.assertEqual(set(manifest["theme"]), {"colors", "properties"})
+
+    def test_midnight_instrument_lights(self):
+        data = json.loads((THEMES / "midnight-cockpit" / "manifest.json").read_text(encoding="utf-8"))
+        colors = data["theme"]["colors"]
+        self.assertEqual(colors["tl_dot"], "#58BBF6")
+        self.assertEqual(colors["tl_flag"], "#F6BC60")
+        for background in ("tl_list", "tl_card", "tl_unread"):
+            for indicator in ("tl_dot", "tl_flag"):
+                with self.subTest(background=background, indicator=indicator):
+                    ratio = (luminance(colors[indicator]) + 0.05) / (luminance(colors[background]) + 0.05)
+                    self.assertGreaterEqual(ratio, 3)
 
     def test_palette_and_contrast(self):
         for slug, (scheme, frame, sidebar, line, base, unread, emphasis) in COLORS.items():
