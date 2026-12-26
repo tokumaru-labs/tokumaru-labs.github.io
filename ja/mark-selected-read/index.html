@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>選択メールを既読にする｜Thunderbird拡張機能 · Tokumaru Labs</title>
+<meta name="description" content="Thunderbirdで選択した未読メールをワンクリックで既読に。既読のメールはそのまま。架空のメールで動きを試して、無料のXPIをダウンロードできます。">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0a2244">
+<link rel="canonical" href="https://tokumaru-labs.github.io/ja/mark-selected-read/">
+<link rel="alternate" hreflang="en" href="https://tokumaru-labs.github.io/mark-selected-read/">
+<link rel="alternate" hreflang="ja" href="https://tokumaru-labs.github.io/ja/mark-selected-read/">
+<link rel="icon" type="image/svg+xml" href="/mark-selected-read/extension/icon.svg">
+<meta property="og:title" content="選択メールを既読にする｜Thunderbird拡張機能 · Tokumaru Labs">
+<meta property="og:description" content="Thunderbirdで選択した未読メールをワンクリックで既読に。既読のメールはそのまま。架空のメールで動きを試して、無料のXPIをダウンロードできます。">
+<meta property="og:url" content="https://tokumaru-labs.github.io/ja/mark-selected-read/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tokumaru Labs">
+<meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/mark-selected-read/preview-ja.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/mark-selected-read/reader.css">
+<script src="/mark-selected-read/demo.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "選択メールを既読にする",
+  "applicationCategory": "CommunicationApplication",
+  "operatingSystem": "Windows, macOS, Linux",
+  "softwareVersion": "1.0.0",
+  "softwareRequirements": "Thunderbird 140+",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://tokumaru-labs.github.io/ja/mark-selected-read/",
+  "image": "https://tokumaru-labs.github.io/assets/products/mark-selected-read/preview-ja.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Tokumaru Labs"
+  }
+}
+</script>
+</head>
+<body>
+<a href="#main" class="skip-link">本文へ移動</a>
+<header class="mast"><div class="shell">
+  <a class="studio" href="/ja/"><img src="/mark-selected-read/extension/icon.svg" width="36" height="36" alt="">Tokumaru Labs</a>
+  <nav aria-label="メインメニュー">
+    <a href="/ja/#thunderbird-extensions">製品一覧</a>
+    <a href="/mark-selected-read/" hreflang="en" lang="en">English</a>
+  </nav>
+</div></header>
+<main id="main">
+  <section class="deck"><div class="shell columns">
+    <div class="intro">
+      <p class="eyebrow">THUNDERBIRD 140+　/　v1.0.0</p>
+      <h1>選択メールを<br><em>既読にする</em></h1>
+      <p class="lead">件名で用が済んだお知らせを、まとめて既読に。選んだ中に既読のメールが混ざっていても、未読には戻りません。</p>
+      <div class="links">
+        <a class="get" download href="/downloads/mark-selected-read-1.0.0.xpi"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13m-6-6 6 6 6-6M4 16v5h16v-5"/></svg>無料で入手（XPI）</a>
+        <a href="#install">導入方法 ↓</a>
+      </div>
+    </div>
+    <div class="try" id="try" hidden>
+      <div class="demo-title"><h2>架空のメールで試す</h2><button id="reset" type="button">↺ リセット</button></div>
+      <div class="inbox">
+        <div class="bar"><button type="button" id="mark"><img alt="" width="24" height="24" src="/mark-selected-read/extension/icon.svg">既読にする</button><span id="count"></span></div>
+        <div class="letters">
+          <label><input type="checkbox" checked><span class="text"><b>青空書店</b><span>ご予約の本が入荷しました</span></span><span class="state"></span></label>
+          <label><input type="checkbox" checked><span class="text"><b>港ギャラリー</b><span>今週の展示スケジュール</span></span><span class="state"></span></label>
+          <label><input type="checkbox"><span class="text"><b>日曜自転車部</b><span>次のツーリングの集合場所</span></span><span class="state"></span></label>
+          <label><input type="checkbox"><span class="text"><b>星空便り</b><span>今夜の流星群の見ごろ</span></span><span class="state"></span></label>
+        </div>
+        <p role="status" id="result"></p>
+      </div>
+      <small>このデモは実際のメールに接続しません。</small>
+    </div>
+    <noscript><img src="/assets/products/mark-selected-read/preview-ja.png" width="1600" height="1200" alt="既読ボタンとメール一覧の使用例"></noscript>
+  </div></section>
+  <div class="shell guide">
+    <section id="install"><h2>Thunderbirdに追加する</h2>
+      <ol>
+        <li>上のボタンからXPIファイルを保存します。</li>
+        <li>パソコン版Thunderbirdの「☰」から「アドオンとテーマ」を開きます。</li>
+        <li>歯車から「ファイルからアドオンをインストール」を選び、保存したXPIと権限を確認して追加します。</li>
+      </ol>
+      <p>メール一覧で対象を選び、上のツールバーの「既読にする」を押します。ボタンの移動はツールバーを右クリックして「カスタマイズ」から。取り外すときは「拡張機能」で無効にします。</p>
+    </section>
+    <div class="notes">
+      <section><h2>選択範囲と結果の見方</h2>
+        <p>折りたたんだスレッドには返信も含まれる場合があります。1通だけなら、先にスレッドを展開してください。未読表示では一覧を更新したときに既読の行が消える場合があります。</p>
+        <p class="key">✓ 既読　　– 選択なし　　! 一部または全部が失敗</p>
+      </section>
+      <section id="privacy"><h2>権限とプライバシー</h2>
+        <p>Thunderbirdの権限はメール全体の読み取りとプロパティ・タグの変更を許可します。この拡張機能はクリック時に選択されたメールの識別番号と既読状態だけを使い、未読を既読にします。</p>
+        <p>本文や添付ファイルを取得せず、データの保存・収集・外部送信もしません。既読状態はThunderbirdがメールサーバーと同期する場合があります。</p>
+      </section>
+    </div>
+  </div>
+</main>
+<footer><div class="shell">
+  <a href="/ja/thunderbird-themes/">Thunderbird Themes ↗</a>
+  <a href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/tree/main/mark-selected-read">GitHub · MIT</a>
+  <a href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/issues">お問い合わせ</a>
+</div></footer>
+</body>
+</html>
