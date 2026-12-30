@@ -5,9 +5,9 @@
     "sha256": "3207fd100a437d19dc6d29154c951cddbd13b03f3947916b0b45f10ac53e8a5b"
   },
   "index.html": {
-    "lastmod": "2026-12-26",
-    "reason": "Added Mark Selected Read 1.0.0 with a sample inbox, privacy details, and installation instructions.",
-    "sha256": "3352941594504fe962510fe456bddddff50f1741bf281452d99cd4acf25f0c96"
+    "lastmod": "2026-12-30",
+    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
+    "sha256": "32344aa0ab8de96bc82a9d54e283d2d24d1902020f82da7c215a111d8cec04f9"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-23",
@@ -15,9 +15,9 @@
     "sha256": "7bf378b7b4d38e3091c8b264645717b49c42b5f481b5f91775420dc911fa9308"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-26",
-    "reason": "Added Mark Selected Read 1.0.0 with a sample inbox, privacy details, and installation instructions.",
-    "sha256": "60126f11a04c39aa127ec60572f6d9fb591ce3bcf78752f85581fb3173ccb845"
+    "lastmod": "2026-12-30",
+    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
+    "sha256": "66fe983bd237a213c056d5a0633caed18ee83a8e0f792a0715186c1bd491daaf"
   },
   "ja/mark-selected-read/index.html": {
     "lastmod": "2026-12-26",
@@ -45,9 +45,9 @@
     "sha256": "5ec89735b64bac4dd087aa0e22a06f9807d03dbb287c5e76cc7cc95e9de38d43"
   },
   "ja/toku-control/index.html": {
-    "lastmod": "2026-12-17",
-    "reason": "Publish Toku Control v0.7.0 with BYTE CITY, default file previews and updated Windows downloads.",
-    "sha256": "44d69d488e6fb85a1ead2783491e90bc8dc786e599bf725c4d97976b7a39f8b5"
+    "lastmod": "2026-12-30",
+    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
+    "sha256": "f1054855dccc56163ac1f42b15fa6a3d622f4da6fcc380407261cce7d2713265"
   },
   "ja/transcript-sidecar/index.html": {
     "lastmod": "2026-12-24",
@@ -95,9 +95,9 @@
     "sha256": "ecd4124f1c1450fede96729e20789f77c7e3aff1e6a3e4c2b77ee39a43c77d07"
   },
   "toku-control/index.html": {
-    "lastmod": "2026-12-17",
-    "reason": "Publish Toku Control v0.7.0 with BYTE CITY, default file previews and updated Windows downloads.",
-    "sha256": "5270dc4824fd9c57d206c39ccc106a0765e6f16c22fca49739ed6dae221b10fe"
+    "lastmod": "2026-12-30",
+    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
+    "sha256": "3b636ce5ea5adab03a35b390dea2d072de2f50b2d89748a94a27bd08d0b2bcd2"
   },
   "transcript-sidecar/index.html": {
     "lastmod": "2026-12-24",
