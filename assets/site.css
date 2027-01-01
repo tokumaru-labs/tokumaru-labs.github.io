@@ -324,7 +324,12 @@ img { max-width: 100%; height: auto; }
 }
 #toku-control .pcard__media img { height: auto; object-fit: contain; }
 #toku-control .pcard__media:focus-visible { outline-offset: -4px; }
-@media (min-width: 721px) {
+#toku-control .meta { color: var(--soft, var(--ink-soft)); }
+@media (max-width: 900px) {
+  #toku-control.pcard { display: flex; }
+  #toku-control .pcard__media { border-right: 0; }
+}
+@media (min-width: 901px) {
   #toku-control.pcard { display: grid; }
   #toku-control .pcard__body { justify-content: center; }
   #toku-control .pcard__actions { margin-top: 0; }

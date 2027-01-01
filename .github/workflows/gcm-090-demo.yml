@@ -70,9 +70,22 @@ jobs:
                          outside:box.left < -1 || box.right > window.innerWidth+1,
                          ratioError:Math.abs(img.clientWidth*666/1024-img.clientHeight)};
                      });
-                     report.push({lang,theme,width,...result});
+                     report.push({lang,theme,viewport:width,...result});
                      if(result.cropped||result.outside||result.overflow>2||result.ratioError>2||result.natural.join(',')!=='1024,666'||result.width<220)
-                       errors.push({lang,theme,width,...result});
+                       errors.push({lang,theme,viewport:width,...result});
+                     if(mode==='home'){
+                       const contrast=await parent.locator('.meta').evaluate(el=>{
+                         const luminance=rgb=>rgb.match(/\d+/g).slice(0,3).map(n=>Number(n)/255)
+                           .map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4)
+                           .reduce((l,v,k)=>l+v*[.2126,.7152,.0722][k],0);
+                         const a=luminance(getComputedStyle(el).color);
+                         const b=luminance(getComputedStyle(el.closest('.pcard__body')).backgroundColor);
+                         return (Math.max(a,b)+.05)/(Math.min(a,b)+.05);
+                       });
+                       report[report.length-1].contrast=contrast;
+                       assert.ok(contrast>=4.5);
+                       if(width<=900)assert.ok(result.width>width-110);
+                     }
                      if([390,1440].includes(width) || (width===721 && lang==='en' && theme==='win95'))
                        await parent.screenshot({path:path.join(dir,[lang,theme,width].join('-')+'.png'),animations:'disabled'});
                    }
