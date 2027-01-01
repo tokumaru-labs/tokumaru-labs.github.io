@@ -4,20 +4,30 @@
     "reason": "Refresh Arcade Counter Timer for v0.4.0 with six interactive theme previews, optional ticking, medals and local records.",
     "sha256": "3207fd100a437d19dc6d29154c951cddbd13b03f3947916b0b45f10ac53e8a5b"
   },
+  "chrome-themes/index.html": {
+    "lastmod": "2027-01-01",
+    "reason": "Present the January 1 Chrome Web Store updates for Daylight Stillwater - Mist v1.0.0 and Midnight Cockpit v0.1.2, with the separate GitHub download at v0.1.1.",
+    "sha256": "20e7e3e24afe156b097922b313b34360536749719c79fb658bea56ce12093f98"
+  },
   "index.html": {
-    "lastmod": "2026-12-30",
-    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
-    "sha256": "32344aa0ab8de96bc82a9d54e283d2d24d1902020f82da7c215a111d8cec04f9"
+    "lastmod": "2027-01-01",
+    "reason": "Present the January 1 Chrome Web Store updates for Daylight Stillwater - Mist v1.0.0 and Midnight Cockpit v0.1.2, with the separate GitHub download at v0.1.1.",
+    "sha256": "48fa4659e2b500351c3a6f9f4caf62a40b1671af5f93bb6ff2e0bc58e09d9600"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-23",
     "reason": "Refresh Arcade Counter Timer for v0.4.0 with six interactive theme previews, optional ticking, medals and local records.",
     "sha256": "7bf378b7b4d38e3091c8b264645717b49c42b5f481b5f91775420dc911fa9308"
   },
+  "ja/chrome-themes/index.html": {
+    "lastmod": "2027-01-01",
+    "reason": "Present the January 1 Chrome Web Store updates for Daylight Stillwater - Mist v1.0.0 and Midnight Cockpit v0.1.2, with the separate GitHub download at v0.1.1.",
+    "sha256": "a85cb0973727308d552c3ce12c7c5f5a48445778a51a79fae4632ffc59e5eaf3"
+  },
   "ja/index.html": {
-    "lastmod": "2026-12-30",
-    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
-    "sha256": "66fe983bd237a213c056d5a0633caed18ee83a8e0f792a0715186c1bd491daaf"
+    "lastmod": "2027-01-01",
+    "reason": "Present the January 1 Chrome Web Store updates for Daylight Stillwater - Mist v1.0.0 and Midnight Cockpit v0.1.2, with the separate GitHub download at v0.1.1.",
+    "sha256": "348cd77b25b9a9202a2292ba34caee7f4a868c114fb9faf3535ce31f38a8a0fe"
   },
   "ja/mark-selected-read/index.html": {
     "lastmod": "2026-12-26",
@@ -25,9 +35,9 @@
     "sha256": "ba58c65935dd990a876daef1f0ebc9f698bf8927f58410f931569d5dd2872a5f"
   },
   "ja/midnight-cockpit/index.html": {
-    "lastmod": "2026-12-05",
-    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
-    "sha256": "dc6759deada8a71415fcfcd8a0c459dfd27adef7f0e1e9f4f94d528169b1ec31"
+    "lastmod": "2027-01-01",
+    "reason": "Present the January 1 Chrome Web Store updates for Daylight Stillwater - Mist v1.0.0 and Midnight Cockpit v0.1.2, with the separate GitHub download at v0.1.1.",
+    "sha256": "a8e66007369e2ecf5c1030748e0cf7d36e2f933737127d0de59f318a56bbfabb"
   },
   "ja/nagamaru-capture/index.html": {
     "lastmod": "2026-12-19",
@@ -65,9 +75,9 @@
     "sha256": "5c9db7a596de018c7124ec40e5c47bbb95cc2350052c7c70ed46dbe3b9a9594a"
   },
   "midnight-cockpit/index.html": {
-    "lastmod": "2026-12-05",
-    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
-    "sha256": "2f45fb091a916ffd7c2a9f4aebdc5aa1127ab6cd55ee321156f29ae7b4d06d32"
+    "lastmod": "2027-01-01",
+    "reason": "Present the January 1 Chrome Web Store updates for Daylight Stillwater - Mist v1.0.0 and Midnight Cockpit v0.1.2, with the separate GitHub download at v0.1.1.",
+    "sha256": "83d3a3716ffc0b4e3fef1c118f82dc490a9c35b7030fbfae42a31fc7928866e3"
   },
   "nagamaru-capture/index.html": {
     "lastmod": "2026-12-19",

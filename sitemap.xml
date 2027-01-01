@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tokumaru-labs.github.io/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://tokumaru-labs.github.io/mark-selected-read/</loc>
@@ -21,8 +21,12 @@
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
+    <loc>https://tokumaru-labs.github.io/chrome-themes/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://tokumaru-labs.github.io/midnight-cockpit/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://tokumaru-labs.github.io/progress-sidecar/</loc>
@@ -30,7 +34,7 @@
   </url>
   <url>
     <loc>https://tokumaru-labs.github.io/ja/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://tokumaru-labs.github.io/ja/mark-selected-read/</loc>
@@ -41,8 +45,12 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://tokumaru-labs.github.io/ja/chrome-themes/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://tokumaru-labs.github.io/ja/midnight-cockpit/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://tokumaru-labs.github.io/ja/arcade-counter-timer/</loc>
