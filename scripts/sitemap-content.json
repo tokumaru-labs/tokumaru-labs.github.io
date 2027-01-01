@@ -5,9 +5,9 @@
     "sha256": "3207fd100a437d19dc6d29154c951cddbd13b03f3947916b0b45f10ac53e8a5b"
   },
   "index.html": {
-    "lastmod": "2026-12-30",
-    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
-    "sha256": "32344aa0ab8de96bc82a9d54e283d2d24d1902020f82da7c215a111d8cec04f9"
+    "lastmod": "2027-01-02",
+    "reason": "Feature the localized GCM-90 v0.9.0 DISK RADAR demos, explain the folder map and keep the BYTE CITY and FILE DECK guides.",
+    "sha256": "36c8236b24181678889e17ca91a5ea90e5544e0ffb7f5ac458e66d5e015e3813"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-23",
@@ -15,9 +15,9 @@
     "sha256": "7bf378b7b4d38e3091c8b264645717b49c42b5f481b5f91775420dc911fa9308"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-30",
-    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
-    "sha256": "66fe983bd237a213c056d5a0633caed18ee83a8e0f792a0715186c1bd491daaf"
+    "lastmod": "2027-01-02",
+    "reason": "Feature the localized GCM-90 v0.9.0 DISK RADAR demos, explain the folder map and keep the BYTE CITY and FILE DECK guides.",
+    "sha256": "7ae8d76f132144a76fd4965c7664ce3f29ede4d4584c0fddfc8e9b7ba42e9895"
   },
   "ja/mark-selected-read/index.html": {
     "lastmod": "2026-12-26",
@@ -45,9 +45,9 @@
     "sha256": "5ec89735b64bac4dd087aa0e22a06f9807d03dbb287c5e76cc7cc95e9de38d43"
   },
   "ja/toku-control/index.html": {
-    "lastmod": "2026-12-30",
-    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
-    "sha256": "f1054855dccc56163ac1f42b15fa6a3d622f4da6fcc380407261cce7d2713265"
+    "lastmod": "2027-01-02",
+    "reason": "Feature the localized GCM-90 v0.9.0 DISK RADAR demos, explain the folder map and keep the BYTE CITY and FILE DECK guides.",
+    "sha256": "54849d68b4153e3a3dd19d80c01cbc3b40f3b4463301bb2439bb35ee5c897546"
   },
   "ja/transcript-sidecar/index.html": {
     "lastmod": "2026-12-24",
@@ -95,9 +95,9 @@
     "sha256": "ecd4124f1c1450fede96729e20789f77c7e3aff1e6a3e4c2b77ee39a43c77d07"
   },
   "toku-control/index.html": {
-    "lastmod": "2026-12-30",
-    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
-    "sha256": "3b636ce5ea5adab03a35b390dea2d072de2f50b2d89748a94a27bd08d0b2bcd2"
+    "lastmod": "2027-01-02",
+    "reason": "Feature the localized GCM-90 v0.9.0 DISK RADAR demos, explain the folder map and keep the BYTE CITY and FILE DECK guides.",
+    "sha256": "ec88e6c6374095af5cdb1eebd409c00efeb91e6f79bfb03b160c29ab3bb53ff5"
   },
   "transcript-sidecar/index.html": {
     "lastmod": "2026-12-24",

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GCM-90｜Windows用の無料2画面ファイラーとシステム操作盤</title>
-<meta name="description" content="GCM-90（旧称 Toku Control）はWindows用の無料アプリ。2画面ファイラーで複数のファイルをドラッグ選択してコピー・移動できます。同名ファイルは上書きせず、スキップか別名保存を選べます。">
+<meta name="description" content="GCM-90（旧称 Toku Control）はWindows用の無料アプリ。DISK RADARで容量の大きなフォルダーを見つけ、2画面ファイラーで整理できます。同名ファイルは上書きせずに両方残せます。">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/ja/toku-control/">
@@ -15,12 +15,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
 <meta property="og:title" content="GCM-90｜Windows用の無料2画面ファイラーとシステム操作盤">
-<meta property="og:description" content="GCM-90（旧称 Toku Control）はWindows用の無料アプリ。2画面ファイラーで複数のファイルをドラッグ選択してコピー・移動できます。同名ファイルは上書きせず、スキップか別名保存を選べます。">
+<meta property="og:description" content="GCM-90（旧称 Toku Control）はWindows用の無料アプリ。DISK RADARで容量の大きなフォルダーを見つけ、2画面ファイラーで整理できます。同名ファイルは上書きせずに両方残せます。">
 <meta property="og:url" content="https://tokumaru-labs.github.io/ja/toku-control/">
-<meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/toku-control/file-deck-drag.png">
-<meta property="og:image:width" content="1140">
-<meta property="og:image:height" content="720">
-<meta property="og:image:alt" content="GCM-90のFILE DECKで、左の一覧を下の余白からドラッグして複数のファイルを選択した画面">
+<meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/toku-control/disk-radar-ja.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="666">
+<meta property="og:image:alt" content="GCM-90のDISK RADARのデモ画面。6色のビルと円グラフのうち、水色のGamesは144 GBで全体の36％。">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/site.css">
 <style>.control-page code{overflow-wrap:anywhere}.control-page .shot{width:100%;height:auto}.control-page .conflict-shot{max-width:540px;margin-inline:auto}</style>
@@ -29,9 +29,11 @@
   "@type": "SoftwareApplication",
   "name": "GCM-90",
   "alternateName": "Toku Control",
-  "description": "GCM-90（旧称 Toku Control）はWindows用の無料アプリ。2画面ファイラーで複数のファイルをドラッグ選択してコピー・移動できます。同名ファイルは上書きせず、スキップか別名保存を選べます。",
-  "image": "https://tokumaru-labs.github.io/assets/products/toku-control/file-deck-drag.png",
+  "description": "GCM-90（旧称 Toku Control）はWindows用の無料アプリ。DISK RADARで容量の大きなフォルダーを見つけ、2画面ファイラーで整理できます。同名ファイルは上書きせずに両方残せます。",
+  "image": "https://tokumaru-labs.github.io/assets/products/toku-control/disk-radar-ja.png",
   "screenshot": [
+    "https://tokumaru-labs.github.io/assets/products/toku-control/disk-radar-ja.png",
+    "https://tokumaru-labs.github.io/assets/products/toku-control/disk-deck.png",
     "https://tokumaru-labs.github.io/assets/products/toku-control/file-deck-drag.png",
     "https://tokumaru-labs.github.io/assets/products/toku-control/file-deck-conflict.png"
   ],
@@ -55,7 +57,7 @@
     "name": "Tokumaru Labs"
   },
   "url": "https://tokumaru-labs.github.io/ja/toku-control/",
-  "dateModified": "2026-12-30"
+  "dateModified": "2027-01-02"
 }</script>
 </head>
 <body>
@@ -64,13 +66,26 @@
 <main id="main"><article class="wrap wrap--wide control-page">
 <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">Tokumaru Labs</a> / GCM-90</nav>
 <div class="seg" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-<header class="site-head"><p class="brand">GCM-90</p><h1 class="guide-title">2つのフォルダーを並べて、<br>ファイルをまとめて整理。</h1><p class="tagline">Windowsアプリ · v0.9.0 · 無料 · 旧称 Toku Control</p></header>
-<p class="lead">2画面ファイラー「FILE DECK」で、ファイルをドラッグして複数選択。コピー先に同じ名前のファイルがあっても、上書きせずに両方を残せます。音量や時計、PCの状態も90年代風の操作盤にまとめました。</p>
-<div class="page-actions"><a class="btn btn--primary" href="https://github.com/tokumaru-labs/toku-control/releases/download/v0.9.0/GCM-90-v0.9.0-win-x64.zip">Windows版をダウンロード</a><a class="btn" href="#how-to">起動までの3ステップ</a></div>
-<p class="meta">Windows x64 · ZIP / 約82 MB · .NET同梱 · Windows 11で検証</p><p class="lang-note">この配布版はコード署名なしです。Windowsに発行元不明と表示される場合があります。信頼できる配布元から取得してください。インストーラー・アカウントは不要で、一般的な操作は管理者権限なしで動きます。GlobeにはSecurityログの読み取り権限が必要です。対応ツールの管理者起動はWindowsのUACで確認します。</p>
+<div class="control-intro">
+  <div>
+    <header class="site-head"><p class="brand">GCM-90</p><h1 class="guide-title">容量が大きいほど、<br>ビルが高くなる。</h1><p class="tagline">Windowsアプリ · v0.9.0 · 無料 · 旧称 Toku Control</p></header>
+    <p class="lead">フォルダーの使用量をビルの高さで、全体に占める割合をDISK RADARの円グラフで確認できます。整理するときは、2画面のFILE DECKでファイルをまとめてコピー・移動できます。</p>
+  </div>
+  <figure class="product-figure">
+    <a href="/assets/products/toku-control/disk-radar-ja.png"><img class="shot" src="/assets/products/toku-control/disk-radar-ja.png" width="1024" height="666" fetchpriority="high" decoding="async" alt="GCM-90のDISK RADARのデモ画面。6色のビルと円グラフのうち、水色のGamesは144 GBで全体の36％。"></a>
+    <figcaption>v0.9.0のデモ画面。水色の「Games」は144 GB。全体の400 GBに占める割合（36％）がレーダーの中央に表示されます。</figcaption>
+  </figure>
+  <div>
+    <div class="page-actions"><a class="btn btn--primary" href="https://github.com/tokumaru-labs/toku-control/releases/download/v0.9.0/GCM-90-v0.9.0-win-x64.zip">Windows版をダウンロード</a><a class="btn" href="#how-to">起動までの3ステップ</a></div>
+    <p class="meta">Windows x64 · ZIP / 約82 MB · .NET同梱 · Windows 11で検証</p>
+  </div>
+</div>
+<p class="lang-note">この配布版はコード署名なしです。Windowsに発行元不明と表示される場合があります。信頼できる配布元から取得してください。インストーラー・アカウントは不要で、一般的な操作は管理者権限なしで動きます。GlobeにはSecurityログの読み取り権限が必要です。対応ツールの管理者起動はWindowsのUACで確認します。</p>
+<h2 id="disk-radar">DISK RADARでフォルダーの容量を比べる</h2>
+<p>「<strong>+ DISK DECK</strong>」で「<strong>デモを試す</strong>」を選び、「<strong>容量図</strong>」に切り替えます。ビルにマウスを合わせると、円グラフの対応する部分に照準が付きます。内側は各フォルダーを、外側の色付きの部分はその直下のフォルダーを容量順に最大6件まで示します。</p>
 <h2 id="file-deck">FILE DECKで複数のファイルをコピー・移動する</h2>
 <p>「+ FILE DECK」を開き、左右にコピー元と転送先のフォルダーを表示します。ファイルの行から上下にドラッグするか、一覧の下の余白から上へドラッグして範囲を選びます。</p>
-<figure class="product-figure"><a href="/assets/products/toku-control/file-deck-drag.png"><img class="shot" src="/assets/products/toku-control/file-deck-drag.png" width="1140" height="720" decoding="async" alt="GCM-90のFILE DECKで、左の一覧を下の余白からドラッグして複数のファイルを選択した画面"></a><figcaption>マウスを離しても選択は残ります。件数と転送先を確かめ、下の「F5 コピー」または「F6 移動」を押します。移動は同じドライブ内で使えます。</figcaption></figure>
+<figure class="product-figure"><a href="/assets/products/toku-control/file-deck-drag.png"><img class="shot" src="/assets/products/toku-control/file-deck-drag.png" width="1140" height="720" loading="lazy" decoding="async" alt="GCM-90のFILE DECKで、左の一覧を下の余白からドラッグして複数のファイルを選択した画面"></a><figcaption>マウスを離しても選択は残ります。件数と転送先を確かめ、下の「F5 コピー」または「F6 移動」を押します。移動は同じドライブ内で使えます。</figcaption></figure>
 <h3 id="name-conflicts">同名ファイルはスキップするか、別名で保存</h3>
 <p>「スキップ」を選ぶと、そのファイルは元の場所に残ります。「別名で保存」なら、<code>11_1 (2).txt</code> のように連番を付けた候補を使うか、新しい名前を入力できます。</p>
 <figure class="product-figure conflict-shot"><a href="/assets/products/toku-control/file-deck-conflict.png"><img class="shot" src="/assets/products/toku-control/file-deck-conflict.png" width="540" height="243" loading="lazy" decoding="async" alt="転送先に同名の項目があるときの新しい名前の入力欄と「スキップ」「別名で保存」「すべてキャンセル」の3つのボタン"></a><figcaption>「残りの重複にも適用する」を選ぶと、以降の重複はまとめてスキップするか、自動で連番を付けて保存できます。確認中に「すべてキャンセル」を選ぶと、転送は始まりません。</figcaption></figure>

@@ -1,39 +1,101 @@
-name: Capture GCM-90 v0.9.0 DISK RADAR demos
+name: Check GCM-90 in the website catalog and guides
 on:
   push:
     branches: [site/gcm90-disk-radar-v090]
     paths: ['.github/workflows/gcm-090-demo.yml']
-permissions: {}
+permissions:
+  contents: read
 jobs:
-  demo:
+  layout:
     if: github.repository == 'tokumaru-labs/tokumaru-labs.github.io'
     runs-on: windows-2022
     timeout-minutes: 6
     steps:
-      - name: Verify the published Windows ZIP and capture the Japanese and English WPF demos
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check localized images, links and the complete window in Chrome
         shell: pwsh
         run: |
-          $ErrorActionPreference = 'Stop'
-          $zip = 'GCM-90-v0.9.0-win-x64.zip'
-          Invoke-WebRequest "https://github.com/tokumaru-labs/toku-control/releases/download/v0.9.0/$zip" -OutFile $zip
-          if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne '86fa20f808702347bbcfa8d3ac9ba4bf7e2a23dfe8dc4b9e23b1e4d5d084a276') { throw 'Unexpected release archive' }
-          Expand-Archive -LiteralPath $zip -DestinationPath app
-          $exe = @(Get-ChildItem -Path app -Filter TokuControl.exe -File -Recurse | Where-Object { Test-Path (Join-Path $_.DirectoryName 'TokuControl.dll') })
-          if ($exe.Count -ne 1) { throw 'Expected exactly one portable WPF application' }
-          New-Item -Type Directory -Path shots | Out-Null
-          foreach ($lang in 'ja','en') {
-            $profileDir = New-Item -Type Directory -Path "state-$lang"
-            @{Language=$lang} | ConvertTo-Json | Set-Content (Join-Path $profileDir 'settings.json') -Encoding utf8
-            $proc = Start-Process -FilePath $exe[0].FullName -ArgumentList "--preview --data-dir $PWD/state-$lang --disk-deck-check-dir $PWD/demo-$lang" -WorkingDirectory $PWD.Path -PassThru -Wait -WindowStyle Hidden
-            $report = Get-Content "demo-$lang/disk-deck-checks.json" -Raw | ConvertFrom-Json
-            if ($proc.ExitCode -ne 0 -or $report.passed -ne $true -or $report.'initial demo' -ne $true) { throw "DISK DECK checks failed ($lang)" }
-            Copy-Item "demo-$lang/disk-deck.png" "shots/disk-radar-$lang.png"
-            Copy-Item "demo-$lang/disk-deck-checks.json" "shots/checks-$lang.json"
-            Get-FileHash "shots/disk-radar-$lang.png" -Algorithm SHA256 | Format-List
-          }
+          $qa = Join-Path $env:RUNNER_TEMP 'radar-qa'
+          New-Item -ItemType Directory -Path $qa | Out-Null
+          npm install --prefix $qa --ignore-scripts --no-audit --no-fund --no-save playwright-core@1.56.1
+          if ($LASTEXITCODE -ne 0) { throw 'Playwright installation failed.' }
+          @'
+          const {chromium}=require('playwright-core');
+          const path=require('node:path'), fs=require('node:fs'), assert=require('node:assert/strict');
+          (async()=>{
+           const browser=await chromium.launch({channel:'chrome',headless:true});
+           const report=[], errors=[];
+           const dir=path.join(process.env.RUNNER_TEMP,'radar-layout');
+           fs.mkdirSync(dir,{recursive:true});
+           try {
+             const context=await browser.newContext({reducedMotion:'reduce',deviceScaleFactor:1});
+             await context.route('**/*', async route=>{
+               const url=new URL(route.request().url());
+               if(url.origin!=='http://localhost')return route.abort();
+               const rel=decodeURIComponent(url.pathname.slice(1))+(url.pathname.endsWith('/')?'index.html':'');
+               const dest=path.resolve(rel);
+               if(!dest.startsWith(process.cwd()+path.sep)||!fs.existsSync(dest))return route.fulfill({status:404});
+               await route.fulfill({path:dest});
+             });
+             const page=await context.newPage();
+             page.setDefaultTimeout(12000);
+             page.on('pageerror',e=>errors.push(e.message));
+             for (const lang of ['ja','en']) {
+               const home='http://localhost/'+(lang==='ja'?'ja/':'');
+               const guide=home+'toku-control/';
+               const pic='/assets/products/toku-control/disk-radar-'+lang+'.png';
+               for(const mode of ['home','guide']){
+                 await page.goto(mode==='home'?home:guide);
+                 const parent=page.locator(mode==='home'?'#toku-control':'.control-intro');
+                 const img=parent.locator('img');
+                 await img.evaluate(e=>e.decode());
+                 assert.equal(await img.getAttribute('src'),pic);
+                 assert.equal(await parent.locator('a:has(img)').getAttribute('href'),mode==='home'?new URL(guide).pathname:pic);
+                 for(const theme of (mode==='home'?['win95','arcade','bbs']:['guide'])){
+                   if(mode==='home'){
+                     await page.locator('.retro-theme-button[data-theme-choice="'+theme+'"]').click();
+                     assert.equal(await page.locator('body').getAttribute('data-theme'),theme);
+                   }
+                   for(const width of [320,390,720,721,820,900,901,1024,1440]) {
+                     await page.setViewportSize({width,height:1050});
+                     await parent.scrollIntoViewIfNeeded();
+                     const result=await parent.evaluate(el=>{
+                       const img=el.querySelector('img'), r=img.getBoundingClientRect(), box=el.getBoundingClientRect();
+                       const link=img.parentElement.getBoundingClientRect();
+                       return {left:r.left, width:r.width,height:r.height,
+                         natural:[img.naturalWidth,img.naturalHeight],overflow:el.scrollWidth-el.clientWidth,
+                         cropped:(r.left<link.left-1||r.right>link.right+1||r.top<link.top-1||r.bottom>link.bottom+1),
+                         outside:box.left < -1 || box.right > window.innerWidth+1,
+                         ratioError:Math.abs(img.clientWidth*666/1024-img.clientHeight)};
+                     });
+                     report.push({lang,theme,width,...result});
+                     if(result.cropped||result.outside||result.overflow>2||result.ratioError>2||result.natural.join(',')!=='1024,666'||result.width<220)
+                       errors.push({lang,theme,width,...result});
+                     if([390,1440].includes(width) || (width===721 && lang==='en' && theme==='win95'))
+                       await parent.screenshot({path:path.join(dir,[lang,theme,width].join('-')+'.png'),animations:'disabled'});
+                   }
+                 }
+                 if(mode==='home'){
+                    await parent.locator('a:has(img)').click();
+                    await page.waitForURL(guide);
+                 }
+               }
+             }
+           }finally{
+             fs.writeFileSync(path.join(dir,'layout.json'),JSON.stringify({report,errors}));
+             await browser.close();
+           }
+           console.log(report.length+' checks, '+errors.length+' issues');
+           assert.deepEqual(errors,[]);
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          '@ | Set-Content "$qa/check.cjs" -Encoding utf8
+          node "$qa/check.cjs"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
         with:
-          name: gcm-090-disk-radar
-          path: shots/
-          if-no-files-found: error
+          name: gcm-090-layout
+          path: ${{ runner.temp }}/radar-layout/
+          if-no-files-found: warn
           retention-days: 2
