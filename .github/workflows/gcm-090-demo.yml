@@ -1,0 +1,39 @@
+name: Capture GCM-90 v0.9.0 DISK RADAR demos
+on:
+  push:
+    branches: [site/gcm90-disk-radar-v090]
+    paths: ['.github/workflows/gcm-090-demo.yml']
+permissions: {}
+jobs:
+  demo:
+    if: github.repository == 'tokumaru-labs/tokumaru-labs.github.io'
+    runs-on: windows-2022
+    timeout-minutes: 6
+    steps:
+      - name: Verify the published Windows ZIP and capture the Japanese and English WPF demos
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $zip = 'GCM-90-v0.9.0-win-x64.zip'
+          Invoke-WebRequest "https://github.com/tokumaru-labs/toku-control/releases/download/v0.9.0/$zip" -OutFile $zip
+          if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne '86fa20f808702347bbcfa8d3ac9ba4bf7e2a23dfe8dc4b9e23b1e4d5d084a276') { throw 'Unexpected release archive' }
+          Expand-Archive -LiteralPath $zip -DestinationPath app
+          $exe = @(Get-ChildItem -Path app -Filter TokuControl.exe -File -Recurse | Where-Object { Test-Path (Join-Path $_.DirectoryName 'TokuControl.dll') })
+          if ($exe.Count -ne 1) { throw 'Expected exactly one portable WPF application' }
+          New-Item -Type Directory -Path shots | Out-Null
+          foreach ($lang in 'ja','en') {
+            $profileDir = New-Item -Type Directory -Path "state-$lang"
+            @{Language=$lang} | ConvertTo-Json | Set-Content (Join-Path $profileDir 'settings.json') -Encoding utf8
+            $proc = Start-Process -FilePath $exe[0].FullName -ArgumentList "--preview --data-dir $PWD/state-$lang --disk-deck-check-dir $PWD/demo-$lang" -WorkingDirectory $PWD.Path -PassThru -Wait -WindowStyle Hidden
+            $report = Get-Content "demo-$lang/disk-deck-checks.json" -Raw | ConvertFrom-Json
+            if ($proc.ExitCode -ne 0 -or $report.passed -ne $true -or $report.'initial demo' -ne $true) { throw "DISK DECK checks failed ($lang)" }
+            Copy-Item "demo-$lang/disk-deck.png" "shots/disk-radar-$lang.png"
+            Copy-Item "demo-$lang/disk-deck-checks.json" "shots/checks-$lang.json"
+            Get-FileHash "shots/disk-radar-$lang.png" -Algorithm SHA256 | Format-List
+          }
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: gcm-090-disk-radar
+          path: shots/
+          if-no-files-found: error
+          retention-days: 2
