@@ -169,7 +169,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         if: always()
         with:
-          ref: 0a7740813ae2520eafd4778f76f9eb116a2d332b
+          ref: dee6353391bb434902c1f159b724a76ba1ad9a11
           path: stats-check
           persist-credentials: false
       - name: Run the ZIP dashboard browser tests with local fixtures
