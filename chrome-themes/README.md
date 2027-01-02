@@ -9,7 +9,7 @@ Choose a theme in the Chrome Web Store on your computer. Each theme changes the 
 | [Tokumaru Daylight Stillwater - Mist](https://chromewebstore.google.com/detail/tokumaru-daylight-stillwa/nhmedpgoaajadlkaeaicadpoigmadgno) | v1.0.0 | Lavender blue | Pale sky blue |
 | [Tokumaru Midnight Cockpit](https://chromewebstore.google.com/detail/tokumaru-midnight-cockpit/beojajgnobiaklkccnjlnpndbdcbebke) | v0.1.2 | Deep navy | Dark |
 
-Both Chrome Web Store listings were updated on January 1, 2027. The [Midnight Cockpit ZIP on GitHub](https://github.com/tokumaru-labs/tokumaru-midnight-cockpit/releases/tag/v0.1.1) is v0.1.1.
+Both Chrome Web Store listings were updated on January 1, 2027 (Japan time). The [Midnight Cockpit ZIP on GitHub](https://github.com/tokumaru-labs/tokumaru-midnight-cockpit/releases/tag/v0.1.1) is v0.1.1.
 
 ## Daylight Stillwater - Mist
 
