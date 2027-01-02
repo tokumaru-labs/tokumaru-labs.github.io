@@ -1,0 +1,39 @@
+/* Preview the toolbar and frame colors above each theme name. */
+.palettes {
+  margin: 28px 0;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+}
+.palettes .pcard { min-width: 0; }
+.palettes .pcard__media { display: block; cursor: zoom-in; }
+.palettes .pcard__media:focus-visible { outline-offset: -4px; }
+.palettes .pcard__title {
+  padding: 0;
+  border: none;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+.palette-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+.palette-label::before {
+  content: "";
+  width: 60px;
+  height: 14px;
+  border-radius: 3px;
+  background: linear-gradient(to right, var(--frame) 50%, var(--toolbar) 50%);
+}
+#mist { --frame: #5167a9; --toolbar: #d1d8f3; }
+#midnight { --frame: #08131d; --toolbar: #1d465a; }
+.palettes .btn {
+  background: var(--frame);
+  border-color: var(--frame);
+  max-width: 100%;
+  text-align: center;
+  line-height: 1.45;
+}
+.palettes .btn:hover { text-decoration: underline; }
