@@ -35,6 +35,17 @@ def history(count=6):
     return {'schema':1,'snapshots':[{'observed_at':NOW,'products':{'control':{'status':'ok','total':count,'assets':[a]}}}]}
 
 class CollectorTests(unittest.TestCase):
+    def test_gcm90_and_legacy_windows_zips_share_one_distribution_series(self):
+        names = ['TOKU-CONTROL-v0.7.0-win-x64.zip', 'GCM-90-v0.7.1-win-x64.zip',
+                 'GCM-90-v0.9.0-win-x64.zip', 'GCM-90-v0.9.0-source.zip',
+                 'GCM-90-v0.9.0-win-x64.zip.sha256', 'GCM-90-v0.9.0-win-arm64.zip']
+        assets = [dict(ASSET, id=i, name=name, download_count=i) for i, name in enumerate(names, 1)]
+        values = ds.collect(Fake(assets=assets), CONTROL_METRICS, NOW)['products']
+        self.assertEqual([a['id'] for a in values['toku-control']['assets']], [1, 2, 3])
+        self.assertEqual(values['toku-control']['total'], 6)
+        self.assertEqual(values['toku-control-portable']['status'], 'no_assets')
+        self.assertEqual(values['toku-control-update']['status'], 'no_assets')
+
     def test_control_channels_are_disjoint_and_preserve_legacy_total(self):
         # v0.3.0 public names plus decoys; counts are fixture values, not users.
         names = [
@@ -58,7 +69,8 @@ class CollectorTests(unittest.TestCase):
         all_ids = [a['id'] for p in values.values() for a in p['assets']]
         self.assertEqual(sorted(all_ids), [1, 2, 3, 4, 5, 6])
         self.assertEqual([p['id'] for p in PRODUCTS if not p.get('reference')], ['toku-control', 'vscode-themes'])
-    def test_gcm90_and_legacy_windows_zips_share_one_series(self):
+
+    def test_windows_zip_breakdown_excludes_reference_downloads(self):
         names = [
             ('TOKU-CONTROL-v0.7.0-win-x64.zip', 5),
             ('GCM-90-v0.7.1-win-x64.zip', 3),
