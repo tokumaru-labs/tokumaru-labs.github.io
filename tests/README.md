@@ -5,6 +5,7 @@ Python 3.12以降の標準ライブラリだけを使い、npm/pip install、ブ
 
 ```sh
 python -B -m unittest discover -s tests -p 'test_validate_site.py' -v
+python -B -m unittest discover -s tests -p 'test_chrome_catalog.py' -v
 python -B -m unittest discover -s tests -p 'test_sitemap_content.py' -v
 python -B scripts/validate_site.py
 python -B scripts/sitemap_content.py

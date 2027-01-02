@@ -40,6 +40,8 @@ jobs:
             printf 'Validator regression tests: **FAIL**. See step log for individual cases.\n' >> "$GITHUB_STEP_SUMMARY"
             exit 1
           fi
+      - name: Check Chrome store links and versions across languages
+        run: python -B -m unittest discover -s tests -p 'test_chrome_catalog.py' -v
       - name: Check Thunderbird theme archives, palette contrast and download links
         run: |
           node --check thunderbird-themes/preview.js

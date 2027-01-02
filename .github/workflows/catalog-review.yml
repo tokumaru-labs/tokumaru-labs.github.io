@@ -1,0 +1,185 @@
+name: Check updated Chrome themes, guides, DISK RADAR and ZIP breakdown
+on:
+  push:
+    branches: [site/gcm90-disk-radar-v090]
+    paths: ['.github/workflows/catalog-review.yml']
+permissions:
+  contents: read
+jobs:
+  layout:
+    if: github.repository == 'tokumaru-labs/tokumaru-labs.github.io'
+    runs-on: windows-2022
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check localized images, links and the complete window in Chrome
+        shell: pwsh
+        run: |
+          $qa = Join-Path $env:RUNNER_TEMP 'radar-qa'
+          New-Item -ItemType Directory -Path $qa | Out-Null
+          npm install --prefix $qa --ignore-scripts --no-audit --no-fund --no-save playwright@1.56.1
+          if ($LASTEXITCODE -ne 0) { throw 'Playwright installation failed.' }
+          @'
+          const {chromium}=require('playwright');
+          const path=require('node:path'), fs=require('node:fs'), assert=require('node:assert/strict');
+          (async()=>{
+           const browser=await chromium.launch({channel:'chrome',headless:true});
+           const report=[], errors=[];
+           const dir=path.join(process.env.RUNNER_TEMP,'radar-layout');
+           fs.mkdirSync(dir,{recursive:true});
+           try {
+             const context=await browser.newContext({reducedMotion:'reduce',deviceScaleFactor:1});
+             await context.route('**/*', async route=>{
+               const url=new URL(route.request().url());
+               if(url.origin!=='http://localhost')return route.abort();
+               const rel=decodeURIComponent(url.pathname.slice(1))+(url.pathname.endsWith('/')?'index.html':'');
+               const dest=path.resolve(rel);
+               if(!dest.startsWith(process.cwd()+path.sep)||!fs.existsSync(dest))return route.fulfill({status:404});
+               await route.fulfill({path:dest});
+             });
+             const page=await context.newPage();
+             page.setDefaultTimeout(12000);
+             page.on('pageerror',e=>errors.push(e.message));
+             for (const lang of ['ja','en']) {
+               const home='http://localhost/'+(lang==='ja'?'ja/':'');
+               const guide=home+'toku-control/';
+               const pic='/assets/products/toku-control/disk-radar-'+lang+'.png';
+               for(const mode of ['home','guide']){
+                 await page.goto(mode==='home'?home:guide);
+                 const parent=page.locator(mode==='home'?'#toku-control':'.control-intro');
+                 const img=parent.locator('img');
+                 await img.evaluate(e=>e.decode());
+                 assert.equal(await img.getAttribute('src'),pic);
+                 assert.equal(await parent.locator('a:has(img)').getAttribute('href'),mode==='home'?new URL(guide).pathname:pic);
+                 for(const theme of (mode==='home'?['win95','arcade','bbs']:['guide'])){
+                   if(mode==='home'){
+                     await page.locator('.retro-theme-button[data-theme-choice="'+theme+'"]').click();
+                     assert.equal(await page.locator('body').getAttribute('data-theme'),theme);
+                   }
+                   for(const width of [320,390,720,721,820,900,901,1024,1440]) {
+                     await page.setViewportSize({width,height:1050});
+                     await parent.scrollIntoViewIfNeeded();
+                     const result=await parent.evaluate(el=>{
+                       const img=el.querySelector('img'), r=img.getBoundingClientRect(), box=el.getBoundingClientRect();
+                       const link=img.parentElement.getBoundingClientRect();
+                       return {left:r.left, width:r.width,height:r.height,
+                         natural:[img.naturalWidth,img.naturalHeight],overflow:el.scrollWidth-el.clientWidth,
+                         cropped:(r.left<link.left-1||r.right>link.right+1||r.top<link.top-1||r.bottom>link.bottom+1),
+                         outside:box.left < -1 || box.right > window.innerWidth+1,
+                         ratioError:Math.abs(img.clientWidth*666/1024-img.clientHeight)};
+                     });
+                     report.push({lang,theme,viewport:width,...result});
+                     if(result.cropped||result.outside||result.overflow>2||result.ratioError>2||result.natural.join(',')!=='1024,666'||result.width<220)
+                       errors.push({lang,theme,viewport:width,...result});
+                     if(mode==='home'){
+                       const contrast=await parent.locator('.meta').evaluate(el=>{
+                         const luminance=rgb=>rgb.match(/\d+/g).slice(0,3).map(n=>Number(n)/255)
+                           .map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4)
+                           .reduce((l,v,k)=>l+v*[.2126,.7152,.0722][k],0);
+                         const a=luminance(getComputedStyle(el).color);
+                         const b=luminance(getComputedStyle(el.closest('.pcard__body')).backgroundColor);
+                         return (Math.max(a,b)+.05)/(Math.min(a,b)+.05);
+                       });
+                       report[report.length-1].contrast=contrast;
+                       assert.ok(contrast>=4.5);
+                       if(width<=900)assert.ok(result.width>width-110);
+                     }
+                     if([390,1440].includes(width) || (width===721 && lang==='en' && theme==='win95'))
+                       await parent.screenshot({path:path.join(dir,[lang,theme,width].join('-')+'.png'),animations:'disabled'});
+                   }
+                 }
+                 if(mode==='home'){
+                    await parent.locator('a:has(img)').click();
+                    await page.waitForURL(guide);
+                 }
+               }
+             }
+             for (const lang of ['ja','en']) {
+               const home='http://localhost/'+(lang==='ja'?'ja/':'');
+               const gallery=home+'chrome-themes/';
+               await page.goto(home);
+               const card=page.locator('article:has(a.chrome-samples)');
+               const ids=['nhmedpgoaajadlkaeaicadpoigmadgno','beojajgnobiaklkccnjlnpndbdcbebke'];
+               for(const mode of ['win95','arcade','bbs','gallery']){
+                 const detail=mode==='gallery';
+                 if(!detail){
+                   await page.locator('.retro-theme-button[data-theme-choice="'+mode+'"]').click();
+                   assert.equal(await page.locator('body').getAttribute('data-theme'),mode);
+                 }else{
+                   await card.locator('a.chrome-samples').click();
+                   await page.waitForURL(gallery);
+                 }
+                 const scope=detail?page.locator('.palettes'):card;
+                 const imgs=scope.locator('img');
+                 assert.equal(await imgs.count(),2);
+                 for(let i=0;i<2;i++){
+                   await imgs.nth(i).evaluate(el=>el.decode());
+                   const button=scope.locator('a[href$="'+ids[i]+'"]');
+                   assert.equal(await button.count(),1);
+                   if(detail)assert.equal(await imgs.nth(i).evaluate(el=>el.closest('a').href===el.src),true);
+                 }
+                 for(const width of [320,390,720,721,820,900,901,1024,1440]){
+                   await page.setViewportSize({width,height:1050});
+                   await scope.scrollIntoViewIfNeeded();
+                   const result=await scope.evaluate(el=>{
+                     const problems=[];
+                     for(const it of [el,...el.querySelectorAll('img,.pcard__title,.btn,.pcard__body')]){
+                       const box=it.getBoundingClientRect();
+                       if(box.left < -1 || box.right > window.innerWidth+1 || box.width<1 || box.height<1 || it.scrollWidth-it.clientWidth>2)
+                         problems.push({item:it.className||it.tagName,left:box.left,width:box.width,overflow:it.scrollWidth-it.clientWidth});
+                     }
+                     if(document.documentElement.scrollWidth>window.innerWidth+2)problems.push('page overflow');
+                     return problems;
+                   });
+                   report.push({lang,mode,width,result});
+                   if(result.length)errors.push({lang,mode,width,result});
+                   if([390,1440].includes(width)&&['win95','gallery'].includes(mode))
+                     await scope.screenshot({path:path.join(dir,[lang,'theme',mode,width].join('-')+'.png'),animations:'disabled'});
+                 }
+               }
+               for(const slug of ['nagamaru-capture','transcript-sidecar','arcade-counter-timer','progress-sidecar','midnight-cockpit']){
+                 await page.goto(home+slug+'/');
+                 const data=await page.evaluate(()=>JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent));
+                 assert.ok(await page.locator('a[href="'+data.installUrl+'"]').count());
+                 assert.ok((await page.locator('body').innerText()).includes('v'+data.softwareVersion));
+                 for (const width of [390,1440]){
+                   await page.setViewportSize({width,height:960});
+                   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
+                   report.push({slug,width,lang,overflow});
+                   if(overflow>2)errors.push({slug,width,lang,overflow});
+                 }
+               }
+             }
+           }finally{
+             fs.writeFileSync(path.join(dir,'layout.json'),JSON.stringify({report,errors}));
+             await browser.close();
+           }
+           console.log(report.length+' checks, '+errors.length+' issues');
+           assert.deepEqual(errors,[]);
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          '@ | Set-Content "$qa/check.cjs" -Encoding utf8
+          node "$qa/check.cjs"
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        if: always()
+        with:
+          ref: 0a7740813ae2520eafd4778f76f9eb116a2d332b
+          path: stats-check
+          persist-credentials: false
+      - name: Run the ZIP dashboard browser tests with local fixtures
+        if: always()
+        shell: pwsh
+        run: |
+          $env:NODE_PATH = Join-Path $env:RUNNER_TEMP 'radar-qa/node_modules'
+          $env:STATS_QA_OUTPUT = Join-Path $env:RUNNER_TEMP 'radar-layout/stats'
+          $env:STATS_CHROMIUM = (Get-Command chrome.exe -ErrorAction SilentlyContinue).Source
+          if (-not $env:STATS_CHROMIUM) { $env:STATS_CHROMIUM = Join-Path $env:ProgramFiles 'Google/Chrome/Application/chrome.exe' }
+          node stats-check/tests/download-stats.cjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: catalog-browser-review
+          path: ${{ runner.temp }}/radar-layout/
+          if-no-files-found: warn
+          retention-days: 2
