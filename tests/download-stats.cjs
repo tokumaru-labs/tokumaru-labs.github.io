@@ -20,7 +20,9 @@ const fixture=()=>{const first=structuredClone(latest),last=structuredClone(late
  let browser,checks=0;const errors=[];
  const check=(value,message)=>{assert.ok(value,message);checks++;console.log('PASS',message)};
  try{
-  browser=await chromium.launch({executablePath:process.env.STATS_CHROMIUM||undefined,headless:true,args:['--no-sandbox','--single-process','--disable-dev-shm-usage']});
+  browser=await chromium.launch({executablePath:process.env.STATS_CHROMIUM||undefined,headless:true,
+    // Single-process mode crashes desktop Chrome on Windows. Keep it for the Linux fixture runner only.
+    args:process.platform==='linux'?['--no-sandbox','--single-process','--disable-dev-shm-usage']:[]});
   const page=await browser.newPage({viewport:{width:1280,height:900},acceptDownloads:true});page.on('pageerror',e=>errors.push(e.message));
   await page.clock.setFixedTime(new Date(TEST_NOW));
   let payload=initial,rawFailure=false;
@@ -34,6 +36,25 @@ const fixture=()=>{const first=structuredClone(latest),last=structuredClone(late
   check((await page.locator('#reference-rows').innerText()).includes('未記録'),'legacy snapshots label reference metrics unrecorded');
   check((await page.locator('#coverage').innerText()).includes('1 / 2作品'),'reference metrics do not enlarge product coverage');
   check((await page.locator('meta[name="robots"]').getAttribute('content'))==='noindex,nofollow,noarchive','unlisted page requests no indexing');
+  check((await page.locator('#gcm-current').innerText())==='未集計','old samples distinguish missing GCM data from zero');
+  check((await page.locator('#gcm-status').innerText()).includes('旧名分のみ'),'legacy-only sample is clear');
+  payload=fixture();
+  const windows=payload.snapshots.at(-1).products['toku-control'];
+  windows.assets.push({...windows.assets[0],id:102,name:'GCM-90-v0.8.0-win-x64.zip',version:'v0.8.0',count:2});
+  windows.total+=2;
+  await open();
+  check(await page.locator('#gcm-total').innerText()==='11回','ordinary ZIP includes both names');
+  check(await page.locator('#gcm-current').innerText()==='2回','GCM-90 subtotal');
+  check(await page.locator('#gcm-legacy').innerText()==='9回','legacy subtotal');
+  check((await page.locator('#gcm-status').innerText()).includes('v0.8.0'),'latest recorded version');
+  check((await page.locator('#product option').first().innerText()).startsWith('GCM-90'),'chart uses current name');
+  await page.locator('#gcm-versions summary').click();
+  check(await page.locator('#gcm-rows tr').count()===2,'release breakdown expands');
+  for(const width of [320,390,768,1280]){
+   await page.setViewportSize({width,height:900});
+   check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),width+'px expanded ZIP list fits');
+  }
+  payload=initial;await open();
   for(const width of [320,390,768,1280]){
    await page.setViewportSize({width,height:900});
    check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),width+'px no horizontal overflow');

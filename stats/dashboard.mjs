@@ -1,10 +1,41 @@
-import {DATA_URL,number,jst,validate,series,summary,csv} from './model.mjs';
+import {DATA_URL,number,jst,validate,series,summary,csv,windowsDownloads} from './model.mjs';
 const $=id=>document.getElementById(id);
 let data,products;
 const text=(node,value)=>{node.textContent=value;return node};
 const make=(tag,value)=>text(document.createElement(tag),value);
 const svg=(tag,attrs)=>{const el=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [key,value]of Object.entries(attrs))el.setAttribute(key,value);return el;};
 const formatDelta=value=>value===null?'—':`+${number(value)}`;
+
+// Keep the historical product names for CSV clients.
+const displayLabel = p => (p.label || p.name).replace(/^TOKU CONTROL\b/, 'GCM-90');
+
+function showWindows(sample) {
+  const counts = windowsDownloads(sample);
+  const available = counts !== null;
+  const fmt = n => n === null ? '未集計' : number(n)+'回';
+  $('gcm-90').hidden = false;
+  $('gcm-counts').hidden = $('gcm-versions').hidden = !available;
+  const body = $('gcm-rows');
+  body.replaceChildren();
+  if (!available) {
+    text($('gcm-status'), 'この記録では通常版 ZIP の内訳を確認できません。');
+    return;
+  }
+  const {total, current, legacy, releases} = counts;
+  const newest = releases[0];
+  const note = current === null
+    ? 'この記録は旧名分のみです。GCM-90 名義の集計を待っています。'
+    : '収録中の最新バージョン '+newest.version+' は '+fmt(newest.count)+'。累計に含みます。';
+  text($('gcm-status'), jst(sample.observed_at)+'（日本時間）時点。'+note);
+  text($('gcm-total'), fmt(total));
+  text($('gcm-current'), fmt(current));
+  text($('gcm-legacy'), fmt(legacy));
+  for (const row of releases) {
+    const tr = document.createElement('tr');
+    tr.append(make('td',row.version),make('td',row.name),make('td',fmt(row.count)));
+    body.append(tr);
+  }
+}
 
 function draw(rows,metric,color) {
   const container=$('chart');container.replaceChildren();
@@ -37,7 +68,7 @@ function render() {
   const all=series(data,product.id),result=summary(all,period);
   const rows=result.shown;
   text($('metric-description'),product.description||'公開配布ファイルの取得回数。利用者数・インストール数ではありません。');
-  text($('chart-summary'),metric==='total'?`${product.label||product.name} · 累計の推移`:`期間内に比較できる増分：${result.intervals?formatDelta(result.increase)+'回':'まだありません'}`);
+  text($('chart-summary'),metric==='total'?`${displayLabel(product)} · 累計の推移`:`期間内に比較できる増分：${result.intervals?formatDelta(result.increase)+'回':'まだありません'}`);
   text($('chart-note'),metric==='delta'?'各棒は前回の成功観測からの増分です。期間開始をまたぐ区間は、上の期間合計から除外します。':'各点は観測時点のGitHub累計です。欠測は線をつながず、空白にします。');
   draw(rows,metric,product.color);
   text($('insight'),result.intervals?`${result.intervals}区間を比較し、${number(result.increase)}回の増加を確認しました。${result.partial?'比較できない区間もあります。履歴の状態を確認してください。':'この件数だけで利用者数や増減の原因までは判断できません。'}`:'比較用の記録が揃ってから、増加数を表示します。初回の累計を、その日の増加数には数えません。');
@@ -53,6 +84,7 @@ async function init() {
     try {const res=await fetch(DATA_URL,{cache:'no-cache',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000)});if(!res.ok)throw Error('History unavailable');data=validate(await res.json());}
     catch {fallback=true;const res=await fetch('/stats/initial.json',{credentials:'omit',referrerPolicy:'no-referrer'});if(!res.ok)throw Error('Initial observation unavailable');data=validate(await res.json());}
     const first=data.snapshots[0],latest=data.snapshots.at(-1),age=Date.now()-Date.parse(latest.observed_at);
+    showWindows(latest);
     const distribution=products.filter(p=>!p.reference);
     const measured=distribution.map(p=>latest.products[p.id]).filter(p=>p?.status==='ok');
     text($('total'),measured.length?number(measured.reduce((n,p)=>n+p.total,0)):'—');text($('coverage'),`${measured.length} / ${distribution.length}作品を計測。参考指標・未取得分は合計に含みません。`);
@@ -60,8 +92,8 @@ async function init() {
     const warning=fallback?'自動更新データに接続できないため、保存済みの初回記録を表示しています。':age>48*3600000?'2日以上更新されていません。記録処理の実行状況を確認してください。':'最新の記録を表示しています。';
     text($('load-status'),warning);$('load-status').classList.toggle('warning',fallback||age>48*3600000);text($('freshness'),age>48*3600000?'更新の確認が必要です':'取得時点の件数です');
     for(const p of products) {
-      const option=make('option',p.label||p.name);option.value=p.id;$('product').append(option);
-      const rows=series(data,p.id),last=rows.at(-1),tr=document.createElement('tr'),name=document.createElement('td'),link=make('a',p.label||p.name);link.href=p.page;name.append(link);tr.append(name,make('td',number(last.total)),make('td',formatDelta(last.delta)),make('td',last.note));$(p.reference?'reference-rows':'product-rows').append(tr);
+      const option=make('option',displayLabel(p));option.value=p.id;$('product').append(option);
+      const rows=series(data,p.id),last=rows.at(-1),tr=document.createElement('tr'),name=document.createElement('td'),link=make('a',displayLabel(p));link.href=p.page;name.append(link);tr.append(name,make('td',number(last.total)),make('td',formatDelta(last.delta)),make('td',last.note));$(p.reference?'reference-rows':'product-rows').append(tr);
     }
     $('reference-panel').hidden=!products.some(p=>p.reference);
     for(const id of ['overview','analysis','products-panel','history-panel'])$(id).hidden=false;

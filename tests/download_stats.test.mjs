@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {series,summary,validate,csv} from '../stats/model.mjs';
+import {series,summary,validate,csv,windowsDownloads} from '../stats/model.mjs';
 const asset=(id,count,created='2026-10-01T00:00:00Z')=>({id,count,created_at:created});
 const sample=(day,assets,status='ok')=>({observed_at:`2026-10-${day}T15:17:00Z`,products:{p:{status,total:status==='ok'?assets.reduce((n,a)=>n+a.count,0):null,assets}}});
 const history=(...snapshots)=>({schema:1,snapshots});
@@ -55,4 +55,51 @@ test('CSV keeps legacy columns and separates reference identity, meaning and unr
   assert.equal(references.filter(line=>line.includes('"","","","not_recorded"')).length,2);
   assert.ok(references.some(line=>line.includes('"2","","","ok"')&&line.includes('"toku-control-update","reference"')&&line.includes('更新成功数ではなく')));
   assert.ok(references.some(line=>line.includes('"1","","","ok"')&&line.includes('"toku-control-portable","reference"')&&line.includes('加算しません')));
+});
+
+function windowsSample(day, assets) {
+  const snapshot=sample(day,assets);
+  snapshot.products['toku-control']=snapshot.products.p;
+  delete snapshot.products.p;
+  return snapshot;
+}
+const zip=(id,name,count)=>({...asset(id,count),name:name+'-win-x64.zip'});
+
+test('GCM-90 counts only ordinary ZIPs including legacy, with numeric versions first',()=>{
+  const s=windowsSample(25,[
+    zip(7,'GCM-90-v0.8.0',2),zip(8,'GCM-90-v0.10.0',0),
+    zip(12,'TOKU-CONTROL-v0.7.0',5),zip(14,'GCM-90-v0.7.1',4)]);
+  s.products['toku-control-update']={status:'ok',total:200,assets:[asset(15,200)]};
+  s.products['toku-control-portable']={status:'ok',total:100,assets:[asset(16,100)]};
+  const before=structuredClone(s);
+  const result=windowsDownloads(s);
+  assert.equal(result.total,11);
+  assert.equal(result.current,6);
+  assert.equal(result.legacy,5);
+  assert.deepEqual(result.releases.map(r=>[r.version,r.count]),
+    [['v0.10.0',0],['v0.8.0',2],['v0.7.1',4],['v0.7.0',5]]);
+  assert.deepEqual(s,before);
+});
+
+test('missing, historical, unknown and observed zero downloads stay distinct',()=>{
+  assert.equal(windowsDownloads({products:{}}),null);
+  assert.equal(windowsDownloads({products:{'toku-control':{status:'unavailable',total:null}}}),null);
+  assert.equal(windowsDownloads(windowsSample(24,[asset(2,3)])),null);
+  const old=windowsDownloads(windowsSample(24,[zip(1,'TOKU-CONTROL-v0.7.0',5)]));
+  assert.equal(old.current,null);
+  assert.equal(old.legacy,5);
+  const empty=windowsDownloads(windowsSample(25,[zip(3,'GCM-90-v0.8.0',0)]));
+  assert.equal(empty.current,0);
+  assert.equal(empty.legacy,null);
+});
+
+test('first inclusion of previously missed GCM ZIPs is not a daily gain',()=>{
+  const old=zip(1,'TOKU-CONTROL-v0.7.0',5);
+  const added=count=>zip(2,'GCM-90-v0.7.1',count);
+  const data=validate(history(windowsSample(24,[old]),windowsSample(25,[old,added(4)]),
+    windowsSample(26,[old,added(5)])));
+  const rows=series(data,'toku-control');
+  assert.deepEqual(rows.map(r=>r.total),[5,9,10]);
+  assert.deepEqual(rows.map(r=>r.delta),[null,null,1]);
+  assert.equal(summary(rows,'all').increase,1);
 });
