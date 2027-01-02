@@ -5,9 +5,9 @@
     "sha256": "3207fd100a437d19dc6d29154c951cddbd13b03f3947916b0b45f10ac53e8a5b"
   },
   "index.html": {
-    "lastmod": "2026-12-30",
-    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
-    "sha256": "32344aa0ab8de96bc82a9d54e283d2d24d1902020f82da7c215a111d8cec04f9"
+    "lastmod": "2027-01-02",
+    "reason": "Reconcile the dated contributions section with the current catalog while keeping product links unchanged.",
+    "sha256": "4aac404b50d7a2049eb61c45861a8c341191ee4b15f52b5d6ed7ee44e4ab153a"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2026-12-23",
@@ -15,9 +15,9 @@
     "sha256": "7bf378b7b4d38e3091c8b264645717b49c42b5f481b5f91775420dc911fa9308"
   },
   "ja/index.html": {
-    "lastmod": "2026-12-30",
-    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
-    "sha256": "66fe983bd237a213c056d5a0633caed18ee83a8e0f792a0715186c1bd491daaf"
+    "lastmod": "2027-01-02",
+    "reason": "Reconcile the dated contributions section with the current catalog while keeping product links unchanged.",
+    "sha256": "51c39320d3b11dc82122d28904b817b09e0be5211ed35bc9abc9c0d55a42724d"
   },
   "ja/mark-selected-read/index.html": {
     "lastmod": "2026-12-26",
