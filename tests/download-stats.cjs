@@ -20,7 +20,9 @@ const fixture=()=>{const first=structuredClone(latest),last=structuredClone(late
  let browser,checks=0;const errors=[];
  const check=(value,message)=>{assert.ok(value,message);checks++;console.log('PASS',message)};
  try{
-  browser=await chromium.launch({executablePath:process.env.STATS_CHROMIUM||undefined,headless:true,args:['--no-sandbox','--single-process','--disable-dev-shm-usage']});
+  browser=await chromium.launch({executablePath:process.env.STATS_CHROMIUM||undefined,headless:true,
+    // Single-process mode crashes desktop Chrome on Windows. Keep it for the Linux fixture runner only.
+    args:process.platform==='linux'?['--no-sandbox','--single-process','--disable-dev-shm-usage']:[]});
   const page=await browser.newPage({viewport:{width:1280,height:900},acceptDownloads:true});page.on('pageerror',e=>errors.push(e.message));
   await page.clock.setFixedTime(new Date(TEST_NOW));
   let payload=initial,rawFailure=false;
