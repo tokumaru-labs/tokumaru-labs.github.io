@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GCM-90 | Free dual-pane file manager for Windows</title>
-<meta name="description" content="Drag to select and copy or move files in GCM-90, a free dual-pane file manager for Windows. Skip name conflicts or save both files without overwriting.">
+<meta name="description" content="See which folders use the most space with DISK RADAR in GCM-90, a free Windows app. Organize files in two panes and keep both files when names match.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/toku-control/">
@@ -15,12 +15,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
 <meta property="og:title" content="GCM-90 | Free dual-pane file manager for Windows">
-<meta property="og:description" content="Drag to select and copy or move files in GCM-90, a free dual-pane file manager for Windows. Skip name conflicts or save both files without overwriting.">
+<meta property="og:description" content="See which folders use the most space with DISK RADAR in GCM-90, a free Windows app. Organize files in two panes and keep both files when names match.">
 <meta property="og:url" content="https://tokumaru-labs.github.io/toku-control/">
-<meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/toku-control/file-deck-drag.png">
-<meta property="og:image:width" content="1140">
-<meta property="og:image:height" content="720">
-<meta property="og:image:alt" content="Multiple files selected by dragging up from the empty space in the left pane of GCM-90 FILE DECK">
+<meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/toku-control/disk-radar-en.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="666">
+<meta property="og:image:alt" content="GCM-90 DISK RADAR demo with six color-coded groups of towers. Games is highlighted in cyan at 144 GB, 36% of the total.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/site.css">
 <style>.control-page code{overflow-wrap:anywhere}.control-page .shot{width:100%;height:auto}.control-page .conflict-shot{max-width:540px;margin-inline:auto}</style>
@@ -29,9 +29,11 @@
   "@type": "SoftwareApplication",
   "name": "GCM-90",
   "alternateName": "Toku Control",
-  "description": "Drag to select and copy or move files in GCM-90, a free dual-pane file manager for Windows. Skip name conflicts or save both files without overwriting.",
-  "image": "https://tokumaru-labs.github.io/assets/products/toku-control/file-deck-drag.png",
+  "description": "See which folders use the most space with DISK RADAR in GCM-90, a free Windows app. Organize files in two panes and keep both files when names match.",
+  "image": "https://tokumaru-labs.github.io/assets/products/toku-control/disk-radar-en.png",
   "screenshot": [
+    "https://tokumaru-labs.github.io/assets/products/toku-control/disk-radar-en.png",
+    "https://tokumaru-labs.github.io/assets/products/toku-control/disk-deck.png",
     "https://tokumaru-labs.github.io/assets/products/toku-control/file-deck-drag.png",
     "https://tokumaru-labs.github.io/assets/products/toku-control/file-deck-conflict.png"
   ],
@@ -55,7 +57,7 @@
     "name": "Tokumaru Labs"
   },
   "url": "https://tokumaru-labs.github.io/toku-control/",
-  "dateModified": "2026-12-30"
+  "dateModified": "2027-01-02"
 }</script>
 </head>
 <body>
@@ -64,13 +66,26 @@
 <main id="main"><article class="wrap wrap--wide control-page">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Tokumaru Labs</a> / GCM-90</nav>
 <div class="seg" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-<header class="site-head"><p class="brand">GCM-90</p><h1 class="guide-title">Manage files side by side<br>on Windows.</h1><p class="tagline">Windows app · v0.9.0 · Free · Formerly Toku Control</p></header>
-<p class="lead">Drag to select a group of files in FILE DECK. If the other folder already has a file with the same name, you can keep both. The same retro console puts audio controls, a clock and live system meters within reach.</p>
-<div class="page-actions"><a class="btn btn--primary" href="https://github.com/tokumaru-labs/toku-control/releases/download/v0.9.0/GCM-90-v0.9.0-win-x64.zip">Download for Windows (ZIP)</a><a class="btn" href="#how-to">How to start</a></div>
-<p class="meta">Windows x64 · About 82 MB · .NET included · Tested on Windows 11</p><p class="lang-note">This release is unsigned. Windows may show an unknown-publisher warning. Download from a source you trust. No installer or account is required. General controls run without administrator privileges; Globe needs Security-log read permission. Optional administrator launches for supported tools use Windows UAC.</p>
+<div class="control-intro">
+  <div>
+    <header class="site-head"><p class="brand">GCM-90</p><h1 class="guide-title">See what’s taking up space.</h1><p class="tagline">Windows app · v0.9.0 · Free · Formerly Toku Control</p></header>
+    <p class="lead">Taller buildings mark larger folders. Match their colors to the rings in DISK RADAR to see each folder’s share. Then copy or move files side by side in FILE DECK.</p>
+  </div>
+  <figure class="product-figure">
+    <a href="/assets/products/toku-control/disk-radar-en.png"><img class="shot" src="/assets/products/toku-control/disk-radar-en.png" width="1024" height="666" fetchpriority="high" decoding="async" alt="GCM-90 DISK RADAR demo with six color-coded groups of towers. Games is highlighted in cyan at 144 GB, 36% of the total."></a>
+    <figcaption>In this v0.9.0 demo, Games takes up 144 GB of 400 GB. The cyan section of the inner ring shows its 36% share.</figcaption>
+  </figure>
+  <div>
+    <div class="page-actions"><a class="btn btn--primary" href="https://github.com/tokumaru-labs/toku-control/releases/download/v0.9.0/GCM-90-v0.9.0-win-x64.zip">Download for Windows (ZIP)</a><a class="btn" href="#how-to">How to start</a></div>
+    <p class="meta">Windows x64 · About 82 MB · .NET included · Tested on Windows 11</p>
+  </div>
+</div>
+<p class="lang-note">This release is unsigned. Windows may show an unknown-publisher warning. Download from a source you trust. No installer or account is required. General controls run without administrator privileges; Globe needs Security-log read permission. Optional administrator launches for supported tools use Windows UAC.</p>
+<h2 id="disk-radar">Compare folders in DISK RADAR</h2>
+<p>Open <strong>+ DISK DECK</strong>, choose <strong>EXPLORE DEMO</strong>, then select <strong>RADAR</strong>. Point to a tower to highlight the matching segment. The inner ring shows folders. The colored segments on the outer ring show up to six of the largest subfolders in each one.</p>
 <h2 id="file-deck">Copy or move multiple files in FILE DECK</h2>
 <p>Open <strong>+ FILE DECK</strong> and choose the source and destination folders in separate panes. Drag up or down from a file, or start in the empty space below the list and drag upward.</p>
-<figure class="product-figure"><a href="/assets/products/toku-control/file-deck-drag.png"><img class="shot" src="/assets/products/toku-control/file-deck-drag.png" width="1140" height="720" decoding="async" alt="Multiple files selected by dragging up from the empty space in the left pane of GCM-90 FILE DECK"></a><figcaption>Release the mouse, check the selection count and destination, then choose F5 Copy or F6 Move at the bottom. Moves work within the same drive.</figcaption></figure>
+<figure class="product-figure"><a href="/assets/products/toku-control/file-deck-drag.png"><img class="shot" src="/assets/products/toku-control/file-deck-drag.png" width="1140" height="720" loading="lazy" decoding="async" alt="Multiple files selected by dragging up from the empty space in the left pane of GCM-90 FILE DECK"></a><figcaption>Release the mouse, check the selection count and destination, then choose F5 Copy or F6 Move at the bottom. Moves work within the same drive.</figcaption></figure>
 <h3 id="name-conflicts">Skip a name conflict or keep both files</h3>
 <p>Choose <strong>Skip</strong> to leave the source file in place. Choose <strong>Save as</strong> to keep both files. Accept a numbered name such as <code>11_1 (2).txt</code> or type your own.</p>
 <figure class="product-figure conflict-shot"><a href="/assets/products/toku-control/file-deck-conflict.png"><img class="shot" src="/assets/products/toku-control/file-deck-conflict.png" width="540" height="243" loading="lazy" decoding="async" alt="The FILE DECK name conflict dialog in Japanese with a suggested filename, Skip, Save as and Cancel batch"></a><figcaption>Apply the choice to the remaining conflicts to skip them all or automatically number each new file. Choose <strong>Cancel batch</strong> at any prompt to leave all files in place.</figcaption></figure>

@@ -323,6 +323,39 @@ img { max-width: 100%; height: auto; }
   .product-group--themes .pcard--mail .pcard__media img { position: absolute; inset: 0; }
 }
 
+/* Preserve the full DISK RADAR window, including its outer ring, in every catalog theme. */
+#toku-control .pcard__media {
+  display: flex;
+  align-items: center;
+  aspect-ratio: auto;
+  background: #03070b;
+}
+#toku-control .pcard__media img { height: auto; object-fit: contain; }
+#toku-control .pcard__media:focus-visible { outline-offset: -4px; }
+#toku-control .meta { color: var(--soft, var(--ink-soft)); }
+@media (max-width: 900px) {
+  #toku-control.pcard { display: flex; }
+  #toku-control .pcard__media { border-right: 0; }
+}
+@media (min-width: 901px) {
+  #toku-control.pcard { display: grid; }
+  #toku-control .pcard__body { justify-content: center; }
+  #toku-control .pcard__actions { margin-top: 0; }
+}
+
+.control-intro .guide-title { font-size: clamp(1.55rem, 3vw, 2.2rem); text-wrap: balance; }
+.control-intro .product-figure { margin: 16px 0; }
+.control-intro .page-actions { margin: 0 0 12px; }
+@media (min-width: 901px) {
+  .control-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    column-gap: 32px;
+    align-items: center;
+  }
+  .control-intro .product-figure { grid-column: 2; grid-row: 1 / 3; margin: 0; }
+}
+
 /* ---------- abstract product visuals (no screenshot) ---------- */
 .visual {
   width: 100%;
