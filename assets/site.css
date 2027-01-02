@@ -346,6 +346,13 @@ img { max-width: 100%; height: auto; }
 .control-intro .guide-title { font-size: clamp(1.55rem, 3vw, 2.2rem); text-wrap: balance; }
 .control-intro .product-figure { margin: 16px 0; }
 .control-intro .page-actions { margin: 0 0 12px; }
+.city-growth { display: grid; gap: 16px; margin: 22px 0; }
+.city-growth .product-figure { margin: 0; min-width: 0; }
+.city-growth a { display: block; }
+.city-growth img { width: 100%; height: auto; }
+@media (min-width: 620px) {
+  .city-growth { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (min-width: 901px) {
   .control-intro {
     display: grid;
