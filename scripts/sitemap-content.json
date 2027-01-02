@@ -11,8 +11,8 @@
   },
   "index.html": {
     "lastmod": "2027-01-02",
-    "reason": "Show the localized GCM-90 v0.9.0 DISK RADAR demo on the updated homepages and product guides.",
-    "sha256": "1d88489d033107a884d4910cf14e7b62a17f68cf9971698e216b4318a1a1689c"
+    "reason": "Publish GCM-90 v0.10.0 with BYTE CITY LIVE, bilingual screenshots and new Windows downloads.",
+    "sha256": "1001ff7dadd5460e5bc610a001ec6ddb16542bfd6b5a90d256abd936e7487e0f"
   },
   "ja/arcade-counter-timer/index.html": {
     "lastmod": "2027-01-02",
@@ -26,8 +26,8 @@
   },
   "ja/index.html": {
     "lastmod": "2027-01-02",
-    "reason": "Show the localized GCM-90 v0.9.0 DISK RADAR demo on the updated homepages and product guides.",
-    "sha256": "3b49df2c6b46ae84d20c1d9e3a3f85d1f421f0928ce1990f7e93e8e528ae8226"
+    "reason": "Publish GCM-90 v0.10.0 with BYTE CITY LIVE, bilingual screenshots and new Windows downloads.",
+    "sha256": "904c793f888aa276710377d56506ce869b0e9306977e6ac11b5ee941a2863c3b"
   },
   "ja/mark-selected-read/index.html": {
     "lastmod": "2026-12-26",
@@ -56,8 +56,8 @@
   },
   "ja/toku-control/index.html": {
     "lastmod": "2027-01-02",
-    "reason": "Show the localized GCM-90 v0.9.0 DISK RADAR demo on the updated homepages and product guides.",
-    "sha256": "54849d68b4153e3a3dd19d80c01cbc3b40f3b4463301bb2439bb35ee5c897546"
+    "reason": "Publish GCM-90 v0.10.0 with BYTE CITY LIVE, bilingual screenshots and new Windows downloads.",
+    "sha256": "7e7fdb84644baf6829979ca48c9358b4e91d885e19513c3fb00118f729a5f95d"
   },
   "ja/transcript-sidecar/index.html": {
     "lastmod": "2027-01-02",
@@ -106,8 +106,8 @@
   },
   "toku-control/index.html": {
     "lastmod": "2027-01-02",
-    "reason": "Show the localized GCM-90 v0.9.0 DISK RADAR demo on the updated homepages and product guides.",
-    "sha256": "ec88e6c6374095af5cdb1eebd409c00efeb91e6f79bfb03b160c29ab3bb53ff5"
+    "reason": "Publish GCM-90 v0.10.0 with BYTE CITY LIVE, bilingual screenshots and new Windows downloads.",
+    "sha256": "c4228f66f052be217eacc6fcc1121ec9316fc02b126935ebb06afc599c2d71e9"
   },
   "transcript-sidecar/index.html": {
     "lastmod": "2027-01-02",
