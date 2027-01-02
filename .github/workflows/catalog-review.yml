@@ -50,6 +50,7 @@ jobs:
                  await page.goto(mode==='home'?home:guide);
                  const parent=page.locator(mode==='home'?'#toku-control':'.control-intro');
                  const img=parent.locator('img');
+                 await img.scrollIntoViewIfNeeded();
                  await img.evaluate(e=>e.decode());
                  assert.equal(await img.getAttribute('src'),pic);
                  assert.equal(await parent.locator('a:has(img)').getAttribute('href'),mode==='home'?new URL(guide).pathname:pic);
@@ -103,6 +104,7 @@ jobs:
                const card=page.locator('article:has(a.chrome-samples)');
                const ids=['nhmedpgoaajadlkaeaicadpoigmadgno','beojajgnobiaklkccnjlnpndbdcbebke'];
                for(const mode of ['win95','arcade','bbs','gallery']){
+                 console.log('Theme',lang,mode);
                  const detail=mode==='gallery';
                  if(!detail){
                    await page.locator('.retro-theme-button[data-theme-choice="'+mode+'"]').click();
@@ -115,7 +117,8 @@ jobs:
                  const imgs=scope.locator('img');
                  assert.equal(await imgs.count(),2);
                  for(let i=0;i<2;i++){
-                   await imgs.nth(i).evaluate(el=>el.decode());
+                   await imgs.nth(i).scrollIntoViewIfNeeded();
+                   await imgs.nth(i).evaluate(el=>Promise.race([el.decode(),new Promise((_,reject)=>setTimeout(()=>reject(Error(el.src)),8000))]));
                    const button=scope.locator('a[href$="'+ids[i]+'"]');
                    assert.equal(await button.count(),1);
                    if(detail)assert.equal(await imgs.nth(i).evaluate(el=>el.closest('a').href===el.src),true);
@@ -140,6 +143,7 @@ jobs:
                  }
                }
                for(const slug of ['nagamaru-capture','transcript-sidecar','arcade-counter-timer','progress-sidecar','midnight-cockpit']){
+                 console.log('Guide',lang,slug);
                  await page.goto(home+slug+'/');
                  const data=await page.evaluate(()=>JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent));
                  assert.ok(await page.locator('a[href="'+data.installUrl+'"]').count());
@@ -156,6 +160,7 @@ jobs:
              fs.writeFileSync(path.join(dir,'layout.json'),JSON.stringify({report,errors}));
              await browser.close();
            }
+           if(errors.length) console.log(JSON.stringify(errors.slice(0,4)));
            console.log(report.length+' checks, '+errors.length+' issues');
            assert.deepEqual(errors,[]);
           })().catch(e=>{console.error(e);process.exitCode=1});
