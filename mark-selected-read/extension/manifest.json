@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "description": "__MSG_extensionDescription__",
+  "default_locale": "en",
+  "version": "1.0.0",
+  "author": "Tokumaru Labs",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{8f52ad02-4a04-44b9-90b7-c9183970bb33}",
+      "strict_min_version": "140.0"
+    }
+  },
+  "permissions": ["messagesRead", "messagesUpdate"],
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; object-src 'none'; connect-src 'none'"
+  },
+  "icons": {
+    "32": "icon.svg",
+    "64": "icon.svg",
+    "128": "icon.svg"
+  },
+  "action": {
+    "default_title": "__MSG_buttonTitle__",
+    "default_label": "__MSG_buttonLabel__",
+    "default_icon": "icon.svg",
+    "allowed_spaces": ["mail"],
+    "default_windows": ["normal"]
+  },
+  "background": {
+    "scripts": ["mark-read.js"]
+  }
+}

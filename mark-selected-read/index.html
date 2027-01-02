@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mark Selected Read for Thunderbird · Tokumaru Labs</title>
+<meta name="description" content="Mark only the unread messages in your Thunderbird selection as read. Try the button on a sample inbox, then download the free extension.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0a2244">
+<link rel="canonical" href="https://tokumaru-labs.github.io/mark-selected-read/">
+<link rel="alternate" hreflang="en" href="https://tokumaru-labs.github.io/mark-selected-read/">
+<link rel="alternate" hreflang="ja" href="https://tokumaru-labs.github.io/ja/mark-selected-read/">
+<link rel="icon" type="image/svg+xml" href="/mark-selected-read/extension/icon.svg">
+<meta property="og:title" content="Mark Selected Read for Thunderbird · Tokumaru Labs">
+<meta property="og:description" content="Mark only the unread messages in your Thunderbird selection as read. Try the button on a sample inbox, then download the free extension.">
+<meta property="og:url" content="https://tokumaru-labs.github.io/mark-selected-read/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tokumaru Labs">
+<meta property="og:image" content="https://tokumaru-labs.github.io/assets/products/mark-selected-read/preview-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/mark-selected-read/reader.css">
+<script src="/mark-selected-read/demo.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Mark Selected Read",
+  "applicationCategory": "CommunicationApplication",
+  "operatingSystem": "Windows, macOS, Linux",
+  "softwareVersion": "1.0.0",
+  "softwareRequirements": "Thunderbird 140+",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://tokumaru-labs.github.io/mark-selected-read/",
+  "image": "https://tokumaru-labs.github.io/assets/products/mark-selected-read/preview-en.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Tokumaru Labs"
+  }
+}
+</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="mast"><div class="shell">
+  <a class="studio" href="/"><img src="/mark-selected-read/extension/icon.svg" width="36" height="36" alt="">Tokumaru Labs</a>
+  <nav aria-label="Main navigation">
+    <a href="/#thunderbird-extensions">Products</a>
+    <a href="/ja/mark-selected-read/" hreflang="ja" lang="ja">日本語</a>
+  </nav>
+</div></header>
+<main id="main">
+  <section class="deck"><div class="shell columns">
+    <div class="intro">
+      <p class="eyebrow">THUNDERBIRD 140+　/　v1.0.0</p>
+      <h1>Mark Selected<br><em>Read</em></h1>
+      <p class="lead">Pick the notices you’ve already understood from the subject line. One click marks them as read, even in a mixed selection. Read messages stay read.</p>
+      <div class="links">
+        <a class="get" download href="/downloads/mark-selected-read-1.0.0.xpi"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13m-6-6 6 6 6-6M4 16v5h16v-5"/></svg>Download free XPI</a>
+        <a href="#install">How to install ↓</a>
+      </div>
+    </div>
+    <div class="try" id="try" hidden>
+      <div class="demo-title"><h2>Try the sample inbox</h2><button id="reset" type="button">↺ Reset</button></div>
+      <div class="inbox">
+        <div class="bar"><button type="button" id="mark"><img alt="" width="24" height="24" src="/mark-selected-read/extension/icon.svg">Mark as Read</button><span id="count"></span></div>
+        <div class="letters">
+          <label><input type="checkbox" checked><span class="text"><b>Sky Books</b><span>Your book is ready for pickup</span></span><span class="state"></span></label>
+          <label><input type="checkbox" checked><span class="text"><b>Harbor Gallery</b><span>Exhibits this week</span></span><span class="state"></span></label>
+          <label><input type="checkbox"><span class="text"><b>Sunday Cycling</b><span>Our next meeting point</span></span><span class="state"></span></label>
+          <label><input type="checkbox"><span class="text"><b>Night Sky</b><span>Tonight’s meteor shower</span></span><span class="state"></span></label>
+        </div>
+        <p role="status" id="result"></p>
+      </div>
+      <small>This demo runs locally and never connects to your email.</small>
+    </div>
+    <noscript><img src="/assets/products/mark-selected-read/preview-en.png" width="1600" height="1200" alt="Toolbar button with two messages selected"></noscript>
+  </div></section>
+  <div class="shell guide">
+    <section id="install"><h2>Add to Thunderbird</h2>
+      <ol>
+        <li>Download the XPI file using the button above.</li>
+        <li>Open <b>☰ → Add-ons and Themes</b> in Thunderbird desktop.</li>
+        <li>Open the gear menu, choose <b>Install Add-on From File…</b>, select the XPI, and review the permissions before installing.</li>
+      </ol>
+      <p>Select messages in the mail list and click <b>Mark as Read</b>. Right-click the toolbar and choose <b>Customize</b> to move the button. Disable the add-on under <b>Extensions</b> to remove it.</p>
+    </section>
+    <div class="notes">
+      <section><h2>Selection and feedback</h2>
+        <p>A collapsed thread may include replies. Expand it to select a single message. In an unread view, you may need to refresh the filter to hide newly read rows.</p>
+        <p class="key">✓ Read　 – No selection　 ! Some or all updates failed</p>
+      </section>
+      <section id="privacy"><h2>Permissions and privacy</h2>
+        <p>Thunderbird grants broad access to read mail and change properties and tags. This extension uses only the IDs and read flags of selected messages when clicked, and sets unread messages to read.</p>
+        <p>It does not fetch bodies or attachments, store data, collect it or send it elsewhere. Thunderbird may sync read status with your mail server.</p>
+      </section>
+    </div>
+  </div>
+</main>
+<footer><div class="shell">
+  <a href="/thunderbird-themes/">Thunderbird Themes ↗</a>
+  <a href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/tree/main/mark-selected-read">GitHub · MIT</a>
+  <a href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/issues">Support</a>
+</div></footer>
+</body>
+</html>

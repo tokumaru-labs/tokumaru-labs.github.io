@@ -1,0 +1,9 @@
+{
+  "extensionName": { "message": "選択メールを既読にする" },
+  "extensionDescription": { "message": "一覧で選んだメールだけをワンクリックで既読にします。複数選択に対応し、既読のメールはそのままにします。" },
+  "buttonLabel": { "message": "既読にする" },
+  "buttonTitle": { "message": "一覧で選択したメールを既読にします" },
+  "noSelection": { "message": "メール一覧で対象を選択してください" },
+  "success": { "message": "選択したメールはすべて既読です" },
+  "failure": { "message": "一部または全部を既読にできませんでした。選択内容を確認して再度お試しください。" }
+}

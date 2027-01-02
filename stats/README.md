@@ -7,9 +7,11 @@ can view it; source and history are public too.
 
 ## What is measured
 
-- TOKU CONTROL: stable published release assets matching the original Windows ZIP
-  pattern. The `toku-control` ID, CSV product name, asset filter, and history stay
-  unchanged. The dashboard labels this series as 通常ZIP.
+- The 通常ZIP series counts stable Windows releases under both file names,
+  `TOKU-CONTROL-v<version>-win-x64.zip` and `GCM-90-v<version>-win-x64.zip`.
+  The `toku-control` ID, CSV product name and earlier snapshots stay unchanged.
+  When older GCM-90 assets first appear, the dashboard treats the interval
+  as incomparable and uses the new total as the baseline for the next interval.
 - Two separate **reference** series cover the additional v0.3.0 distribution paths:
   `toku-control-portable` matches exactly `TokuControl-win-Portable.zip`, and
   `toku-control-update` matches `TokuControl-<version>-full.nupkg`.

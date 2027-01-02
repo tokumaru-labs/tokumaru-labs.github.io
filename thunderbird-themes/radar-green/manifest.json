@@ -1,0 +1,85 @@
+{
+  "manifest_version": 2,
+  "name": "Tokumaru Radar Green",
+  "version": "1.1.0",
+  "author": "Tokumaru Labs",
+  "description": "__MSG_description__",
+  "default_locale": "en",
+  "homepage_url": "https://tokumaru-labs.github.io/thunderbird-themes/#radar-green",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "radar-green@tokumaru-labs.github.io",
+      "strict_min_version": "140.0",
+      "strict_max_version": "162.*"
+    }
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": "#0B150B",
+      "frame_inactive": "#182014",
+      "tab_background_text": "#D4EBC6",
+      "tab_background_separator": "#415936",
+      "tab_selected": "#101D10",
+      "tab_text": "#D4EBC6",
+      "tab_line": "#FFBF6F",
+      "tab_loading": "#ABED92",
+      "toolbar": "#22341D",
+      "toolbar_text": "#D4EBC6",
+      "toolbar_top_separator": "#415936",
+      "toolbar_bottom_separator": "#415936",
+      "toolbar_vertical_separator": "#415936",
+      "toolbar_field": "#101D10",
+      "toolbar_field_text": "#D4EBC6",
+      "toolbar_field_border": "#91AC7D",
+      "toolbar_field_focus": "#101D10",
+      "toolbar_field_text_focus": "#D4EBC6",
+      "toolbar_field_border_focus": "#ABED92",
+      "toolbar_field_highlight": "#ABED92",
+      "toolbar_field_highlight_text": "#0B150B",
+      "icons": "#ABED92",
+      "icons_attention": "#FFBF6F",
+      "button_background_hover": "#2D4727",
+      "button_background_active": "#365C34",
+      "popup": "#101D10",
+      "popup_text": "#D4EBC6",
+      "popup_border": "#415936",
+      "popup_highlight": "#365C34",
+      "popup_highlight_text": "#F0FFDD",
+      "sidebar": "#182C19",
+      "sidebar_border": "#415936",
+      "sidebar_text": "#D4EBC6",
+      "sidebar_highlight": "#365C34",
+      "sidebar_highlight_text": "#F0FFDD",
+      "sidebar_highlight_border": "#ABED92",
+      "tl_list": "#101B10",
+      "tl_text": "#C5DFB5",
+      "tl_unread": "#3B331B",
+      "tl_unread_text": "#FFD08A",
+      "tl_dot": "#FFC16D",
+      "tl_flag": "#BBEE97",
+      "tl_card": "#192818",
+      "tl_rule": "#415936",
+      "tl_header": "#101D10"
+    },
+    "properties": {
+      "color_scheme": "dark"
+    }
+  },
+  "theme_experiment": {
+    "stylesheet": "inbox.css",
+    "colors": {
+      "tl_list": "--tl-list",
+      "tl_text": "--tl-text",
+      "tl_unread": "--tl-unread",
+      "tl_unread_text": "--tl-unread-text",
+      "tl_dot": "--tl-dot",
+      "tl_flag": "--tl-flag",
+      "tl_card": "--tl-card",
+      "tl_rule": "--tl-rule",
+      "tl_header": "--tl-header"
+    }
+  }
+}

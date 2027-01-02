@@ -1,0 +1,9 @@
+{
+  "extensionName": { "message": "Mark Selected Read" },
+  "extensionDescription": { "message": "Mark selected messages as read in one click. Works with multiple selections and leaves already-read messages alone." },
+  "buttonLabel": { "message": "Mark as Read" },
+  "buttonTitle": { "message": "Mark the selected messages as read" },
+  "noSelection": { "message": "Select one or more messages in the message list" },
+  "success": { "message": "All selected messages are read" },
+  "failure": { "message": "Some or all messages could not be marked as read. Check the selection and try again." }
+}

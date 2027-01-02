@@ -28,6 +28,10 @@ jobs:
         id: python
         with:
           python-version: "3.12"
+      - name: Check retro UI and browser test JavaScript syntax
+        run: |
+          node --check assets/retro-theme.js
+          node --check tests/after-hours.cjs
       - name: Test the validator against valid and broken fixtures
         run: |
           if python -m unittest discover -s tests -p 'test_validate_site.py' -v; then
@@ -36,6 +40,10 @@ jobs:
             printf 'Validator regression tests: **FAIL**. See step log for individual cases.\n' >> "$GITHUB_STEP_SUMMARY"
             exit 1
           fi
+      - name: Check Thunderbird theme archives, palette contrast and download links
+        run: |
+          node --check thunderbird-themes/preview.js
+          python -B -m unittest discover -s tests -p 'test_thunderbird_themes.py' -v
       - name: Test download history and release safeguards
         run: python -B -m unittest discover -s tests -p 'test_download_stats.py' -v
       - name: Test sitemap content review safeguards

@@ -1,72 +1,112 @@
 {
   "arcade-counter-timer/index.html": {
-    "lastmod": "2026-10-27",
-    "reason": "Initial audit: latest page content update in fd39da9c09299a37104a9d2919464c706d30a218",
-    "sha256": "df8eedb9332c841c1404a304ecca336223bc5a87ff65bcd12670b7b53e2fa5c7"
+    "lastmod": "2026-12-23",
+    "reason": "Refresh Arcade Counter Timer for v0.4.0 with six interactive theme previews, optional ticking, medals and local records.",
+    "sha256": "3207fd100a437d19dc6d29154c951cddbd13b03f3947916b0b45f10ac53e8a5b"
   },
   "index.html": {
-    "lastmod": "2026-11-27",
-    "reason": "Add verified founder contributions, dated PEqualNP records and scoped localization history.",
-    "sha256": "47327272ac3bda9b1a4f80e3dcc106fb63f8cb4b08326247320e6d0c56f5405d"
+    "lastmod": "2027-01-02",
+    "reason": "Reconcile the dated contributions section with the current catalog while keeping product links unchanged.",
+    "sha256": "4aac404b50d7a2049eb61c45861a8c341191ee4b15f52b5d6ed7ee44e4ab153a"
   },
   "ja/arcade-counter-timer/index.html": {
-    "lastmod": "2026-10-27",
-    "reason": "Initial audit: latest page content update in fd39da9c09299a37104a9d2919464c706d30a218",
-    "sha256": "882775270092efe3f5c5a713584eaac2b39d76ba6ab1ccb3a2ef214a1a8ce4e3"
+    "lastmod": "2026-12-23",
+    "reason": "Refresh Arcade Counter Timer for v0.4.0 with six interactive theme previews, optional ticking, medals and local records.",
+    "sha256": "7bf378b7b4d38e3091c8b264645717b49c42b5f481b5f91775420dc911fa9308"
   },
   "ja/index.html": {
-    "lastmod": "2026-11-27",
-    "reason": "Add verified founder contributions, dated PEqualNP records and scoped localization history.",
-    "sha256": "e9d1319dba7b988753d346b42bc38eb941b17c3f2206d9645fc5bb912d7c4124"
+    "lastmod": "2027-01-02",
+    "reason": "Reconcile the dated contributions section with the current catalog while keeping product links unchanged.",
+    "sha256": "51c39320d3b11dc82122d28904b817b09e0be5211ed35bc9abc9c0d55a42724d"
+  },
+  "ja/mark-selected-read/index.html": {
+    "lastmod": "2026-12-26",
+    "reason": "Added Mark Selected Read 1.0.0 with a sample inbox, privacy details, and installation instructions.",
+    "sha256": "ba58c65935dd990a876daef1f0ebc9f698bf8927f58410f931569d5dd2872a5f"
+  },
+  "ja/midnight-cockpit/index.html": {
+    "lastmod": "2026-12-05",
+    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
+    "sha256": "dc6759deada8a71415fcfcd8a0c459dfd27adef7f0e1e9f4f94d528169b1ec31"
+  },
+  "ja/nagamaru-capture/index.html": {
+    "lastmod": "2026-12-19",
+    "reason": "Document file URL access, local HTML capture and local path retention in both languages.",
+    "sha256": "55381bea1f4f9825f30f4c414ef8e69eff3623f8f6e7bddb6d9ba72819b225c3"
   },
   "ja/progress-sidecar/index.html": {
-    "lastmod": "2026-11-13",
-    "reason": "Correct the visible and structured Task Meter version on both product pages to the Chrome Web Store release 0.3.0.",
-    "sha256": "e3d0b0c0aad7046bb6241d03372f060e8668c022d1d5d5b00bba6ad784cbdda8"
+    "lastmod": "2026-12-23",
+    "reason": "Show Progress Sidecar 0.4.0 task lists, seven-day charts and optional achievements across both themes in English and Japanese.",
+    "sha256": "8e0b66b8f312f8a49ff2e165fa583c1049aeabfcbcbee7bdf485b41364f92b67"
+  },
+  "ja/thunderbird-themes/index.html": {
+    "lastmod": "2026-12-26",
+    "reason": "Show Thunderbird 140–162 compatibility for the three v1.1.0 inbox themes.",
+    "sha256": "5ec89735b64bac4dd087aa0e22a06f9807d03dbb287c5e76cc7cc95e9de38d43"
   },
   "ja/toku-control/index.html": {
-    "lastmod": "2026-11-24",
-    "reason": "TOKU CONTROL v0.4.1 Windows release, About window, downloads and updated screenshots.",
-    "sha256": "b6d83465786b7700080b6dc566e2703983e32228bef5510dbb4a25a4abfa047e"
+    "lastmod": "2026-12-30",
+    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
+    "sha256": "f1054855dccc56163ac1f42b15fa6a3d622f4da6fcc380407261cce7d2713265"
   },
   "ja/transcript-sidecar/index.html": {
-    "lastmod": "2026-11-23",
-    "reason": "Updated the guides for 0.5.1 caption selection and clarified when player caption recovery can work.",
-    "sha256": "c6ab604b439bb6d528f5e5d32e3c3a91b542d3357a2412f6bb4d128df9cc7e11"
+    "lastmod": "2026-12-24",
+    "reason": "Document Transcript Sidecar 0.7.0 single and bulk exports with Japanese and English panel examples.",
+    "sha256": "bafc40442d8e46ac3b7923de3f0407a10d481add4f1cf9ae084b6891dfb5e905"
   },
   "ja/vscode-themes/index.html": {
-    "lastmod": "2026-10-25",
-    "reason": "Initial audit: latest page content update in c62838f4c148b96d012d7091737c35b34f0e21b4",
-    "sha256": "21a46aef1e61a8e32aa28fd13ea0aadb8cfe63bd09c7d056bc4d9f45996dc72b"
+    "lastmod": "2026-12-18",
+    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
+    "sha256": "5bc81b5e5987c3e77fae1a06eab9585a515338ebae6f0e4f077a1743e8da2bab"
+  },
+  "mark-selected-read/index.html": {
+    "lastmod": "2026-12-26",
+    "reason": "Added Mark Selected Read 1.0.0 with a sample inbox, privacy details, and installation instructions.",
+    "sha256": "5c9db7a596de018c7124ec40e5c47bbb95cc2350052c7c70ed46dbe3b9a9594a"
   },
   "midnight-cockpit/index.html": {
-    "lastmod": "2026-09-09",
-    "reason": "Initial audit: latest page content update in 1f2a5958afb34366af4fea6d469378e9900c37f0",
-    "sha256": "28feef85bb1e519e42c3f6a3bcd8f24eabd9ccb8e4316336ca6b5df19532d0ec"
+    "lastmod": "2026-12-05",
+    "reason": "Add the Japanese Midnight Cockpit guide and link to it from localized product navigation.",
+    "sha256": "2f45fb091a916ffd7c2a9f4aebdc5aa1127ab6cd55ee321156f29ae7b4d06d32"
+  },
+  "nagamaru-capture/index.html": {
+    "lastmod": "2026-12-19",
+    "reason": "Document file URL access, local HTML capture and local path retention in both languages.",
+    "sha256": "95b24d2c2b6cddfea6fd5b35d0f7ced4f5241c779fd0035d05654d8c8e3f8e7a"
+  },
+  "nagamaru-capture/privacy/index.html": {
+    "lastmod": "2026-12-19",
+    "reason": "Document file URL access, local HTML capture and local path retention in both languages.",
+    "sha256": "8da5bb8804b004d8749a238b80b7ee6dc3133860f1c5135060a69f444031b0be"
   },
   "progress-sidecar/index.html": {
-    "lastmod": "2026-11-13",
-    "reason": "Correct the visible and structured Task Meter version on both product pages to the Chrome Web Store release 0.3.0.",
-    "sha256": "b8d22366fe934222122c893ef1f484f12e8b7d6e18458ac0f317cd4792fdabc7"
+    "lastmod": "2026-12-23",
+    "reason": "Show Progress Sidecar 0.4.0 task lists, seven-day charts and optional achievements across both themes in English and Japanese.",
+    "sha256": "b7b50c7cfe34d50df135a111b959a81ca842eda9f0fa84f1f5242ffa9728c634"
   },
   "progress-sidecar/privacy/index.html": {
     "lastmod": "2026-07-23",
     "reason": "Initial audit: latest page content update in 9887568b9d31d78585433083b2f31a4eca8697d2",
     "sha256": "d7101482542d51453bd22d3e826090d7fd201befd88ae4f1a417d91198406925"
   },
+  "thunderbird-themes/index.html": {
+    "lastmod": "2026-12-26",
+    "reason": "Show Thunderbird 140–162 compatibility for the three v1.1.0 inbox themes.",
+    "sha256": "ecd4124f1c1450fede96729e20789f77c7e3aff1e6a3e4c2b77ee39a43c77d07"
+  },
   "toku-control/index.html": {
-    "lastmod": "2026-11-24",
-    "reason": "TOKU CONTROL v0.4.1 Windows release, About window, downloads and updated screenshots.",
-    "sha256": "53c44b5b35ac89dc957e4954a345749db2d99c71a06c392deb2ba85960b150d5"
+    "lastmod": "2026-12-30",
+    "reason": "GCM-90 v0.9.0 adds FILE DECK drag selection and same-name file handling. Update both language editions, screenshots and download links.",
+    "sha256": "3b636ce5ea5adab03a35b390dea2d072de2f50b2d89748a94a27bd08d0b2bcd2"
   },
   "transcript-sidecar/index.html": {
-    "lastmod": "2026-11-23",
-    "reason": "Updated the guides for 0.5.1 caption selection and clarified when player caption recovery can work.",
-    "sha256": "125c2d37d58e47858866109264dae3aec5fa4f6618408f65ae9b82b5350b09bd"
+    "lastmod": "2026-12-24",
+    "reason": "Document Transcript Sidecar 0.7.0 single and bulk exports with Japanese and English panel examples.",
+    "sha256": "a6b48b9d47baee9aa72d3b2e103076b2068b44f73d21bc2eb2a4cb7ebbc1527a"
   },
   "vscode-themes/index.html": {
-    "lastmod": "2026-10-25",
-    "reason": "Initial audit: latest page content update in c62838f4c148b96d012d7091737c35b34f0e21b4",
-    "sha256": "42a2fa9a83699cf659a99e612f9a7f97a73d5a2fe66168db5bf8beffe6785bdf"
+    "lastmod": "2026-12-18",
+    "reason": "Restore the original Three Worlds and Radar Green illustrations and keep live color comparisons.",
+    "sha256": "9fbdda3c0f4efb05d5ddd6123dd88fca36e563f63483e1d33b33479063bf0eee"
   }
 }

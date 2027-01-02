@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tokumaru Labs — Windows tools, Chrome extensions & VS Code themes</title>
-<meta name="description" content="Tokumaru Labs builds small, focused Windows tools, Chrome extensions, VS Code themes and web tools for everyday work, learning, and play. Local-first, privacy-respecting, made to be used.">
+<title>Tokumaru Labs — Windows tools, Chrome and Thunderbird extensions, themes</title>
+<meta name="description" content="Take full-page screenshots with Nagamaru Capture or save YouTube transcripts as Markdown with Transcript Sidecar. Explore both Chrome extensions, Windows tools and themes from Tokumaru Labs.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1720">
 <link rel="canonical" href="https://tokumaru-labs.github.io/">
@@ -14,8 +14,8 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tokumaru Labs">
-<meta property="og:title" content="Tokumaru Labs — Windows tools, Chrome extensions & VS Code themes">
-<meta property="og:description" content="Small, focused Windows tools, Chrome extensions, VS Code themes and web tools for everyday work, learning, and play. Local-first and privacy-respecting.">
+<meta property="og:title" content="Tokumaru Labs — Windows tools, Chrome and Thunderbird extensions, themes">
+<meta property="og:description" content="Take full-page screenshots with Nagamaru Capture or save YouTube transcripts as Markdown with Transcript Sidecar. Explore both Chrome extensions, Windows tools and themes from Tokumaru Labs.">
 <meta property="og:url" content="https://tokumaru-labs.github.io/">
 <meta property="og:image" content="https://tokumaru-labs.github.io/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/after-hours-entry.css">
+<link rel="stylesheet" href="/assets/retro-theme.css">
 <script src="/assets/after-hours-entry.js" defer></script>
+<script src="/assets/retro-theme.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,8 +64,11 @@
       <span></span><span></span><span></span><span></span><span></span>
     </div>
     <h1>Small tools.<br>Clear purpose.</h1>
-    <p class="hero__lead">Tokumaru Labs builds focused Windows tools, browser tools and VS Code themes for everyday work, learning, and play.</p>
-    <p class="hero__lead-ja" lang="ja">集中する毎日に、静かに馴染む小さな道具。仕事にも、学びにも、遊びにも。</p>
+    <p class="hero__lead">We make Windows tools, extensions for Chrome and Thunderbird, and themes for VS Code and Thunderbird.</p>
+    <nav class="featured-guides" aria-label="Featured Chrome extensions">
+      <a class="btn btn--primary" href="/nagamaru-capture/"><strong>Nagamaru Capture</strong><span>Take a full-page screenshot</span></a>
+      <a class="btn" href="/transcript-sidecar/"><strong>Transcript Sidecar</strong><span>Save a YouTube transcript</span></a>
+    </nav>
   </div>
 </section>
 
@@ -72,7 +77,7 @@
 
     <section class="section" id="products">
       <h2>Products</h2>
-      <p class="section__sub">Small tools for your desktop, browser, and editor. <span lang="ja">使う場所から、小さな道具を探せます。</span></p>
+      <p class="section__sub">Small tools for your desktop, browser, editor and inbox. <span lang="ja">使う場所から、小さな道具を探せます。</span></p>
 
       <p class="category-label">Browse by type</p>
       <nav class="category-nav" aria-label="Product categories">
@@ -86,10 +91,15 @@
           <span class="category-link__text"><strong>Chrome extensions</strong><span>Tools for your browser</span></span>
           <span class="category-link__count">4</span>
         </a>
+        <a class="category-link category--thunderbird" href="#thunderbird-extensions">
+          <span class="category-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 6 9 7 9-7"/></svg></span>
+          <span class="category-link__text"><strong>Thunderbird</strong><span>Mail extensions</span></span>
+          <span class="category-link__count">1</span>
+        </a>
         <a class="category-link category--themes" href="#themes">
           <span class="category-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18h1a2 2 0 0 0 1.5-3.3 1.5 1.5 0 0 1 1.1-2.5H17A4 4 0 0 0 21 11a9 9 0 0 0-9-8Z"/><path d="M7 10h.01M10 6.5h.01M15 6.5h.01M17.5 10h.01"/></svg></span>
-          <span class="category-link__text"><strong>Themes</strong><span>Colors for Chrome &amp; VS Code</span></span>
-          <span class="category-link__count">2</span>
+          <span class="category-link__text"><strong>Themes</strong><span>Chrome, VS Code &amp; Thunderbird</span></span>
+          <span class="category-link__count">3</span>
         </a>
       </nav>
 
@@ -102,20 +112,20 @@
         <div class="products">
           <article class="pcard" id="toku-control">
             <div class="pcard__media">
-              <img src="/assets/products/toku-control/overview.png" width="1512" height="848"
+              <img src="/assets/products/toku-control/file-deck-drag.png" width="1140" height="720"
                    style="object-fit:contain;background:#03070b" loading="eager" decoding="async"
-                   alt="TOKU CONTROL's CRT-style console with a digital clock, audio meter and CRT settings stacked on the right. Demo data.">
+                   alt="Multiple files selected by dragging up from the empty space in the left pane of GCM-90 FILE DECK">
             </div>
             <div class="pcard__body">
-              <p class="pcard__kind">Windows App · v0.4.1 · Free</p>
-              <h4 class="pcard__title"><a href="/toku-control/">TOKU CONTROL</a></h4>
-              <p class="pcard__desc">Control audio, start a quiet focus timer, or inspect Windows security events from a CRT-style desktop console.</p>
-              <p class="pcard__desc-ja" lang="ja">音量、集中と休憩の時計、Windowsのセキュリティ履歴をひとつの操作盤に。</p>
+              <p class="pcard__kind">Windows App · v0.9.0 · Free</p>
+              <h4 class="pcard__title"><a href="/toku-control/">GCM-90</a></h4>
+              <p class="pcard__desc">Drag to select files in a dual-pane file manager, then copy or move them. Skip name conflicts or keep both files. A retro console adds audio controls and a clock.</p>
+              <p class="pcard__desc-ja" lang="ja">左右にフォルダーを並べてファイルを整理。同名ファイルは上書きせずに残せます。</p>
               <div class="pcard__actions">
-                <a class="btn btn--primary" href="https://github.com/tokumaru-labs/toku-control/releases/download/v0.4.1/TOKU-CONTROL-v0.4.1-win-x64.zip">Download for Windows (ZIP)</a>
+                <a class="btn btn--primary" href="https://github.com/tokumaru-labs/toku-control/releases/download/v0.9.0/GCM-90-v0.9.0-win-x64.zip">Download for Windows (ZIP)</a>
                 <a class="btn" href="/toku-control/">Overview &amp; setup</a>
               </div>
-              <p class="meta">Windows x64 · 72.1 MB · Unsigned portable build</p>
+              <p class="meta">Windows x64 · About 82 MB · Unsigned portable build</p>
             </div>
           </article>
 
@@ -127,8 +137,28 @@
           <h3 id="chrome-extensions-title">Chrome extensions</h3>
           <span class="product-group__count">4 extensions</span>
         </div>
-        <p class="product-group__description">Subtitles, time, and progress, right beside your tabs. Three available, one in development.</p>
+        <p class="product-group__description">Four Chrome Web Store extensions for captions, time tracking, progress tracking, and full-page screenshots.</p>
         <div class="products">
+          <article class="pcard">
+            <div class="pcard__media">
+              <img src="/assets/products/nagamaru-capture/hero-1280x800.webp"
+                   width="1280" height="800" loading="lazy" decoding="async"
+                   alt="Nagamaru Capture illustration: a cheerful camera mascot stitching several browser screenshots into one long page.">
+              <span class="pcard__status"><strong>Available on the Chrome Web Store</strong></span>
+            </div>
+            <div class="pcard__body">
+              <p class="pcard__kind">Chrome Extension · v0.3.9</p>
+              <h4 class="pcard__title"><a href="/nagamaru-capture/">Nagamaru Capture</a></h4>
+              <p class="pcard__desc">Take a full-page screenshot in Chrome. Nagamaru joins the views on your device, ready to save as PNG or JPEG or copy into your notes.</p>
+              <p class="pcard__desc-ja" lang="ja">長いウェブページをスクロール撮影し、画像として保存・コピーできます。</p>
+              <div class="pcard__actions">
+                <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/efheoejnmeimenmomabaccefeejkfpnc" aria-label="Add to Chrome — Nagamaru Capture (Chrome Web Store)">Add to Chrome</a>
+                <a class="btn" href="/nagamaru-capture/">Full-page screenshot guide</a>
+                <a class="btn" href="/nagamaru-capture/privacy/#english">Privacy policy</a>
+              </div>
+            </div>
+          </article>
+
           <article class="pcard">
             <div class="pcard__media">
               <img src="/assets/products/transcript-sidecar/hero-1280x800.webp"
@@ -136,10 +166,10 @@
                    alt="Transcript Sidecar shown beside a video player, with timestamped transcript rows and copy controls in Chrome's Side Panel.">
             </div>
             <div class="pcard__body">
-              <p class="pcard__kind">Chrome Extension</p>
+              <p class="pcard__kind">Chrome Extension · v0.6.3</p>
               <h4 class="pcard__title"><a href="/transcript-sidecar/">Transcript Sidecar</a></h4>
-              <p class="pcard__desc">View, copy, format, and export YouTube transcripts from Chrome's Side Panel — no account, tracking, ads, or transcript server.</p>
-              <p class="pcard__desc-ja" lang="ja">YouTube の字幕をサイドパネルで表示・コピー・保存。アカウント・トラッキング・広告はありません。</p>
+              <p class="pcard__desc">Read YouTube captions in Chrome’s side panel or in a movable panel on the video page. Search for a phrase, jump to its timestamp, or save the full transcript as TXT or Markdown.</p>
+              <p class="pcard__desc-ja" lang="ja">YouTubeの字幕を動画の横や好きな位置で読み、全文をコピー・保存できます。</p>
               <div class="pcard__actions">
                 <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/transcript-sidecar/flkfcafidkoihgaikkihnaggophndgng" aria-label="Add to Chrome — Transcript Sidecar (Chrome Web Store)">Add to Chrome</a>
                 <a class="btn" href="/transcript-sidecar/" aria-label="Overview — Transcript Sidecar">Overview</a>
@@ -151,15 +181,15 @@
 
           <article class="pcard">
             <div class="pcard__media">
-              <img src="/assets/products/arcade-counter-timer/screenshot-main-1280x800.png"
+              <img src="/assets/products/arcade-counter-timer/space-age-en.webp"
                    width="1280" height="800" loading="lazy" decoding="async"
-                   alt="Arcade Counter Timer: a count-up timer reading 00:12:34 and a large count of 18, with START and COUNT buttons.">
+                   alt="The Space Age theme shows elapsed time and a tally in orange digits.">
             </div>
             <div class="pcard__body">
-              <p class="pcard__kind">Chrome Extension</p>
+              <p class="pcard__kind">Chrome Extension · What’s new in v0.4.0</p>
               <h4 class="pcard__title"><a href="/arcade-counter-timer/">Arcade Counter Timer</a></h4>
-              <p class="pcard__desc">A count-up timer and tally counter that stays out of your way, then turns into a small arcade machine when you hit a milestone.</p>
-              <p class="pcard__desc-ja" lang="ja">邪魔をしないカウントアップタイマーとタリーカウンター。節目にだけ、少しだけアーケードになります。</p>
+              <p class="pcard__desc">Track study time and completed problems together. Preview six themes, optional ticking and nine medals in v0.4.0.</p>
+              <p class="pcard__desc-ja" lang="ja">時間と回数を一緒に記録。数えすぎた分はあとから取り消せます。</p>
               <div class="pcard__actions">
                 <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/arcade-counter-timer/cfonffmpidgimppooikhhhlceaoipkeb" aria-label="Add to Chrome — Arcade Counter Timer (Chrome Web Store)">Add to Chrome</a>
                 <a class="btn" href="/arcade-counter-timer/" aria-label="Overview — Arcade Counter Timer">Overview</a>
@@ -170,15 +200,15 @@
 
           <article class="pcard">
             <div class="pcard__media">
-              <img src="/assets/products/progress-sidecar/screenshot-task-list-1280x800.png"
+              <img src="/assets/products/progress-sidecar/en-overview.png"
                    width="1280" height="800" loading="lazy" decoding="async"
-                   alt="Progress Sidecar: a task list showing total, completed, remaining, and estimated remaining time, with an overall progress indicator.">
+                   alt="Progress Sidecar in Arcade with questions remaining and an estimate for biology practice.">
             </div>
             <div class="pcard__body">
-              <p class="pcard__kind">Chrome Extension</p>
+              <p class="pcard__kind">Chrome Extension · What’s new in v0.4.0</p>
               <h4 class="pcard__title"><a href="/progress-sidecar/">Task Meter – Progress Sidecar</a></h4>
-              <p class="pcard__desc">See total, completed, remaining, and estimated remaining time at a glance, and update progress right in the side panel.</p>
-              <p class="pcard__desc-ja" lang="ja">総量・完了・残り・推定残り時間をひと目で。サイドパネルの一覧のまま進捗を更新できます。</p>
+              <p class="pcard__desc">See what’s left as you work in Chrome. Look back over seven days of progress by task and unit.</p>
+              <p class="pcard__desc-ja" lang="ja">問題集の残りと時間の目安を確認。直近7日間の勉強量をグラフで振り返れます。</p>
               <div class="pcard__actions">
                 <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/task-meter-%E2%80%93-progress-sid/imeibpkpldljpgidebhpaphooihlajhf" aria-label="Add to Chrome — Task Meter – Progress Sidecar (Chrome Web Store)">Add to Chrome</a>
                 <a class="btn" href="/progress-sidecar/" aria-label="Overview — Task Meter – Progress Sidecar">Overview</a>
@@ -187,63 +217,91 @@
             </div>
           </article>
 
-          <article class="pcard pcard--development">
-            <div class="pcard__media">
-              <img src="/assets/products/nagamaru-capture/hero-1280x800.webp"
-                   width="1280" height="800" loading="lazy" decoding="async"
-                   alt="Nagamaru Capture illustration: a cheerful camera mascot stitching several browser screenshots into one long page.">
-              <span class="pcard__status"><strong>In development</strong><span lang="ja">開発中</span></span>
-            </div>
+        </div>
+      </section>
+
+      <section class="product-group product-group--thunderbird category--thunderbird" id="thunderbird-extensions" aria-labelledby="thunderbird-extensions-title">
+        <div class="product-group__heading">
+          <h3 id="thunderbird-extensions-title">Thunderbird extensions</h3>
+          <span class="product-group__count">1 extension</span>
+        </div>
+        <div class="products">
+          <article class="pcard pcard--read">
+            <a class="pcard__media" href="/mark-selected-read/" aria-label="Mark Selected Read">
+              <img src="/assets/products/mark-selected-read/preview-en.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Mark as Read with two messages selected">
+            </a>
             <div class="pcard__body">
-              <p class="pcard__kind">Chrome Extension · In development</p>
-              <h4 class="pcard__title">Nagamaru Capture</h4>
-              <p class="pcard__desc">A cheerful, local-first full-page screenshot tool for Chrome, designed around Japanese users and long, changing pages.</p>
-              <p class="pcard__desc-ja" lang="ja">長いページを、かわいくまるっと。遅延読み込みや無限スクロールにも配慮した、日本語UIのローカル完結キャプチャです。</p>
+              <p class="pcard__kind">Thunderbird 140+ · v1.0.0</p>
+              <h4 class="pcard__title"><a href="/mark-selected-read/">Mark Selected Read</a></h4>
+              <p class="pcard__desc">Clear updates you can read from the subject line. Pick several messages at once. Only unread messages in your selection change.</p>
               <div class="pcard__actions">
-                <span class="btn btn--soon" aria-disabled="true">In development · 開発中</span>
+                <a class="btn btn--primary" href="/mark-selected-read/">Try &amp; download</a>
+                <a class="btn" href="/mark-selected-read/#install">Installation guide</a>
               </div>
             </div>
           </article>
-
         </div>
       </section>
 
       <section class="product-group product-group--themes category--themes" id="themes" aria-labelledby="themes-title">
         <div class="product-group__heading">
           <h3 id="themes-title">Themes</h3>
-          <span class="product-group__count">2 collections</span>
+          <span class="product-group__count">3 collections</span>
         </div>
-        <p class="product-group__description">A different atmosphere for Chrome and VS Code.</p>
+        <p class="product-group__description">Choose colors for Chrome, VS Code and Thunderbird.</p>
         <div class="products">
-          <article class="pcard">
-            <div class="pcard__media">
-              <img src="/assets/products/midnight-cockpit/hero-1280x800.webp"
-                   width="1280" height="800" loading="lazy" decoding="async"
-                   alt="Midnight Cockpit theme preview with a deep-navy Chrome frame, subdued inactive tabs, and a cyan-accented active tab.">
-            </div>
+          <article class="pcard pcard--mail">
+            <a class="pcard__media" href="/thunderbird-themes/" aria-label="Tokumaru Labs Thunderbird Themes">
+              <img src="/assets/products/thunderbird-themes/night-mail.png" width="1983" height="793" loading="lazy" decoding="async" alt="A paper airplane folded from an airmail envelope over the harbor at night.">
+            </a>
             <div class="pcard__body">
-              <p class="pcard__kind">Chrome Theme</p>
-              <h4 class="pcard__title"><a href="/midnight-cockpit/">Tokumaru Midnight Cockpit</a></h4>
-              <p class="pcard__desc">A calm, deep-navy Chrome theme with a cyan-to-blue accent on the active tab. Colors only — no scripts, no permissions.</p>
-              <p class="pcard__desc-ja" lang="ja">深いネイビーに、アクティブタブだけシアン〜ブルー。色だけで作られた、静かな Chrome テーマです。</p>
+              <p class="pcard__kind">Thunderbird Themes · v1.1.0</p>
+              <h4 class="pcard__title"><a href="/thunderbird-themes/">Tokumaru Labs Thunderbird Themes</a></h4>
+              <p class="pcard__desc">Compare Midnight Cockpit, Radar Green and Daylight on the same inbox. Download each color as a free, standalone Thunderbird theme.</p>
+              <p class="pcard__desc-ja" lang="ja">夜間飛行、レーダー室、夏の海。受信トレイを3色で見比べられます。</p>
               <div class="pcard__actions">
-                <a class="btn btn--primary" href="/midnight-cockpit/">Overview</a>
-                <a class="btn" href="https://github.com/tokumaru-labs/tokumaru-midnight-cockpit">GitHub</a>
-                <a class="btn" href="https://chromewebstore.google.com/detail/tokumaru-midnight-cockpit/beojajgnobiaklkccnjlnpndbdcbebke">Chrome Web Store</a>
+                <a class="btn btn--primary" href="/thunderbird-themes/">Compare &amp; download</a>
+                <a class="btn" href="/thunderbird-themes/#install">Installation guide</a>
+                <a class="btn" href="/ja/thunderbird-themes/" lang="ja" hreflang="ja">日本語の使い方</a>
               </div>
             </div>
           </article>
 
           <article class="pcard">
             <div class="pcard__media">
-              <img src="/vscode-themes/images/daylight-hero.png" width="1600" height="1100" style="object-fit:contain;background:#e8edf5" loading="lazy" decoding="async" alt="Rendered Tokumaru Daylight preview with soft blue-gray surroundings and sky-blue syntax.">
+              <img src="/assets/products/midnight-cockpit/tab-comparison-en.webp"
+                   width="1280" height="800" loading="lazy" decoding="async"
+                   alt="The same Chrome tabs in the default light colors and the deep navy Midnight Cockpit palette.">
             </div>
             <div class="pcard__body">
-              <p class="pcard__kind">VS Code Theme · Three themes</p>
+              <p class="pcard__kind">Chrome Theme · Web Store v0.1.0</p>
+              <h4 class="pcard__title"><a href="/midnight-cockpit/">Tokumaru Midnight Cockpit</a></h4>
+              <p class="pcard__desc">The active tab and toolbar share a blue accent against a deep navy frame. The theme changes Chrome’s colors without requesting permissions.</p>
+              <p class="pcard__desc-ja" lang="ja">濃紺のフレームに、選択中のタブとツールバーが青く浮かぶChromeテーマです。</p>
+              <div class="pcard__actions">
+                <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/tokumaru-midnight-cockpit/beojajgnobiaklkccnjlnpndbdcbebke">Chrome Web Store</a>
+                <a class="btn" href="/midnight-cockpit/">Overview</a>
+                <a class="btn" href="/ja/midnight-cockpit/" lang="ja" hreflang="ja">日本語の使い方</a>
+                <a class="btn" href="https://github.com/tokumaru-labs/tokumaru-midnight-cockpit/releases/tag/v0.1.1">GitHub release v0.1.1</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pcard">
+            <a class="pcard__media" href="/vscode-themes/" style="display:block;aspect-ratio:2/1" aria-label="VS Code Themes">
+              <img src="/assets/products/vscode-themes/three-worlds.png" width="1672" height="941" style="object-position:top" loading="lazy" decoding="async" alt="A driver in a red convertible looks out over a pier and a brilliant blue sea.">
+            </a>
+            <div class="pcard__body">
+              <p class="pcard__kind">VS Code Themes · v0.2.1</p>
               <h4 class="pcard__title"><a href="/vscode-themes/">Tokumaru Labs VS Code Themes</a></h4>
               <p class="pcard__desc">A quiet summer afternoon in Daylight, Citypop Midnight, and phosphor-green Radar Green. Three readable color themes in one extension.</p>
               <p class="pcard__desc-ja" lang="ja">夏の午後を思わせるDaylight、深夜のMidnight、静かなRadar Green。ひとつの拡張で3テーマを切り替えられます。</p>
-              <div class="pcard__actions"><a class="btn btn--primary" href="/vscode-themes/">Explore the themes</a><a class="btn" href="/downloads/tokumaru-vscode-themes-0.2.1.vsix" data-release-asset="tokumaru-vscode-themes-0.2.1.vsix" download>VSIX</a><a class="btn" href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/tree/main/vscode-themes">Source</a></div>
+              <div class="pcard__actions">
+                <a class="btn btn--primary" href="https://marketplace.visualstudio.com/items?itemName=tokumarulabs.tokumaru-vscode-themes">Install from Marketplace</a>
+                <a class="btn" href="/vscode-themes/">Explore the themes</a>
+                <a class="btn" href="/downloads/tokumaru-vscode-themes-0.2.1.vsix" data-release-asset="tokumaru-vscode-themes-0.2.1.vsix" download>VSIX</a>
+                <a class="btn" href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/tree/main/vscode-themes">Source</a>
+              </div>
             </div>
           </article>
 
@@ -358,7 +416,7 @@
       <a href="https://github.com/tokumaru-labs/tokumaru-labs.github.io/issues">Support / Issues</a>
       <a href="/progress-sidecar/privacy/">Progress Sidecar Privacy</a>
     </div>
-    <p class="foot-note">© <span id="year">2026</span> <button type="button" class="after-hours-trigger" data-after-hours-trigger aria-expanded="false" aria-controls="after-hours-door">Tokumaru Labs</button><a id="after-hours-door" class="after-hours-door" href="/after-hours/" aria-label="夜の実験室を開く" hidden><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 2h4v2H6v2H4v4h2v2h4v2H6v-2H4v-2H2V6h2V4h2z"/></svg></a> · No analytics, no tracking, no cookies.</p>
+    <p class="foot-note">© <span id="year">2026</span> <button type="button" class="after-hours-trigger" data-after-hours-trigger aria-expanded="false" aria-controls="after-hours-door">Tokumaru Labs</button><a id="after-hours-door" class="after-hours-door" href="/after-hours/" aria-label="Enter After Hours — 夜の実験室" hidden><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 1h4v2H6v2H4v6h2v2h4v2H6v-2H4v-2H2V5h2V3h2zM10 1h2v2h-2zM12 3h2v2h-2zM14 5h1v4h-1z"/></svg></a> · No analytics, no tracking, no cookies.</p>
   </div>
 </footer>
 

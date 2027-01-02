@@ -159,6 +159,7 @@ img { max-width: 100%; height: auto; }
 .category--apps { --category-color: var(--seg-blue); }
 .category--extensions { --category-color: #087b9b; }
 .category--themes { --category-color: #996000; }
+.category--thunderbird { --category-color: #007b71; }
 .category-label {
   margin: 28px 0 10px;
   color: var(--ink-soft);
@@ -167,7 +168,7 @@ img { max-width: 100%; height: auto; }
 }
 .category-nav {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   margin-bottom: 40px;
 }
@@ -305,6 +306,15 @@ img { max-width: 100%; height: auto; }
 .pcard__desc-ja { margin: 0; color: var(--ink-faint); font-size: 0.9rem; }
 .pcard__actions { margin-top: auto; padding-top: 6px; display: flex; gap: 8px; flex-wrap: wrap; }
 
+.product-group--themes .pcard--mail { grid-column: 1 / -1; }
+.product-group--themes .pcard--mail .pcard__media { display: block; aspect-ratio: 2.5 / 1; }
+.product-group--themes .pcard--mail .pcard__media img { object-position: 75% center; }
+@media (min-width: 721px) {
+  body .product-group--themes .pcard.pcard--mail { flex-direction: row; }
+  .product-group--themes .pcard--mail .pcard__media { width: 49%; aspect-ratio: auto; border-bottom: 0; }
+  .product-group--themes .pcard--mail .pcard__media img { position: absolute; inset: 0; }
+}
+
 /* ---------- abstract product visuals (no screenshot) ---------- */
 .visual {
   width: 100%;
@@ -425,6 +435,23 @@ li { margin: 4px 0; }
 .lead { font-size: 1.1rem; color: var(--ink-soft); }
 .lead-ja { color: var(--ink-faint); margin-top: 4px; }
 
+.featured-guides {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+.hero .featured-guides .btn {
+  display: grid;
+  align-content: center;
+  justify-content: start;
+  gap: 4px;
+  min-height: 48px;
+  font-size: 0.88rem;
+  padding: 10px 14px;
+}
+.featured-guides span { font-weight: 400; }
+
 /* ---------- founder's external contributions ---------- */
 .contributions { scroll-margin-top: 24px; }
 .proof-feature {
@@ -478,6 +505,25 @@ li { margin: 4px 0; }
 .product-figure { margin: 24px 0; }
 .product-figure .shot { margin: 0; }
 .product-figure figcaption { color: var(--ink-soft); font-size: 0.85rem; margin-top: 8px; }
+.capture-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 18px;
+  margin: 18px 0 28px;
+}
+.capture-comparison figure { min-width: 0; margin: 0; }
+.capture-comparison figcaption { margin-bottom: 8px; font-weight: 600; }
+.capture-comparison img { width: 100%; height: auto; margin: 0; }
+.caption-example { width: min(100%, 380px); height: auto; }
+.transcript-example {
+  padding: 16px;
+  background: var(--surface-sunken);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.transcript-example code { padding: 0; border: 0; }
 .guide-title { font-size: clamp(1.65rem, 4.5vw, 2.5rem); line-height: 1.45; margin: 12px 0; }
 .guide-steps { padding-left: 1.5em; }
 .guide-steps li { margin: 14px 0; padding-left: 4px; }
@@ -535,3 +581,16 @@ footer {
 .theme-tile figcaption strong {display:block;font-size:.94rem;color:var(--ink);}
 .theme-tile figcaption span {display:block;font-size:.8rem;color:var(--ink-soft);}
 @media (max-width:760px){.theme-gallery{grid-template-columns:1fr;}}
+
+/* Mail extension and product navigation */
+@media (min-width: 1130px) {
+  .category-nav { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.product-group--thunderbird .products { margin-top: 18px; }
+.product-group--thunderbird .pcard--read { grid-column: 1 / -1; }
+.product-group--thunderbird .pcard--read .pcard__media { display: block; aspect-ratio: 4 / 3; background: #0c2546; }
+@media (min-width: 721px) {
+  body .product-group--thunderbird .pcard.pcard--read { flex-direction: row; align-items: center; }
+  .product-group--thunderbird .pcard--read .pcard__media { width: 42%; border: 0; }
+  .product-group--thunderbird .pcard--read .pcard__body { min-width: 0; }
+}
